@@ -1,5 +1,5 @@
 name: Crash report
-description: Client or server terminates/crashes. Full crash report and latest.log required.
+description: Client or server terminates/crashes. Attach latest.log and the crash report if one exists.
 title: "[Crash]: "
 labels:
   - crash
@@ -11,7 +11,7 @@ body:
       value: |
         Use this when the game client or dedicated server terminates, closes, or throws a crash report.
 
-        Do not post cropped screenshots of logs. Attach the full crash report and latest.log as files or links. Screenshots hide the useful part and make debugging miserable.
+        Attach redacted logs as files or links, not screenshots. If Minecraft did not generate a crash report, say so and attach the launcher or startup log.
 
   - type: checkboxes
     id: preflight
@@ -68,7 +68,7 @@ body:
     attributes:
       label: Still Watching version
       description: Use the CurseForge file/version shown by your launcher or server pack.
-      placeholder: "Example: V2.0.0 / CurseForge file name"
+      placeholder: "Exact pack version / CurseForge file name"
     validations:
       required: true
 
@@ -176,7 +176,7 @@ body:
     id: crash-report
     attributes:
       label: Crash report
-      description: Required. Attach or link the full file from crash-reports/. Review it for private information first. Do not upload cropped screenshots.
+      description: Attach the full file from crash-reports/ after redacting private information, or write 'Not generated' if there is none.
       placeholder: "Drag and drop the full crash report here, or paste a link."
     validations:
       required: true
@@ -185,7 +185,7 @@ body:
     id: latest-log
     attributes:
       label: latest.log
-      description: Required. Attach or link logs/latest.log. Include the full relevant file, not only the final lines.
+      description: Attach or link redacted logs/latest.log. If it was not created, attach the launcher or startup log instead.
       placeholder: "Drag and drop latest.log here, or paste a link."
     validations:
       required: true
