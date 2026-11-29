@@ -45,7 +45,7 @@ body:
     id: server-pack-version
     attributes:
       label: Still Watching version
-      placeholder: "Example: V2.0.0 / CurseForge server pack file"
+      placeholder: "Exact pack version / CurseForge server pack file"
     validations:
       required: true
 
@@ -143,7 +143,7 @@ body:
     id: server-logs
     attributes:
       label: Server and client logs
-      description: Attach server latest.log/debug.log and affected client latest.log. Required for startup, join, disconnect, voice chat, or permission errors.
+      description: Attach redacted server latest.log/debug.log and affected client latest.log. Remove private addresses and credentials. Required for startup, join, disconnect, voice chat, or permission errors.
       placeholder: "Drag and drop logs here, or paste links."
     validations:
       required: true
