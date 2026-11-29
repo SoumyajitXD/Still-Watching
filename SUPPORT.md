@@ -119,7 +119,7 @@ Include a clean-install reproduction and relevant logs before filing an issue.
 8. Collect `logs/latest.log` and any crash report.
 9. Record whether the issue affects a new world on the selected release or a migrated world.
 
-If the game crashes before you can create a world, report that stage and attach the startup log instead.
+If the game crashes before you can create a world, report that stage and attach the startup log instead. If `latest.log` was never created, export the launcher console or startup log. Use a separate instance or a disposable copy of a world for testing; do not remove mods from your only save.
 
 ---
 
