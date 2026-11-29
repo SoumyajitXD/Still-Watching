@@ -13,3 +13,8 @@ Thumbs.db
 .pytest_cache/
 .mypy_cache/
 .env.local
+.ruff_cache/
+.coverage
+htmlcov/
+.venv-win/
+*.swo
