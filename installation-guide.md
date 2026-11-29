@@ -96,6 +96,8 @@ V2.0.2 is a minor update to selected bundled mod versions. V2.0.1 previously add
 4. Verify the required Forge build and dependencies from the selected release.
 5. Match the exact pack version on all multiplayer clients and the server, if applicable.
 
+If the update fails, return to the previous profile and restore the untouched backup. Do not open a world saved by the newer release in the older profile just to roll back.
+
 Do not assume a minor update guarantees world or configuration compatibility. See the [changelog](./CHANGELOG.md) and [V2.0.1 content inventory](./latest-modlist.md) for context.
 
 ---
