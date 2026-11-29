@@ -1,5 +1,5 @@
 name: Feature or content request
-description: Thoughtful modpack change proposal, not random cool-mod soup.
+description: Suggest a mod, configuration, gameplay or documentation change.
 title: "[Request]: "
 labels:
   - enhancement
@@ -68,7 +68,7 @@ body:
     id: fit
     attributes:
       label: Why this fits Still Watching
-      description: Explain why this belongs in a Forge 1.20.1 horror-survival modpack instead of just being neat.
+      description: Explain how this fits a Forge 1.20.1 horror-survival modpack.
       placeholder: "This fits because..."
     validations:
       required: true
