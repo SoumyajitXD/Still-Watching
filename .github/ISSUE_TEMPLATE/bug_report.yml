@@ -90,7 +90,7 @@ body:
     attributes:
       label: Still Watching version
       description: Use the CurseForge file/version shown by your launcher.
-      placeholder: "Example: V2.0.0 / CurseForge file name"
+      placeholder: "Exact pack version / CurseForge file name"
     validations:
       required: true
 
@@ -197,7 +197,7 @@ body:
     id: world-location-details
     attributes:
       label: World or location details
-      description: Include seed, dimension, coordinates, biome/structure, and whether this is a new or existing world. Write "Not relevant" if it does not apply.
+      description: Include dimension, coordinates, biome/structure, and whether this is a new or existing world. Share the seed only if relevant and safe to disclose. Write "Not relevant" if it does not apply.
       placeholder: |
         Seed:
         Dimension:
@@ -211,7 +211,7 @@ body:
     id: logs
     attributes:
       label: Logs, if relevant
-      description: Required when applicable. Attach latest.log if the bug prints errors, breaks loading, affects saving, involves worldgen, or happens near a warning/error. Do not paste cropped log screenshots.
+      description: Required when applicable. Attach latest.log if the bug prints errors, breaks loading, affects saving, involves worldgen, or happens near a warning/error. Redact private information first; do not paste cropped log screenshots.
       placeholder: "Drag and drop logs here, or paste a link."
 
   - type: textarea
