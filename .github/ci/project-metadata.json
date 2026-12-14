@@ -4,10 +4,10 @@
   "loader": "Forge",
   "java_version": "17",
   "curseforge_project_id": "1420406",
-  "current_documented_release": "Still Watching V2.0.2",
+  "current_documented_release": "Still Watching V3.0.0",
   "minimum_ram": "5 GB",
   "preferred_ram": "6–8 GB",
-  "description_release": "Still Watching V2.0.1",
+  "description_release": "Still Watching V3.0.0",
   "archive_release": "Still Watching V2.0.1",
-  "inventory_release": "Still Watching V2.0.1"
+  "inventory_release": "Still Watching V3.0.0"
 }

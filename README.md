@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Forge 1.20.1 horror survival where the world is larger, the silence is worse, and something is still watching.</strong>
+  <strong>You are not alone. You never were.</strong>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <a href="https://www.curseforge.com/minecraft/modpacks/still-watching"><img alt="Downloads" src="https://img.shields.io/curseforge/dt/1420406?logo=curseforge&label=Downloads"></a>
   <img alt="Minecraft 1.20.1" src="https://img.shields.io/badge/Minecraft-1.20.1-brightgreen">
   <img alt="Forge" src="https://img.shields.io/badge/Loader-Forge-orange">
-  <img alt="Release V2.0.2" src="https://img.shields.io/badge/Release-V2.0.2-fa1d04">
+  <img alt="Documented V3.0.0" src="https://img.shields.io/badge/Documented-V3.0.0-fa1d04">
   <img alt="License" src="https://img.shields.io/badge/License-Apache--2.0-2f81f7">
 </p>
 
@@ -32,104 +32,102 @@
 
 ---
 
+<p align="center">
+  <img src="./Screenshots/0.jpg" alt="Still Watching atmospheric landscape" width="100%">
+</p>
+
+## V3.0.0 — The Survival Reborn Update
+
+**Survival has a purpose. Fear has a progression.**
+
+Still Watching is a Minecraft Java Edition horror-survival modpack by **Soumyajit** for Minecraft `1.20.1` on **Forge**. Explore fog-covered forests, survive unsettling encounters, establish a sanctuary and progress through a native quest campaign.
+
+| 128 native quests | 4 chapters | 63 content entries | 5 shader choices |
+| --- | --- | --- | --- |
+| Survivor's Archive | Persistent progression | Focused content selection | Optional shaders |
+
 > [!IMPORTANT]
-> **Install the playable modpack from CurseForge.**
->
-> This repository contains the documentation, screenshots, release archives and maintenance tools. The GitHub ZIP is **not** the recommended playable installer and is **not** a server pack.
->
-> V2.0.0 substantially changes Overworld, Nether, End, structure, and mapping systems. Back up old worlds and read the migration notes before updating.
+> V3.0.0 is the documented target release. Check the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for availability. The repository ZIP is not the playable installer or a server pack. A fresh profile and new world are strongly recommended.
 
----
+## The Survivor's Archive
 
-## V2.0.2 Maintenance Update
+<img src="https://raw.githubusercontent.com/SoumyajitXD/Still-Watching-Core/main/Branding/V1.0.0/Features/06-survivors-archive.jpg" alt="Survivor's Archive concept artwork" width="100%">
 
-V2.0.2 updates selected bundled mods to newer versions. It is a minor maintenance release, not a new content overhaul. Check the [CurseForge Files page](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for the downloadable build and exact file versions.
+[Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) replaces FTB Quests with an independently implemented native quest engine.
 
-V2.0.1 previously added [Zepholume Shaders](https://www.curseforge.com/minecraft/shaders/zepholume-shaders) and [Configured](https://www.curseforge.com/minecraft/mc-mods/configured), and removed Chloride and TACZ: Durability. Embeddium and Timeless and Classics Zero Guns remained in the documented list.
+- 128 quests across four chapters, including optional assignments.
+- Connected objectives, prerequisites, event-driven progress and persistent saves.
+- Interactive chapter navigation, search, zoom, tracking and rewards.
+- Targeted compatibility systems and pack diagnostics.
 
-Back up your profile and worlds before updating. The [changelog](./CHANGELOG.md) records the release scope; the [modlist](./latest-modlist.md) is the V2.0.1 project inventory, not an audited V2.0.2 manifest. No measured performance or runtime compatibility improvement is claimed.
+Press **J** by default to open the Archive.
 
----
+## The Horror Experience
 
-## The V2.0.0 rebuild
+<img src="./Screenshots/7.jpg" alt="Fog-covered forest" width="100%">
 
-V2.0.0 reworked horror encounters, terrain, structures and the performance mod selection.
+From The Fog, The One Who Watches, The Anomaly, The Man From The Fog, The Knocker, The Midnight Lurker, Cave Dweller Reimagined, GoatMan, Apollyon, Siren Head: The Arrival and Eyes in the Darkness make the world feel unsafe.
 
-The world-generation stack now combines **Terralith**, **Tectonic**, **Nullscape**, **Incendium**, **Lithostitched**, **Dungeons and Taverns**, **Explorify**, and **Towns and Towers**. The pack also adds **The One Who Watches**, replaces JourneyMap with **Xaero's Minimap** and **Xaero's World Map**, and introduces **ImmediatelyFast**, **FerriteCore**, **ModernFix**, and **FPS Reducer**.
+AmbientSounds 6, Presence Footsteps, Sound Physics Remastered and Cave Dweller Sound Overhaul create immersive audio. EnhancedVisuals, Fresh Animations, CravenCraft's Bloody Bits and Tissou's Zombie Pack reinforce the atmosphere. Headphones recommended; contains horror imagery, startling sounds and blood effects.
 
-A new world is strongly recommended. Old saves can develop abrupt chunk borders where new terrain generation meets existing areas.
+## A World Worth Fearing
 
----
+<img src="./Screenshots/12.jpg" alt="Misty lake beneath a dramatic sky" width="100%">
 
-## Why Play It
+- **Overworld:** Terralith.
+- **Nether:** Incendium.
+- **End:** Nullscape.
+- **Structures:** Valhelsia Structures, Explorify and Towns and Towers.
+- **Survival:** Backpacked, Corpse, Security Craft, Valhelsia Furniture, Timeless and Classics Zero Guns and Immersive Aircraft.
+- **Navigation and cooperation:** Xaero's Minimap, Xaero's World Map and Simple Voice Chat.
 
-**Still Watching** is a Minecraft Java Edition horror-survival modpack by **Soumyajit** for **Minecraft `1.20.1`** on **Forge**.
+## Compilium — Every Frame Matters
 
-It keeps the usual survival loop—mining, building, exploring and recovering—but adds fog, darkness, unsettling sounds, hostile structures and stalking entities.
+<img src="https://raw.githubusercontent.com/SoumyajitXD/Compilium/Forge1.20.1/Branding/V1.0.0/compilium-adaptive-optimization.jpg" alt="Compilium adaptive optimization concept artwork" width="100%">
 
-The mod selection is focused on horror and exploration rather than sheer mod count.
+[Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) combines an integrated Embeddium-derived renderer, core optimizations, local adaptive performance policies, configurable FPS targets and advanced frame-time diagnostics. Smart AI does not use an LLM or cloud service.
 
----
+Open **Options → Video Settings → Open Dashboard** to configure it; press **F8** by default for the Performance HUD. Oculus remains included for shaders. Do not add standalone Embeddium, Rubidium or incompatible renderer extensions.
 
-## The Experience
+Performance depends on hardware, settings and workload; fewer content entries do not prove higher FPS or lower memory use.
 
-| Pillar | What it means in game |
-| --- | --- |
-| **Horror pressure** | The One Who Watches joins a roster of stalking, ambushing, mimicking, and environment-driven threats. |
-| **Atmosphere first** | Fog, sound physics, footsteps, ambience, shaders, resource packs, and visual stress carry as much weight as raw combat. |
-| **World-scale exploration** | Terralith and Tectonic reshape the Overworld; Incendium and Nullscape overhaul the Nether and End. |
-| **Structures with risk** | Dungeons and Taverns, Explorify, and Towns and Towers add structures to discover. |
-| **Performance foundations** | Embeddium, ImmediatelyFast, FerriteCore, ModernFix, and FPS Reducer form the documented V2.0.1 performance stack. Actual results depend on hardware and settings. |
-| **Multiplayer setup** | Voice chat, teams and quests are included; use matching pack versions and test the server separately. |
+## Choose Your Atmosphere
 
----
+- [Zepholume Shaders](https://www.curseforge.com/minecraft/shaders/zepholume-shaders) — developed by Soumyajit.
+- [Spooklementary](https://www.curseforge.com/minecraft/shaders/spooklementary)
+- [Insanity Shader](https://www.curseforge.com/minecraft/shaders/insanity-shader)
+- [Hysteria Shaders](https://www.curseforge.com/minecraft/shaders/hysteria-shaders)
+- [Complementary Shaders – Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined)
+
+Shaders are optional. Gallery images may depict earlier versions; Core and Compilium illustrations are AI-generated concept artwork, not gameplay screenshots or benchmarks.
 
 ## Project Snapshot
 
 | Field | Value |
 | --- | --- |
-| **Project** | Still Watching |
-| **Creator** | Soumyajit |
-| **Current documented release** | Still Watching V2.0.2 |
-| **Inventory baseline** | Still Watching V2.0.1 (exact V2.0.2 file versions not audited) |
-| **Minecraft** | `1.20.1` |
-| **Loader** | Forge |
-| **Java** | Java `17` if the launcher or server asks |
-| **CurseForge Project ID** | `1420406` |
-| **RAM target** | `5 GB` minimum; `6–8 GB` preferred |
-| **Documented content entries** | 80 mods, libraries, shaders, and resource packs (V2.0.1 inventory) |
-| **Install source** | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching) |
-| **Repository license** | [Apache-2.0](./LICENSE) for original repository files only |
+| Project | Still Watching |
+| Creator | Soumyajit |
+| Current documented release | Still Watching V3.0.0 |
+| Minecraft | `1.20.1` |
+| Loader | Forge |
+| Java | Java `17` |
+| CurseForge Project ID | `1420406` |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred where memory permits |
+| Documented entries | 63 mods, libraries, shader packs and resource packs |
+| Install source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching) |
+| Repository license | Apache-2.0 for original repository files only |
 
----
+Memory recommendations are starting points, not validated minimum requirements. See the [complete modlist](./latest-modlist.md) and [changelog](./CHANGELOG.md). The inventory is not an audited distribution manifest.
 
-## Content Snapshot
+## Upgrading from V2.x
 
-For the documented V2.0.1 project inventory, read [`latest-modlist.md`](./latest-modlist.md). The table below describes that selection; exact V2.0.2 bundled versions have not been compared.
-
-| Category | Examples |
-| --- | --- |
-| **Horror** | The One Who Watches, The Anomaly, The Man From The Fog, From The Fog, The Mimicer, Apollyon, Siren Head, GoatMan, Cave Dweller Reimagined |
-| **World generation** | Terralith, Tectonic, Nullscape, Incendium, Lithostitched, TerraBlender |
-| **Structures** | Dungeons and Taverns, Explorify, Towns and Towers |
-| **Atmosphere and sound** | AmbientSounds 6, Presence Footsteps, Sound Physics Remastered, EnhancedVisuals, Cave Dweller Sound Overhaul |
-| **Multiplayer and utility** | Simple Voice Chat, FTB Teams, FTB Quests, Xaero's Minimap, Xaero's World Map, Corpse, JEI |
-| **Performance (V2.0.1 inventory)** | Embeddium, ImmediatelyFast, FerriteCore, ModernFix, FPS Reducer |
-| **Shaders and resources (V2.0.1 inventory)** | Zepholume Shaders, Complementary Unbound, Complementary Reimagined, Hysteria, Insanity, Spooklementary, Fresh Animations |
-
----
-
-## Updating from V1.1.2
-
-1. Back up the entire instance and every world you care about.
-2. Prefer installing the current V2.0.x release as a fresh CurseForge profile.
-3. Do not overwrite the new profile with the entire V1.1.2 `config/` folder.
-4. Create a new world for the intended V2.0.0 terrain and structure experience.
-5. Reconfigure personal keybinds, shaders, voice chat, and graphics settings as needed.
-6. JourneyMap data does not automatically migrate to Xaero's mapping system.
-7. Test a disposable copy before opening an irreplaceable old world.
-
-Existing worlds may show terrain borders, changed biome transitions, missing removed-mod content, and new structures only in unexplored chunks.
+- Back up the original profile, configurations and every important world.
+- Empty Traveler's Backpack into safe vanilla storage before attempting migration.
+- Install V3.0.0 into a separate profile and create a new world. Removed content and changed generation may affect saves.
+- Do not expect FTB progression to transfer to the Archive.
+- Do not copy the entire old configuration directory or add the former renderer back.
+- Preserve legacy JourneyMap data separately if migrating from V1.1.2.
+- Test a disposable copy of an older world only if necessary.
 
 ---
 
@@ -138,8 +136,8 @@ Existing worlds may show terrain borders, changed biome transitions, missing rem
 1. Install the [CurseForge App](https://www.curseforge.com/download/app).
 2. Open the [Still Watching CurseForge page](https://www.curseforge.com/minecraft/modpacks/still-watching).
 3. Confirm the project is by **Soumyajit**.
-4. Install **Still Watching V2.0.2** or the newest compatible release.
-5. Allocate **`5 GB` minimum RAM**; use **`6–8 GB`** only if enough memory remains for your operating system.
+4. Install **Still Watching V3.0.0** once available, or select the intended compatible release.
+5. Allocate **`5 GB` as a starting allocation**; use **`6–8 GB`** only if enough memory remains for your operating system.
 6. Use **Java `17`** if the launcher asks.
 7. Launch once clean before adding extra mods, shaders, resource packs, or config edits.
 8. Create a new test world before trusting your main save to the update.
@@ -157,13 +155,15 @@ For multiplayer, start with matching server and client releases. Matching versio
 - Keep configs, datapacks, worldgen dependencies, and server files aligned.
 - Back up worlds before updates, migrations, config edits, or mod removals.
 - Test startup, world generation, joining, voice chat, structures, dimensions, and respawning before inviting players.
-- Do not upload client-only shaders, maps, menus, audio, or rendering mods to a dedicated server without confirming server support.
+- Do not upload Compilium or other client-only shaders, maps, menus, audio, or rendering mods to a dedicated server without confirming server support.
 
 For conservative server-pack rules, read [`docs/server-pack-guide.md`](./docs/server-pack-guide.md).
 
 <!-- sponsor:bisecthosting:start -->
-[![Make a Still Watching server and get 25 percent off with BisectHosting](https://media.forgecdn.net/attachments/description/1420406/description_0434b1be-41ee-4fa8-a2f5-177b2fe87c95.png)](https://url-shortener.curseforge.com/AZDOs)
+[![Make a Still Watching server and get 25 percent off with BisectHosting](./bisecthosting-banner-old.png)](https://url-shortener.curseforge.com/AZDOs)
 <!-- sponsor:bisecthosting:end -->
+
+Affiliate link: purchases may support the creator; the advertised offer is subject to provider terms.
 
 ---
 
@@ -173,13 +173,13 @@ Before opening an issue, reproduce the problem on a clean CurseForge installatio
 
 Include:
 
-- Pack version, for example `Still Watching V2.0.2`.
+- Pack version, for example `Still Watching V3.0.0`.
 - Launcher, Minecraft, Forge, Java, and operating-system details.
 - Singleplayer or multiplayer status.
 - Server host and RAM when relevant.
 - Crash report or `latest.log`.
 - Exact reproduction steps.
-- Whether the world was created on V2.0.0 or migrated from an older release.
+- Whether the world was created on V3.0.0 or migrated from an older release.
 - Any extra mods, shaders, resource packs, or config edits.
 
 Attach the full log when available; a screenshot of the final error line often misses the cause.
@@ -191,11 +191,11 @@ Attach the full log when available; a screenshot of the final error line often m
 | Path | Purpose |
 | --- | --- |
 | [`README.md`](./README.md) | GitHub landing page. |
-| [`CHANGELOG.md`](./CHANGELOG.md) | V2.0.2 maintenance notes and earlier release history. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.0 changes and earlier release history. |
 | [`installation-guide.md`](./installation-guide.md) | Install, migrate, back up, update, and troubleshoot. |
-| [`latest-modlist.md`](./latest-modlist.md) | V2.0.1 project inventory; exact V2.0.2 versions pending comparison. |
+| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory; exact file versions pending verification. |
 | [`docs/server-pack-guide.md`](./docs/server-pack-guide.md) | Conservative dedicated-server guidance. |
-| [`curseforge-description.html`](./curseforge-description.html) | CurseForge description source (V2.0.1 snapshot). |
+| [`curseforge-description.html`](./curseforge-description.html) | CurseForge description source (V3.0.0). |
 | [`SUPPORT.md`](./SUPPORT.md) | Support boundaries and evidence checklist. |
 | [`SECURITY.md`](./SECURITY.md) | Official-source and security-reporting policy. |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Contribution and validation rules. |

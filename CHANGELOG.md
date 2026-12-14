@@ -13,16 +13,77 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Field | Value |
 | --- | --- |
 | Project | Still Watching |
-| Current documented release | Still Watching V2.0.2 |
-| Inventory baseline | Still Watching V2.0.1 |
+| Current documented release | Still Watching V3.0.0 |
+| Inventory baseline | Still Watching V3.0.0 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
 | Java | Java `17` where required |
 | CurseForge Project ID | `1420406` |
-| RAM | `5 GB` minimum; `6–8 GB` preferred |
-| Documented content entries | 80 mods, libraries, shaders, and resource packs (V2.0.1 inventory) |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred |
+| Documented content entries | 63 mods, libraries, shaders, and resource packs (V3.0.0 inventory) |
 | Official playable release source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching/files) |
 | Repository license | Apache-2.0 for original repository files only |
+
+---
+
+## Still Watching V3.0.0 — The Survival Reborn Update
+
+V3.0.0 restructures the modpack around native progression, adaptive rendering and a focused horror-survival selection. This entry documents the maintainer-supplied inventory; consult CurseForge for publication status and exact file versions.
+
+### Highlights
+
+- Still Watching Core replaces the FTB quest framework with the Survivor's Archive: 128 quests in four chapters, connected objectives, persistent progress and rewards.
+- Compilium replaces standalone Embeddium and introduces core rendering optimizations, local adaptive Smart AI, configurable FPS targets and an advanced Performance HUD.
+- Valhelsia Structures returns; Terralith, Incendium, Nullscape, Explorify and Towns and Towers remain.
+- Backpacked replaces Traveler's Backpack. Framework and MezzConfig join the selection.
+- Five optional shaders remain: Zepholume, Spooklementary, Insanity, Hysteria and Complementary Reimagined.
+- The horror roster is refined, with The Mimicer removed.
+
+### Added — 6
+
+- [Still Watching Core (by Soumyajit)](https://www.curseforge.com/minecraft/mc-mods/still-watching-core)
+- [Compilium - AI Powered Optimizations (by Soumyajit)](https://www.curseforge.com/minecraft/mc-mods/compilium)
+- [Backpacked (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/backpacked)
+- [Valhelsia Structures (by ValhelsiaTeam)](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures)
+- [Framework (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/framework)
+- [MezzConfig (by mezz)](https://www.curseforge.com/minecraft/mc-mods/mezzconfig)
+
+### Removed — 23
+
+- [Architectury API (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
+- [Complementary Shaders - Unbound (by EminGT)](https://www.curseforge.com/minecraft/shaders/complementary-unbound)
+- [Dungeons and Taverns (by Nova_Wostra)](https://www.curseforge.com/minecraft/mc-mods/dungeons-and-taverns)
+- [Dynamic Lights (by atomicstrykergrumpy)](https://www.curseforge.com/minecraft/mc-mods/dynamic-lights)
+- [Embeddium (by FiniteReality)](https://www.curseforge.com/minecraft/mc-mods/embeddium)
+- [Euphoria Patches (by SpacEagle17)](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches)
+- [Exposure (by mortuusars)](https://www.curseforge.com/minecraft/mc-mods/exposure)
+- [Exposure Catalog (by mortuusars)](https://www.curseforge.com/minecraft/mc-mods/exposure-catalog)
+- [FerriteCore ((Neo)Forge) (by malte0811)](https://www.curseforge.com/minecraft/mc-mods/ferritecore)
+- [FPS Reducer (by bre2el)](https://www.curseforge.com/minecraft/mc-mods/fps-reducer)
+- [FTB Library (NeoForge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
+- [FTB Quests (NeoForge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge)
+- [FTB Teams (NeoForge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge)
+- [FTB XMod Compat (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat)
+- [HT's TreeChop (by hammertater)](https://www.curseforge.com/minecraft/mc-mods/treechop)
+- [ImmediatelyFast (by RaphiMC)](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast)
+- [Just Zoom (by Keksuccino)](https://www.curseforge.com/minecraft/mc-mods/just-zoom)
+- [Lithostitched (by Apollo)](https://www.curseforge.com/minecraft/mc-mods/lithostitched)
+- [ModernFix (by embeddedt)](https://www.curseforge.com/minecraft/mc-mods/modernfix)
+- [Tectonic (by Apollo)](https://www.curseforge.com/minecraft/mc-mods/tectonic)
+- [TerraBlender (Forge) (by TheAdubbz)](https://www.curseforge.com/minecraft/mc-mods/terrablender)
+- [The Mimicer (Horror) (by SWKE_)](https://www.curseforge.com/minecraft/mc-mods/the-mimicer)
+- [Traveler's Backpack (by Tiviacz1337)](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)
+
+**Net change:** 80 → 63 entries (57 retained, 6 added, 23 removed; 21.25% fewer entries). Compared with documented V2.0.1 project identities, not audited V2.0.2 or V3.0.0 file manifests.
+
+### Migration and Validation
+
+- Back up existing worlds and profiles; start a new world in a clean V3.0.0 profile.
+- Empty Traveler's Backpack before testing a disposable migrated save.
+- Do not expect FTB progression to transfer; removed content and terrain changes may affect saves.
+- Do not install standalone Embeddium or Rubidium alongside Compilium.
+- Verify exact file IDs, loader compatibility, client startup, new-world generation, quests, shaders and dedicated-server setup separately.
+- No quantified FPS, memory or stability gain is established by this project-list comparison.
 
 ---
 
@@ -202,7 +263,7 @@ For the cleanest upgrade:
 
 V1.1.2 was the previous documented release and the last release before the V2.0.0 world-generation, mapping, performance, and content overhaul.
 
-Players keeping V1.1.2 worlds should preserve backups before testing V2.0.0. Older releases receive best-effort support; V2.0.2 is the current documented release.
+Players keeping V1.1.2 worlds should preserve backups before testing V2.0.0. Older releases receive best-effort support; V2.0.2 was the documented release at that point.
 
 ---
 
