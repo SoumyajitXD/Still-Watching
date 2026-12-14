@@ -17,8 +17,8 @@ It does **not** build Minecraft, Forge, Java, Gradle, Maven, npm packages, or pr
 | Loader | Forge |
 | Java | Java `17` where required |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V2.0.2 |
-| RAM | `5 GB` minimum; `6–8 GB` preferred |
+| Current documented release | Still Watching V3.0.0 |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
 The CI should enforce consistency around this baseline, not pretend to validate every third-party mod or runtime behavior.
@@ -99,16 +99,16 @@ CurseForge, shields, and CDN hosts can rate-limit or block CI user agents. Valid
 
 ## Release Consistency Checks
 
-The documented public release is V2.0.2. The checked-in CurseForge HTML and latest repository ZIP are V2.0.1 snapshots. CI checks those snapshots against explicit metadata fields (`description_release` and `archive_release`) rather than requiring a public release to have a matching repository archive. All ZIPs still receive structural checks, and the pinned archive receives CRC and manifest checks when applicable. Historical references remain valid in migration notes and changelog history.
+The documented release, inventory and checked-in CurseForge HTML now describe V3.0.0. No V3.0.0 repository ZIP is supplied. The existing `archive_release` pin remains V2.0.1 for CRC and manifest checks; V2.0.2 is also present in the archive directory. CI checks all ZIPs structurally. Do not advance the archive pin until an appropriate archive is supplied and reviewed.
 
 Human review should confirm:
 
-- the V2.0.1 inventory has 80 documented entries;
-- V2.0.0 additions and removals are reflected in the changelog;
-- README and CurseForge source describe Terralith, Tectonic, Incendium, Nullscape, Xaero's maps, and the optimization stack;
-- migration docs warn about new worlds and JourneyMap data;
-- server docs mention worldgen and dimension smoke tests;
-- no removed mod is still advertised as current content.
+- the V3.0.0 inventory has 63 distinct entries, with 6 additions, 23 removals and 57 retained against documented V2.0.1;
+- the changelog preserves historical releases;
+- README and CurseForge source describe the native Archive, Compilium, five shader choices and revised generation stack;
+- migration docs warn about worlds, backpacks and FTB progression;
+- dedicated-server docs distinguish client-only Compilium from Still Watching Core and do not claim untested support;
+- documentation and archive metadata remain distinct from actual CurseForge publication.
 
 ---
 

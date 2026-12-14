@@ -60,7 +60,7 @@ body:
     attributes:
       label: Still Watching version / CurseForge file
       description: Use the exact CurseForge file/version shown.
-      placeholder: "Example: V2.0.0 / CurseForge file name"
+      placeholder: "Example: V3.0.0 / CurseForge file name"
     validations:
       required: true
 
