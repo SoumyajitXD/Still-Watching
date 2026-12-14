@@ -17,8 +17,8 @@ For help with **Still Watching**, reproduce the problem on a clean CurseForge pr
 | Java | Java `17` where required |
 | Official playable release | CurseForge |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V2.0.2 |
-| RAM | `5 GB` minimum; `6–8 GB` preferred |
+| Current documented release | Still Watching V3.0.0 |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Latest CurseForge release | Primary support target |
 | Older releases | Best-effort support |
 | GitHub ZIP | Not the recommended playable install source |
@@ -31,28 +31,15 @@ Install playable releases from CurseForge:
 
 ---
 
-## V2.0.2 Support Boundaries
+## V3.0.0 Support Boundaries
 
-V2.0.2 updates selected bundled mod versions. Exact mod file changes have not been independently compared. V2.0.1 added Zepholume Shaders and Configured and removed Chloride and TACZ: Durability; those historical removals alone are not a bug.
+The documented V3.0.0 inventory contains 63 project entries, not audited file versions. Check the actual CurseForge release. Still Watching Core, Compilium and the revised world-generation selection are central to this update.
 
-Report the actual installed CurseForge file, Forge build, and whether the issue reproduces on a clean V2.0.2 profile. Include the previous working release for regressions. No V2.0.2 performance or dedicated-server compatibility has been established by this documentation update.
+Report the actual installed CurseForge file, Forge build and whether the issue reproduces in a clean profile. For quest problems, include the quest ID, objective, progress, reward and whether the issue persists after reconnecting. For performance issues, include Compilium profile, FPS target, shader and render/simulation distance; include logs and reproducible measurements. No dedicated-server qualification or quantified performance gain is established by this documentation update.
 
----
+### Migration Support
 
-## V2.0.0 Migration Support
-
-V2.0.0 changes the Overworld, Nether, End, structure set, map system, and optimization stack.
-
-Before reporting an update problem:
-
-1. Back up the V1.1.2 instance and world.
-2. Install the current V2.0.x release as a fresh CurseForge profile.
-3. Test a newly created world on the selected release.
-4. Do not copy the entire old `config/` folder over the new release.
-5. Test migrated worlds only from disposable copies.
-6. Remember that JourneyMap data does not automatically transfer to Xaero's maps.
-
-Terrain seams and changes in unexplored chunks can result from migrating an old world across a major world-generation update. Restoring a backup or starting a new world may be the only reliable options.
+Back up the original profile and world, empty old backpacks and start a fresh V3.0.0 world. Do not copy the entire old config folder, install standalone Embeddium alongside Compilium or assume FTB quest progress transfers. Test migrated saves only from disposable copies; retain legacy JourneyMap data separately. Terrain seams and missing content may require restoring a backup or starting a new world.
 
 ---
 

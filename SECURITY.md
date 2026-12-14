@@ -22,8 +22,8 @@ Install playable releases from the official CurseForge project:
 | Loader | Forge |
 | Java | Java `17` where required |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V2.0.2 |
-| RAM | `5 GB` minimum; `6–8 GB` preferred |
+| Current documented release | Still Watching V3.0.0 |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
 The GitHub repository contains documentation, validation, screenshots, release metadata, and issue tracking. The GitHub ZIP is **not** the recommended playable installer and is not an official server pack.
@@ -41,7 +41,7 @@ If someone tells players to install Still Watching from a random ZIP, mirror, re
 | GitHub ZIP or source download | Not a supported playable install |
 | Third-party reuploads, mirrors, or modified packs | Not supported |
 
-V2.0.2 is the current documentation baseline. Older releases may still receive attention when a report is clear and useful.
+V3.0.0 is the current documentation baseline; the latest published CurseForge release remains the primary security-support target. Older releases may still receive attention when a report is clear and useful.
 
 ---
 
@@ -71,7 +71,7 @@ These belong in normal support or bug channels:
 - low FPS, lag, or memory pressure;
 - server startup failures;
 - broken configs;
-- expected terrain seams after migrating an old world to V2.0.0;
+- expected terrain seams after migrating an old world to V3.0.0;
 - JourneyMap data not transferring to Xaero's maps;
 - unexpected horror-mob behavior;
 - issues caused by extra mods, shaders, resource packs, cracked launchers, or modified pack files.

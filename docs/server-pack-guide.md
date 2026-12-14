@@ -2,7 +2,7 @@
 
 # Server Pack Guide
 
-This guide covers **Still Watching V2.0.x**, including V2.0.2, dedicated servers on Minecraft `1.20.1` with Forge and Java `17` where required.
+This guide covers **Still Watching V3.0.0** dedicated-server planning on Minecraft `1.20.1` with Forge and Java `17` where required.
 
 Use CurseForge as the source of playable files. The GitHub ZIP is not the recommended playable installer and is not a server pack.
 
@@ -17,27 +17,28 @@ Use CurseForge as the source of playable files. The GitHub ZIP is not the recomm
 | Loader | Forge |
 | Java | Java `17` where required |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V2.0.2 |
-| RAM | `5 GB` minimum; `6–8 GB` preferred for small groups |
+| Current documented release | Still Watching V3.0.0 |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred for small groups |
 | Repository license | Apache-2.0 for original repository files only |
 
 > [!WARNING]
-> V2.0.0 changes Overworld, Nether, End, and structure generation. Back up existing server worlds and test migrations in a disposable copy. A new world is strongly recommended.
+> V3.0.0 changes world generation, progression and inventory systems. Back up existing server worlds and test migrations in a disposable copy. A new world is strongly recommended.
 
 Start with the simplest supported installation method. Only assemble a server manually if you can verify the required mods and configs.
 
 ---
 
-## V2.0.2 Compatibility Note
+## V3.0.0 Compatibility Note
 
-V2.0.2 updates selected mod versions. A matching dedicated-server pack and runtime compatibility have not been verified here.
+A matching dedicated-server pack and runtime compatibility have not been verified by this documentation update.
 
 - Use the exact selected release and matching Forge build on server and clients.
-- Keep shader packs out of the dedicated server's mod directory. Check each mod's distribution-side requirements.
-- Verify the exact Forge 1.20.1 artifacts, including FTB entries whose project titles mention NeoForge.
-- Back up the server and test startup, joining, world generation, dimension travel, and voice chat before replacing the live instance.
+- Install the matching Still Watching Core version on both sides; verify its quest synchronization and persistence.
+- Compilium is client-side. Exclude it and standalone Embeddium from dedicated servers; verify Oculus and each other client-only component's distribution side.
+- Verify the actual Forge 1.20.1 artifacts and required dependencies. FTB Quests is no longer part of this inventory.
+- Test startup, joining, world generation, dimension travel, quest progress, rewards, reconnecting and voice chat.
 
-Do not assume a client release automatically provides an official server pack.
+A client release does not automatically provide an official server pack.
 
 ---
 
@@ -59,27 +60,20 @@ Use the manual path only if you can verify each required dependency and configur
 2. Keep the server, every client, configs, datapacks, and modpack version matched.
 3. Match Minecraft `1.20.1` and the required Forge build.
 4. Back up worlds before updates, migrations, config edits, or mod removals.
-5. Do not copy the entire V1.1.2 configuration set into the new installation.
+5. Do not copy the entire older configuration set into the new installation.
 6. Do not upload client-only visual, shader, UI, map, menu, audio-only, or rendering files unless the author explicitly supports them server-side.
 7. Test startup, world generation, joining, voice chat, structures, Nether travel, End travel, respawn, and map-independent gameplay before inviting players.
 8. Keep logs. A crash without logs is not actionable.
 
 ---
 
-## V2.0.0 World-Generation Warning
+## V3.0.0 World-Generation Warning
 
-The V2.0.0 server world depends on a changed generation stack, including Terralith, Tectonic, Incendium, Nullscape, Lithostitched, Dungeons and Taverns, Explorify, and Towns and Towers.
+The documented V3.0.0 selection retains Terralith, Incendium, Nullscape, Explorify and Towns and Towers, reintroduces Valhelsia Structures and removes Tectonic, Lithostitched, TerraBlender and Dungeons and Taverns.
 
-Migrating a V1.1.2 world can cause:
+Migrating an older world may cause terrain seams, removed content, missing registry entries and changed structure placement. FTB quest progress is not expected to transfer; empty old backpacks before migrating.
 
-- hard borders between old and new terrain;
-- different biome layouts in unexplored chunks;
-- changed Nether and End generation;
-- removed-mod blocks or structures remaining in generated chunks;
-- new structures appearing only in newly generated areas;
-- increased CPU pressure while several players generate new terrain.
-
-A new V2.0.0 world is recommended. If you need to keep an old world, test a disposable copy first and expect some terrain borders to remain.
+A new V3.0.0 world is recommended. Test only a disposable copy of an existing world and retain the original backup.
 
 ---
 
@@ -88,7 +82,7 @@ A new V2.0.0 world is recommended. If you need to keep an old world, test a disp
 1. Open the hosting control panel.
 2. Find the **CurseForge**, **Modpacks**, or **Modpack Installer** area.
 3. Search for **Still Watching**.
-4. Select **V2.0.2** or the exact release used by every client.
+4. Select **V3.0.0** once available or the exact release used by every client.
 5. Install the pack.
 6. Start the server once.
 7. Check the console for missing dependencies, wrong Java, memory errors, or worldgen failures.
@@ -183,6 +177,8 @@ Stop the server cleanly before copying these files. Keep at least one backup out
 - [ ] End portal travel works.
 - [ ] Voice chat is configured and tested when used.
 - [ ] Respawn works.
+- [ ] Native quest synchronization, reward claims and progress persistence work after reconnect and restart.
+- [ ] Client-only Compilium is absent from the dedicated server.
 - [ ] Logs are accessible.
 - [ ] Backups exist outside the live server folder.
 
@@ -206,7 +202,7 @@ These checks cover basic startup and gameplay, not long-session stability or loa
 
 ## RAM and Hosting Notes
 
-The pack baseline is `5 GB` minimum and `6–8 GB` preferred. Server needs depend on player count, view distance, world generation, structures, exploration speed, and host CPU quality.
+The suggested starting client allocation is `5 GB`, with `6–8 GB` preferred where system RAM permits. Server allocations below are starting points, not qualified minimums. Server needs depend on player count, view distance, world generation, structures, exploration speed, and host CPU quality.
 
 Start conservative:
 

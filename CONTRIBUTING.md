@@ -17,8 +17,8 @@ Bug reports, documentation fixes, metadata corrections and improvements to the r
 | Java | Java `17` where required |
 | Official playable release | CurseForge |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V2.0.2 |
-| RAM | `5 GB` minimum; `6–8 GB` preferred |
+| Current documented release | Still Watching V3.0.0 |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
 Install from CurseForge when testing playable behavior. The GitHub ZIP is repository source content, not the recommended playable installer.
@@ -27,25 +27,21 @@ Install from CurseForge when testing playable behavior. The GitHub ZIP is reposi
 
 ## Release Documentation
 
-V2.0.2 is a minor mod-version update. The documented V2.0.1 inventory remains the project-list reference until the exact V2.0.2 manifest can be compared.
+V3.0.0 is documented from the maintainer-supplied 63-entry project inventory. Do not claim exact file versions, CurseForge publication or runtime qualification without evidence.
 
-Keep the public release version, the checked-in description snapshot and the archived release version distinct in [project metadata](./.github/ci/project-metadata.json). Update each only when its corresponding source changes. Do not equate publication with runtime qualification.
+Keep the documented release, inventory, checked-in description snapshot and pinned archive version distinct in [project metadata](./.github/ci/project-metadata.json). Update each only when its corresponding source changes. Do not equate publication with runtime qualification.
 
 ---
 
-## V2.0.0 Context
+## V3.0.0 Context
 
-The V2.0.x series builds on the V2.0.0 rebuild:
+- Still Watching Core owns progression through the Survivor's Archive; FTB Quests is no longer included.
+- Compilium integrates the renderer and adaptive performance controls; do not reintroduce standalone Embeddium or incompatible renderer extensions.
+- Terralith, Incendium, Nullscape, Valhelsia Structures, Explorify and Towns and Towers form the revised generation selection.
+- Backpacked replaces Traveler's Backpack.
+- Preserve creator credits and verify exact file IDs, dependency requirements and distribution sides before changing the inventory.
 
-- Terralith and Tectonic drive Overworld generation.
-- Incendium and Nullscape overhaul the Nether and End.
-- Lithostitched supports the world-generation stack.
-- Dungeons and Taverns, Explorify, and Towns and Towers provide structures.
-- Xaero's Minimap and World Map replace JourneyMap.
-- ImmediatelyFast, FerriteCore, ModernFix, FPS Reducer and Embeddium form the documented V2.0.1 optimization stack. Chloride was removed in V2.0.1.
-- The One Who Watches is part of the current horror roster.
-
-Do not reintroduce removed V1.1.2 systems casually. Check dependencies and test compatibility before proposing a mod change.
+Do not assume that Compilium covers every removed optimization mod's behavior. Verify performance claims and compatibility through reproducible testing.
 
 ---
 
@@ -65,7 +61,7 @@ Good contributions usually include:
 
 - documentation fixes for players, server admins, contributors, or maintainers;
 - reproducible bug reports with logs and clean-install testing;
-- V2.0.0 migration guidance backed by actual testing;
+- V3.0.0 migration guidance backed by actual testing;
 - world-generation compatibility notes backed by evidence;
 - server-pack corrections backed by dedicated-server testing;
 - mod metadata corrections backed by source or release evidence;
@@ -153,7 +149,7 @@ Changes involving mods, sides, dependencies, loaders, world generation, or serve
 4. Preserve third-party names, links, credits, and permission notes.
 5. Regenerate derived docs when source data changes.
 6. Validate before committing.
-7. Test V2.0.0 worldgen changes in new worlds and disposable migrated copies.
+7. Test V3.0.0 worldgen changes in new worlds and disposable migrated copies.
 8. Test dedicated-server changes on a dedicated server or clearly mark them unverified.
 
 ---

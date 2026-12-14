@@ -4,7 +4,7 @@
 
 This guide covers installing, updating, migrating, backing up, troubleshooting, and hosting **Still Watching**, a Minecraft Java Edition horror-survival modpack by **Soumyajit** for **Minecraft `1.20.1`** on **Forge**.
 
-Current documented release: **Still Watching V2.0.2**.
+Current documented release: **Still Watching V3.0.0**.
 
 ---
 
@@ -17,8 +17,8 @@ Current documented release: **Still Watching V2.0.2**.
 | Loader | Forge |
 | Java | Java `17` if the launcher or server asks |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V2.0.2 |
-| RAM | `5 GB` minimum; `6–8 GB` preferred |
+| Current documented release | Still Watching V3.0.0 |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
 > [!IMPORTANT]
@@ -27,7 +27,7 @@ Current documented release: **Still Watching V2.0.2**.
 <!-- Separate independent alerts for Markdown rendering and MD028 lint. -->
 
 > [!WARNING]
-> V2.0.0 changes Overworld, Nether, End, structure, and mapping systems. A new world is strongly recommended. Back up old worlds before testing the update.
+> V3.0.0 changes world generation, quest progression, backpacks and rendering. A fresh profile and new world are strongly recommended. Back up old worlds before testing the update.
 
 ---
 
@@ -56,7 +56,7 @@ If GitHub and CurseForge disagree about a playable release, trust CurseForge fir
 | Loader | Forge |
 | Recommended installer | CurseForge App |
 | Java | Java `17` if the launcher or server asks |
-| RAM | `5 GB` minimum; `6–8 GB` preferred |
+| RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Disk space | `5–10 GB` recommended |
 | Internet | Required for download and dependency installation |
 | Audio | Headphones recommended for direction and atmosphere |
@@ -76,7 +76,7 @@ Leave enough memory for Windows or your operating system and any background appl
    - Creator: **Soumyajit**.
    - Minecraft: **`1.20.1`**.
    - Loader: **Forge**.
-5. Install **Still Watching V2.0.2** or the newest compatible release.
+5. Install **Still Watching V3.0.0** once available, or the intended compatible release.
 6. Allocate RAM if needed.
 7. Launch once with **no extra mods, shaders, resource packs, or config edits**.
 8. Create a new test world.
@@ -86,52 +86,30 @@ Confirm that the unmodified pack works before testing additional mods or setting
 
 ---
 
-## Updating to V2.0.2
+## Updating to V3.0.0
 
-V2.0.2 is a minor update to selected bundled mod versions. V2.0.1 previously added Zepholume Shaders and Configured and removed Chloride and TACZ: Durability.
+V3.0.0 replaces the FTB quest framework and standalone Embeddium, changes backpacks and revises world generation.
 
-1. Back up the previous profile, worlds, configs, and personal settings.
-2. Install the exact V2.0.2 CurseForge release in a separate profile before replacing a working instance.
-3. Launch without extra mods or shaders, then test a new world and a disposable copy of the old save.
-4. Verify the required Forge build and dependencies from the selected release.
-5. Match the exact pack version on all multiplayer clients and the server, if applicable.
+1. Back up the previous profile, worlds, configs and personal settings.
+2. Empty Traveler's Backpack into safe vanilla storage in the old profile before attempting migration.
+3. Install the exact V3.0.0 CurseForge release in a separate profile once available.
+4. Launch without extra mods or shaders and create a new test world.
+5. Open the Survivor's Archive (J by default); test progress and rewards. FTB progress is not expected to transfer.
+6. Review Compilium settings via Options → Video Settings → Open Dashboard; do not add standalone Embeddium, Rubidium or incompatible renderer extensions.
+7. Test old saves only from disposable copies. Removed items and blocks, terrain borders and missing registry entries are possible.
+8. Match required Forge and pack versions for multiplayer; verify server support separately.
 
-If the update fails, return to the previous profile and restore the untouched backup. Do not open a world saved by the newer release in the older profile just to roll back.
+If an update fails, restore the untouched backup in the original profile. Do not downgrade a save modified by V3.0.0.
 
-Do not assume a minor update guarantees world or configuration compatibility. See the [changelog](./CHANGELOG.md) and [V2.0.1 content inventory](./latest-modlist.md) for context.
-
----
-
-## Updating from V1.1.2
-
-The safest migration is a fresh profile, not an overwrite.
-
-1. Back up the complete V1.1.2 instance.
-2. Back up every important world separately.
-3. Preserve the old `journeymap/` folder if its waypoints or map tiles matter.
-4. Install the current V2.0.x release as a fresh CurseForge profile.
-5. Do **not** copy the entire old `config/` folder into the new profile.
-6. Reapply only personal settings you understand, such as keybinds, shader choice, voice-chat preferences, and graphics options.
-7. Create a new world for the intended V2.0.0 terrain and structure experience.
-8. Test an old world only from a disposable copy.
+See the [changelog](./CHANGELOG.md) and [V3.0.0 content inventory](./latest-modlist.md).
 
 ### Why a New World Is Recommended
 
-V2.0.0 replaces or adds major world-generation systems:
-
-- Terralith and Tectonic reshape the Overworld.
-- Incendium changes Nether generation.
-- Nullscape changes End generation.
-- Dungeons and Taverns changes the structure mix.
-- Several V1.1.2 biome and structure mods were removed.
-
-Old worlds can show hard chunk borders, changed biome transitions, new structures only in unexplored chunks, removed-mod remnants, and inconsistent dimension generation.
+Terralith, Incendium and Nullscape remain, while Tectonic, Lithostitched, TerraBlender and Dungeons and Taverns are removed and Valhelsia Structures returns. Changed generation and removed content can affect previously explored and new chunks.
 
 ### JourneyMap to Xaero's Maps
 
-JourneyMap was removed. V2.0.0 uses Xaero's Minimap and Xaero's World Map.
-
-JourneyMap data does not automatically migrate. Keep the old `journeymap/` folder as an archive if you need its waypoints or explored map tiles.
+For older V1.1.2 profiles, keep the legacy `journeymap/` folder separately. JourneyMap data does not automatically migrate to Xaero's maps.
 
 ---
 
@@ -150,17 +128,17 @@ JourneyMap data does not automatically migrate. Keep the old `journeymap/` folde
 | `6 GB` | `6144 MB` |
 | `8 GB` | `8192 MB` |
 
-Allocating more RAM than needed does not guarantee better performance. Leave memory for the operating system, background apps and integrated graphics. On an 8 GB PC, start at 5 GB rather than assigning 6–8 GB and forcing the system to page to disk. If the pack still runs out of memory, close background apps and test without optional shaders.
+These are starting recommendations, not validated V3.0.0 requirements. Allocating more RAM than needed does not guarantee better performance. Leave memory for the operating system, background apps and integrated graphics. On an 8 GB PC, start at 5 GB rather than assigning 6–8 GB and forcing the system to page to disk. If the pack still runs out of memory, close background apps and test without optional shaders.
 
 ---
 
 ## First Launch Checklist
 
 - [ ] Installed through CurseForge.
-- [ ] V2.0.2 or the intended release selected.
+- [ ] V3.0.0 or the intended release selected.
 - [ ] No extra mods.
 - [ ] No extra shaders or resource packs.
-- [ ] No copied V1.1.2 config folder.
+- [ ] No copied old configuration folder.
 - [ ] Minecraft `1.20.1` confirmed.
 - [ ] Forge profile confirmed.
 - [ ] Java `17` used if required.
@@ -169,6 +147,8 @@ Allocating more RAM than needed does not guarantee better performance. Leave mem
 - [ ] Overworld generation works.
 - [ ] Nether and End portals work in testing.
 - [ ] Xaero's Minimap and World Map open correctly.
+- [ ] Survivor's Archive objectives, rewards and persistence work in a test world.
+- [ ] Compilium dashboard and Performance HUD work.
 - [ ] Audio works.
 - [ ] FPS is playable.
 - [ ] Game exits normally.
@@ -188,7 +168,7 @@ Back up before updates, server moves, config edits, world migrations, mod remova
 | `defaultconfigs/` | Default templates for new worlds or servers |
 | `saves/<world>/serverconfig/` | Per-world server configs, included in a complete world backup |
 | `journeymap/` | Legacy V1.1.2 map data, if present |
-| Xaero map folders | V2.0.0 minimap and world-map data, if present |
+| Xaero map folders | Xaero minimap and world-map data, if present |
 | `screenshots/` | Screenshots you care about |
 | Server world folder | Dedicated server world data |
 | `ops.json` | Server operator list |
@@ -198,7 +178,7 @@ Back up before updates, server moves, config edits, world migrations, mod remova
 Example backup name:
 
 ```text
-Still-Watching-worldname-before-v2.0.0-migration.zip
+Still-Watching-worldname-before-v3.0.0-migration.zip
 ```
 
 Exit Minecraft or stop the dedicated server before copying world files. Keep a backup outside the live instance and test extraction into a separate folder before relying on it.
@@ -207,7 +187,7 @@ Exit Minecraft or stop the dedicated server before copying world files. Keep a b
 
 ## Multiplayer and Server Setup
 
-Still Watching multiplayer works only when **every client and the server use matching pack version, Minecraft version, Forge version, required mods, datapacks, and configs**.
+For multiplayer, ensure **every client and the server use matching pack version, Minecraft version, Forge version, required mods, datapacks, and configs**.
 
 Recommended paths:
 
@@ -227,7 +207,7 @@ Start with a clean CurseForge profile.
 | --- | --- |
 | Crash on launch | Reinstall through CurseForge, remove extras, allocate `5 GB+`, use Java `17` if asked, then inspect logs. |
 | Crash while creating a world | Test a new clean profile and inspect the first worldgen-related error in `latest.log`. |
-| Broken old-world terrain | Restore the backup or use a new V2.0.0 world; terrain seams are expected after major generator changes. |
+| Broken old-world terrain | Restore the backup or use a new V3.0.0 world; terrain seams are expected after major generator changes. |
 | Missing JourneyMap data | Open the old V1.1.2 profile; JourneyMap data does not automatically transfer to Xaero's maps. |
 | Low FPS | Lower render distance, reduce shader settings, test without shaders, and include hardware/settings in reports. |
 | Server mismatch | Match pack version, Forge version, configs, worldgen files, and required mods on server and clients. |
@@ -241,13 +221,13 @@ Before opening an issue, reproduce the problem on a clean CurseForge install whe
 
 Include:
 
-- Pack version, for example `Still Watching V2.0.2`.
+- Pack version, for example `Still Watching V3.0.0`.
 - Launcher used.
 - Minecraft and Forge versions.
 - Java version, if relevant.
 - Operating system.
 - Singleplayer or multiplayer.
-- Whether the world was newly created or migrated from V1.1.2.
+- Whether the world was newly created or migrated from an older release.
 - Server host and RAM, if relevant.
 - Crash report or `latest.log`.
 - Steps to reproduce.
