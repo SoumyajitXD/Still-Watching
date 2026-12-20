@@ -13,7 +13,7 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Field | Value |
 | --- | --- |
 | Project | Still Watching |
-| Current documented release | Still Watching V3.0.0 |
+| Current documented release | Still Watching V3.0.1 |
 | Inventory baseline | Still Watching V3.0.0 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
@@ -23,6 +23,48 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Documented content entries | 63 mods, libraries, shaders, and resource packs (V3.0.0 inventory) |
 | Official playable release source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching/files) |
 | Repository license | Apache-2.0 for original repository files only |
+
+---
+
+## Still Watching V3.0.1 — The Refinement Update
+
+V3.0.1 builds on V3.0.0 with three component updates. The maintainer supplied the intended update scope; the component repositories document the changes below. Check CurseForge for actual availability and exact bundled file IDs.
+
+| Component | Previous | Updated |
+| --- | --- | --- |
+| [Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) | V1.0.1 | V1.1.0 |
+| [Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) | V1.0.0 | V1.0.2 |
+| [Zepholume Shaders](https://github.com/SoumyajitXD/Zepholume-Shaders) | V1.1.0 | V1.1.1 |
+
+### Still Watching Core — The Expanded Archive
+
+- Doubled the native campaign from 128 to 256 quests and four to eight chapters.
+- Retained all 128 original quest IDs and added 128 quests.
+- Refined quest rewards, progression, objective indexing and bounded migration caches.
+- Improved accessibility acknowledgement, onboarding and targeted compatibility. The Midnight Lurker compatibility mitigation is specific to version 3.3.7 with Forge 47.4.29.
+- FTB Quests remains unnecessary.
+
+### Compilium — Adaptive Performance
+
+- Improved observation collection at very low FPS, including 5–10 FPS, with bounded collection windows.
+- Improved classification against the configured FPS target and elapsed observation time.
+- Reduced adaptive processing and allocation overhead.
+- Refined suspension, recovery, warm-up and prolonged-stall handling.
+- Refreshed the visual identity in V1.0.2 while retaining the V1.0.1 engineering foundation.
+
+### Zepholume Shaders — Atmospheric Refinements
+
+- Refined the End sky and haze, and corrected the purple rectangular sky-flash artifact while preserving the native flash.
+- Rebalanced cloud-face lighting and softened celestial halos.
+- Adjusted precipitation opacity and water response.
+- Reduced Nether mid-distance haze, warmed bright lava details and refined exposed nighttime ice tint.
+- Retained the five quality profiles and GLSL 330 architecture.
+
+### Upgrade Notes
+
+Back up the V3.0.0 profile and every world. Test a disposable copy, check Archive progress and review Compilium and shader settings. Older V2.x migrations retain the warnings below. Keep matching multiplayer versions; do not add standalone Embeddium or Rubidium.
+
+The V3.0.0 project inventory is the last supplied full list. No additional mod additions/removals, quantified FPS gains, exact distribution contents or pack-wide runtime qualification are established here.
 
 ---
 
