@@ -4,7 +4,7 @@
 
 This guide covers installing, updating, migrating, backing up, troubleshooting, and hosting **Still Watching**, a Minecraft Java Edition horror-survival modpack by **Soumyajit** for **Minecraft `1.20.1`** on **Forge**.
 
-Current documented release: **Still Watching V3.0.0**.
+Current documented release: **Still Watching V3.0.1**.
 
 ---
 
@@ -17,7 +17,7 @@ Current documented release: **Still Watching V3.0.0**.
 | Loader | Forge |
 | Java | Java `17` if the launcher or server asks |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.0 |
+| Current documented release | Still Watching V3.0.1 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -27,7 +27,7 @@ Current documented release: **Still Watching V3.0.0**.
 <!-- Separate independent alerts for Markdown rendering and MD028 lint. -->
 
 > [!WARNING]
-> V3.0.0 changes world generation, quest progression, backpacks and rendering. A fresh profile and new world are strongly recommended. Back up old worlds before testing the update.
+> When upgrading from V2.x, the V3.0.0 overhaul changes world generation, quest progression, backpacks and rendering. A fresh profile and new world are strongly recommended. Back up old worlds before testing the update.
 
 ---
 
@@ -76,7 +76,7 @@ Leave enough memory for Windows or your operating system and any background appl
    - Creator: **Soumyajit**.
    - Minecraft: **`1.20.1`**.
    - Loader: **Forge**.
-5. Install **Still Watching V3.0.0** once available, or the intended compatible release.
+5. Install **Still Watching V3.0.1** once available, or the intended compatible release.
 6. Allocate RAM if needed.
 7. Launch once with **no extra mods, shaders, resource packs, or config edits**.
 8. Create a new test world.
@@ -86,13 +86,24 @@ Confirm that the unmodified pack works before testing additional mods or setting
 
 ---
 
-## Updating to V3.0.0
+## Updating from V3.0.0 to V3.0.1
+
+1. Exit Minecraft and back up your instance and worlds, including the world data containing Archive progression.
+2. Install the exact V3.0.1 CurseForge release when available; keep the earlier profile as a rollback option.
+3. Test a new world and a disposable copy of your existing world.
+4. Open the Archive (J by default), verify prior progress and check the expanded campaign of 256 quests across eight chapters.
+5. Review Compilium V1.0.2 settings and Zepholume V1.1.1 profile. Avoid duplicate versions and incompatible renderer extensions.
+6. For multiplayer, verify matching pack versions and Still Watching Core V1.1.0 on both sides.
+
+If the update fails, restore the untouched backup. Do not downgrade upgraded quest data in place. Exact pack-wide migration and dedicated-server compatibility remain unverified.
+
+## Updating from V2.x (V3.0.0 overhaul)
 
 V3.0.0 replaces the FTB quest framework and standalone Embeddium, changes backpacks and revises world generation.
 
 1. Back up the previous profile, worlds, configs and personal settings.
 2. Empty Traveler's Backpack into safe vanilla storage in the old profile before attempting migration.
-3. Install the exact V3.0.0 CurseForge release in a separate profile once available.
+3. Install the intended V3.x CurseForge release in a separate profile.
 4. Launch without extra mods or shaders and create a new test world.
 5. Open the Survivor's Archive (J by default); test progress and rewards. FTB progress is not expected to transfer.
 6. Review Compilium settings via Options → Video Settings → Open Dashboard; do not add standalone Embeddium, Rubidium or incompatible renderer extensions.
@@ -128,14 +139,14 @@ For older V1.1.2 profiles, keep the legacy `journeymap/` folder separately. Jour
 | `6 GB` | `6144 MB` |
 | `8 GB` | `8192 MB` |
 
-These are starting recommendations, not validated V3.0.0 requirements. Allocating more RAM than needed does not guarantee better performance. Leave memory for the operating system, background apps and integrated graphics. On an 8 GB PC, start at 5 GB rather than assigning 6–8 GB and forcing the system to page to disk. If the pack still runs out of memory, close background apps and test without optional shaders.
+These are starting recommendations, not validated V3.0.1 requirements. Allocating more RAM than needed does not guarantee better performance. Leave memory for the operating system, background apps and integrated graphics. On an 8 GB PC, start at 5 GB rather than assigning 6–8 GB and forcing the system to page to disk. If the pack still runs out of memory, close background apps and test without optional shaders.
 
 ---
 
 ## First Launch Checklist
 
 - [ ] Installed through CurseForge.
-- [ ] V3.0.0 or the intended release selected.
+- [ ] V3.0.1 or the intended release selected.
 - [ ] No extra mods.
 - [ ] No extra shaders or resource packs.
 - [ ] No copied old configuration folder.
@@ -221,7 +232,7 @@ Before opening an issue, reproduce the problem on a clean CurseForge install whe
 
 Include:
 
-- Pack version, for example `Still Watching V3.0.0`.
+- Pack version, for example `Still Watching V3.0.1`.
 - Launcher used.
 - Minecraft and Forge versions.
 - Java version, if relevant.
