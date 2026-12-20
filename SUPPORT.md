@@ -17,7 +17,7 @@ For help with **Still Watching**, reproduce the problem on a clean CurseForge pr
 | Java | Java `17` where required |
 | Official playable release | CurseForge |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.0 |
+| Current documented release | Still Watching V3.0.1 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Latest CurseForge release | Primary support target |
 | Older releases | Best-effort support |
@@ -31,15 +31,15 @@ Install playable releases from CurseForge:
 
 ---
 
-## V3.0.0 Support Boundaries
+## V3.0.1 Support Boundaries
 
-The documented V3.0.0 inventory contains 63 project entries, not audited file versions. Check the actual CurseForge release. Still Watching Core, Compilium and the revised world-generation selection are central to this update.
+The documented V3.0.0 inventory contains 63 project entries, not audited file versions. Check the actual CurseForge release. V3.0.1 updates Still Watching Core to V1.1.0, Compilium to V1.0.2 and Zepholume Shaders to V1.1.1.
 
 Report the actual installed CurseForge file, Forge build and whether the issue reproduces in a clean profile. For quest problems, include the quest ID, objective, progress, reward and whether the issue persists after reconnecting. For performance issues, include Compilium profile, FPS target, shader and render/simulation distance; include logs and reproducible measurements. No dedicated-server qualification or quantified performance gain is established by this documentation update.
 
 ### Migration Support
 
-Back up the original profile and world, empty old backpacks and start a fresh V3.0.0 world. Do not copy the entire old config folder, install standalone Embeddium alongside Compilium or assume FTB quest progress transfers. Test migrated saves only from disposable copies; retain legacy JourneyMap data separately. Terrain seams and missing content may require restoring a backup or starting a new world.
+Back up the original profile and world. V3.0.0 players should verify existing Archive progress in a disposable V3.0.1 copy; V2.x players should empty old backpacks and start a fresh V3.x world. Do not copy the entire old config folder, install standalone Embeddium alongside Compilium or assume FTB quest progress transfers. Test migrated saves only from disposable copies; retain legacy JourneyMap data separately. Terrain seams and missing content may require restoring a backup or starting a new world.
 
 ---
 
@@ -100,7 +100,7 @@ Include a clean-install reproduction and relevant logs before filing an issue.
 2. Launch with no extra mods, shaders, resource packs, or copied configs.
 3. Confirm Minecraft `1.20.1` and the correct Forge environment.
 4. Use Java `17` if required.
-5. Allocate `5 GB` minimum RAM; `6–8 GB` preferred.
+5. Allocate `5 GB` as a starting point; `6–8 GB` preferred.
 6. Create a clean test world.
 7. Reproduce the issue.
 8. Collect `logs/latest.log` and any crash report.
