@@ -2,7 +2,7 @@
 
 **Inventory version:** Still Watching V3.0.0 (project names, not exact file versions)
 
-**Current documented release:** Still Watching V3.0.0
+**Current documented release:** Still Watching V3.0.1
 
 - **Minecraft:** `1.20.1`
 - **Loader:** Forge
@@ -12,7 +12,7 @@
 - **Documented entries:** 63 mods, libraries, shaders, and resource packs
 
 > [!NOTE]
-> This inventory is based on the maintainer-supplied V3.0.0 list, not audited file versions. Check [CurseForge Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for actual availability and bundled files.
+> This inventory is based on the maintainer-supplied V3.0.0 list, not audited file versions. V3.0.1 updates the three components below; an exact V3.0.1 distribution manifest has not been audited. Check [CurseForge Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for actual availability and bundled files.
 
 | Name | CurseForge |
 | --- | --- |
@@ -79,6 +79,16 @@
 | Xaero's Minimap (by xaero96) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) |
 | Xaero's World Map (by xaero96) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) |
 | Zepholume Shaders (by Soumyajit) | [CurseForge](https://www.curseforge.com/minecraft/shaders/zepholume-shaders) |
+
+## V3.0.1 Component Updates
+
+| Component | V3.0.0 | V3.0.1 |
+| --- | --- | --- |
+| Compilium | V1.0.0 | V1.0.2 |
+| Still Watching Core | V1.0.1 | V1.1.0 |
+| Zepholume Shaders | V1.1.0 | V1.1.1 |
+
+No additional project additions or removals have been supplied. The 63-entry table above remains the V3.0.0 inventory baseline.
 
 ## V3.0.0 Changes from Documented V2.x Inventory
 
