@@ -16,7 +16,7 @@
   <a href="https://www.curseforge.com/minecraft/modpacks/still-watching"><img alt="Downloads" src="https://img.shields.io/curseforge/dt/1420406?logo=curseforge&label=Downloads"></a>
   <img alt="Minecraft 1.20.1" src="https://img.shields.io/badge/Minecraft-1.20.1-brightgreen">
   <img alt="Forge" src="https://img.shields.io/badge/Loader-Forge-orange">
-  <img alt="Documented V3.0.0" src="https://img.shields.io/badge/Documented-V3.0.0-fa1d04">
+  <img alt="Documented V3.0.1" src="https://img.shields.io/badge/Documented-V3.0.1-fa1d04">
   <img alt="License" src="https://img.shields.io/badge/License-Apache--2.0-2f81f7">
 </p>
 
@@ -36,26 +36,43 @@
   <img src="./Screenshots/0.jpg" alt="Still Watching atmospheric landscape" width="100%">
 </p>
 
-## V3.0.0 — The Survival Reborn Update
+## V3.0.1 — The Refinement Update
 
-**Survival has a purpose. Fear has a progression.**
+**More progression. Smarter performance. Refined atmosphere.**
 
 Still Watching is a Minecraft Java Edition horror-survival modpack by **Soumyajit** for Minecraft `1.20.1` on **Forge**. Explore fog-covered forests, survive unsettling encounters, establish a sanctuary and progress through a native quest campaign.
 
-| 128 native quests | 4 chapters | 63 content entries | 5 shader choices |
-| --- | --- | --- | --- |
-| Survivor's Archive | Persistent progression | Focused content selection | Optional shaders |
+| 256 native quests | 8 chapters | 5 shader choices |
+| --- | --- | --- |
+| Survivor's Archive | Persistent progression | Optional shaders |
 
 > [!IMPORTANT]
-> V3.0.0 is the documented target release. Check the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for availability. The repository ZIP is not the playable installer or a server pack. A fresh profile and new world are strongly recommended.
+> V3.0.1 is the documented target release. Check the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for availability. The repository ZIP is not the playable installer or a server pack. Back up existing profiles and worlds before upgrading; players coming from V2.x should start a new world.
+
+## What's New in V3.0.1
+
+Three independently developed components have been updated since V3.0.0.
+
+| Component | V3.0.0 | V3.0.1 |
+| --- | --- | --- |
+| [Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) | V1.0.1 | **V1.1.0** |
+| [Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) | V1.0.0 | **V1.0.2** |
+| [Zepholume Shaders](https://github.com/SoumyajitXD/Zepholume-Shaders) | V1.1.0 | **V1.1.1** |
+
+- The Survivor's Archive doubles to 256 quests in eight chapters, retaining the original 128 quest IDs.
+- Compilium improves low-FPS observation, adaptive recovery and workload classification, reduces selected processing overhead and refreshes its visual identity.
+- Zepholume refines skies, weather, water and dimensional atmosphere, correcting the End sky-flash rectangle while preserving the native flash.
+
+These are component-level changes documented by the maintainer and upstream projects. The V3.0.1 distribution manifest has not been independently audited; see [release notes](./CHANGELOG.md) and the [inventory baseline](./latest-modlist.md).
 
 ## The Survivor's Archive
 
-<img src="https://raw.githubusercontent.com/SoumyajitXD/Still-Watching-Core/main/Branding/V1.0.0/Features/06-survivors-archive.jpg" alt="Survivor's Archive concept artwork" width="100%">
+<img src="https://raw.githubusercontent.com/SoumyajitXD/Still-Watching-Core/main/Assets/06-survivors-archive.jpg" alt="Survivor's Archive concept artwork" width="100%">
 
 [Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) replaces FTB Quests with an independently implemented native quest engine.
 
-- 128 quests across four chapters, including optional assignments.
+- 256 quests across eight chapters, with 32 quests per chapter and the original 128 quest identifiers retained.
+- Refined rewards, objective processing, progression safeguards and onboarding.
 - Connected objectives, prerequisites, event-driven progress and persistent saves.
 - Interactive chapter navigation, search, zoom, tracking and rewards.
 - Targeted compatibility systems and pack diagnostics.
@@ -83,23 +100,25 @@ AmbientSounds 6, Presence Footsteps, Sound Physics Remastered and Cave Dweller S
 
 ## Compilium — Every Frame Matters
 
-<img src="https://raw.githubusercontent.com/SoumyajitXD/Compilium/Forge1.20.1/Branding/V1.0.0/compilium-adaptive-optimization.jpg" alt="Compilium adaptive optimization concept artwork" width="100%">
+<img src="https://raw.githubusercontent.com/SoumyajitXD/Compilium/Forge1.20.1/Assets/03-Feature-Cards/Compilium-Feature-Adaptive-Engine.jpg" alt="Compilium adaptive optimization concept artwork" width="100%">
 
 [Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) combines an integrated Embeddium-derived renderer, core optimizations, local adaptive performance policies, configurable FPS targets and advanced frame-time diagnostics. Smart AI does not use an LLM or cloud service.
 
 Open **Options → Video Settings → Open Dashboard** to configure it; press **F8** by default for the Performance HUD. Oculus remains included for shaders. Do not add standalone Embeddium, Rubidium or incompatible renderer extensions.
 
-Performance depends on hardware, settings and workload; fewer content entries do not prove higher FPS or lower memory use.
+V1.0.2 incorporates the V1.0.1 engineering improvements and a refreshed identity. Performance depends on hardware, settings and workload; no fixed FPS or memory gain is promised.
 
 ## Choose Your Atmosphere
 
-- [Zepholume Shaders](https://www.curseforge.com/minecraft/shaders/zepholume-shaders) — developed by Soumyajit.
+<img src="https://raw.githubusercontent.com/SoumyajitXD/Zepholume-Shaders/main/Assets/04-hero-banner.jpg" alt="Zepholume Shaders promotional artwork" width="100%">
+
+- [Zepholume Shaders](https://www.curseforge.com/minecraft/shaders/zepholume-shaders) V1.1.1 — developed by Soumyajit; refined clouds, sky, water, weather and the End flash effect.
 - [Spooklementary](https://www.curseforge.com/minecraft/shaders/spooklementary)
 - [Insanity Shader](https://www.curseforge.com/minecraft/shaders/insanity-shader)
 - [Hysteria Shaders](https://www.curseforge.com/minecraft/shaders/hysteria-shaders)
 - [Complementary Shaders – Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined)
 
-Shaders are optional. Gallery images may depict earlier versions; Core and Compilium illustrations are AI-generated concept artwork, not gameplay screenshots or benchmarks.
+Shaders are optional. Gallery images may depict earlier versions; Core, Compilium and Zepholume illustrations are promotional concept artwork, not gameplay screenshots or benchmarks.
 
 ## Project Snapshot
 
@@ -107,23 +126,31 @@ Shaders are optional. Gallery images may depict earlier versions; Core and Compi
 | --- | --- |
 | Project | Still Watching |
 | Creator | Soumyajit |
-| Current documented release | Still Watching V3.0.0 |
+| Current documented release | Still Watching V3.0.1 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
 | Java | Java `17` |
 | CurseForge Project ID | `1420406` |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred where memory permits |
-| Documented entries | 63 mods, libraries, shader packs and resource packs |
+| Inventory baseline | 63 documented V3.0.0 entries (not an audited V3.0.1 manifest) |
 | Install source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching) |
 | Repository license | Apache-2.0 for original repository files only |
 
 Memory recommendations are starting points, not validated minimum requirements. See the [complete modlist](./latest-modlist.md) and [changelog](./CHANGELOG.md). The inventory is not an audited distribution manifest.
 
+## Upgrading from V3.0.0
+
+- Back up the complete instance and each world before updating.
+- Test a disposable copy first; verify existing quest progress and rewards in the expanded Archive.
+- Review Compilium settings and the selected Zepholume profile. Keep only the intended version of each component.
+- Keep matching pack and Core versions for multiplayer. Dedicated-server compatibility is not independently verified.
+- Restore the pre-update backup if rolling back; do not downgrade an upgraded save in place.
+
 ## Upgrading from V2.x
 
 - Back up the original profile, configurations and every important world.
 - Empty Traveler's Backpack into safe vanilla storage before attempting migration.
-- Install V3.0.0 into a separate profile and create a new world. Removed content and changed generation may affect saves.
+- Install V3.0.1 into a separate profile and create a new world. Removed content and changed generation may affect saves.
 - Do not expect FTB progression to transfer to the Archive.
 - Do not copy the entire old configuration directory or add the former renderer back.
 - Preserve legacy JourneyMap data separately if migrating from V1.1.2.
@@ -136,7 +163,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 1. Install the [CurseForge App](https://www.curseforge.com/download/app).
 2. Open the [Still Watching CurseForge page](https://www.curseforge.com/minecraft/modpacks/still-watching).
 3. Confirm the project is by **Soumyajit**.
-4. Install **Still Watching V3.0.0** once available, or select the intended compatible release.
+4. Install **Still Watching V3.0.1** once available, or select the intended compatible release.
 5. Allocate **`5 GB` as a starting allocation**; use **`6–8 GB`** only if enough memory remains for your operating system.
 6. Use **Java `17`** if the launcher asks.
 7. Launch once clean before adding extra mods, shaders, resource packs, or config edits.
@@ -173,13 +200,13 @@ Before opening an issue, reproduce the problem on a clean CurseForge installatio
 
 Include:
 
-- Pack version, for example `Still Watching V3.0.0`.
+- Pack version, for example `Still Watching V3.0.1`.
 - Launcher, Minecraft, Forge, Java, and operating-system details.
 - Singleplayer or multiplayer status.
 - Server host and RAM when relevant.
 - Crash report or `latest.log`.
 - Exact reproduction steps.
-- Whether the world was created on V3.0.0 or migrated from an older release.
+- Whether the world was created on the selected release or migrated from an older release.
 - Any extra mods, shaders, resource packs, or config edits.
 
 Attach the full log when available; a screenshot of the final error line often misses the cause.
@@ -191,9 +218,9 @@ Attach the full log when available; a screenshot of the final error line often m
 | Path | Purpose |
 | --- | --- |
 | [`README.md`](./README.md) | GitHub landing page. |
-| [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.0 changes and earlier release history. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.1 component changes and earlier release history. |
 | [`installation-guide.md`](./installation-guide.md) | Install, migrate, back up, update, and troubleshoot. |
-| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory; exact file versions pending verification. |
+| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory baseline and V3.0.1 component updates; exact file IDs pending verification. |
 | [`docs/server-pack-guide.md`](./docs/server-pack-guide.md) | Conservative dedicated-server guidance. |
 | [`curseforge-description.html`](./curseforge-description.html) | CurseForge description source (V3.0.0). |
 | [`SUPPORT.md`](./SUPPORT.md) | Support boundaries and evidence checklist. |
