@@ -17,7 +17,7 @@ Bug reports, documentation fixes, metadata corrections and improvements to the r
 | Java | Java `17` where required |
 | Official playable release | CurseForge |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.0 |
+| Current documented release | Still Watching V3.0.1 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -27,15 +27,16 @@ Install from CurseForge when testing playable behavior. The GitHub ZIP is reposi
 
 ## Release Documentation
 
-V3.0.0 is documented from the maintainer-supplied 63-entry project inventory. Do not claim exact file versions, CurseForge publication or runtime qualification without evidence.
+V3.0.1 is documented from the maintainer-supplied component update scope; the 63-entry V3.0.0 project inventory remains the baseline. Do not claim exact file versions, CurseForge publication or runtime qualification without evidence.
 
 Keep the documented release, inventory, checked-in description snapshot and pinned archive version distinct in [project metadata](./.github/ci/project-metadata.json). Update each only when its corresponding source changes. Do not equate publication with runtime qualification.
 
 ---
 
-## V3.0.0 Context
+## V3.x Context
 
-- Still Watching Core owns progression through the Survivor's Archive; FTB Quests is no longer included.
+- Still Watching Core V1.1.0 expands the Survivor's Archive to 256 quests across eight chapters; FTB Quests is no longer included.
+- Compilium V1.0.2 and Zepholume Shaders V1.1.1 are the other documented V3.0.1 component updates.
 - Compilium integrates the renderer and adaptive performance controls; do not reintroduce standalone Embeddium or incompatible renderer extensions.
 - Terralith, Incendium, Nullscape, Valhelsia Structures, Explorify and Towns and Towers form the revised generation selection.
 - Backpacked replaces Traveler's Backpack.
@@ -61,7 +62,7 @@ Good contributions usually include:
 
 - documentation fixes for players, server admins, contributors, or maintainers;
 - reproducible bug reports with logs and clean-install testing;
-- V3.0.0 migration guidance backed by actual testing;
+- V3.x migration guidance backed by actual testing;
 - world-generation compatibility notes backed by evidence;
 - server-pack corrections backed by dedicated-server testing;
 - mod metadata corrections backed by source or release evidence;
@@ -100,7 +101,7 @@ Proposals should fit the horror-survival direction or reduce real maintenance wo
 1. Install the latest release from CurseForge.
 2. Launch with no extra mods, shaders, resource packs, or copied configs.
 3. Confirm Minecraft `1.20.1`, Forge, and Java `17` where required.
-4. Allocate `5 GB` minimum RAM; `6–8 GB` preferred.
+4. Allocate `5 GB` as a starting point; `6–8 GB` preferred.
 5. Create a clean test world on the release being tested.
 6. Reproduce the issue.
 7. Collect `logs/latest.log` and any crash report.
