@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD013 -->
 
-## What changed?
+## What changed
 
 Explain the problem and the fix. Link the related issue, if there is one.
 
