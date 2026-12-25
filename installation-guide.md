@@ -97,8 +97,6 @@ Confirm that the unmodified pack works before testing additional mods or setting
 
 If the update fails, restore the untouched backup. Do not downgrade upgraded quest data in place. Exact pack-wide migration and dedicated-server compatibility remain unverified.
 
-If the update fails, restore the untouched backup. Do not downgrade upgraded quest data in place. Exact pack-wide migration and dedicated-server compatibility remain unverified.
-
 ## Updating from V3.0.1 to V3.0.2
 
 1. Exit Minecraft and back up the complete profile, custom configuration files and every world.
