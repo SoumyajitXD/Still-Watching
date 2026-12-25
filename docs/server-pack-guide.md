@@ -2,7 +2,7 @@
 
 # Server Pack Guide
 
-This guide covers **Still Watching V3.0.1** dedicated-server planning on Minecraft `1.20.1` with Forge and Java `17` where required.
+This guide covers **Still Watching V3.0.2** dedicated-server planning on Minecraft `1.20.1` with Forge and Java `17` where required.
 
 Use CurseForge as the source of playable files. The GitHub ZIP is not the recommended playable installer and is not a server pack.
 
@@ -17,7 +17,7 @@ Use CurseForge as the source of playable files. The GitHub ZIP is not the recomm
 | Loader | Forge |
 | Java | Java `17` where required |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.1 |
+| Current documented release | Still Watching V3.0.2 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred for small groups |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -28,12 +28,12 @@ Start with the simplest supported installation method. Only assemble a server ma
 
 ---
 
-## V3.0.1 Compatibility Note
+## V3.0.2 Compatibility Note
 
-A matching dedicated-server pack and runtime compatibility have not been verified by this documentation update.
+The exact V3.0.2 distribution manifest and a matching dedicated-server pack have not been audited here. Pack-wide V3.0.2 dedicated-server compatibility and runtime behavior remain unverified.
 
 - Use the exact selected release and matching Forge build on server and clients.
-- Install the matching Still Watching Core version on both sides (V1.1.0 for V3.0.1); verify its quest synchronization and persistence.
+- The V3.0.1 component baseline documents Still Watching Core V1.1.0. Verify the actual V3.0.2 CurseForge file and required Core version before matching server and clients; test quest synchronization and persistence.
 - Compilium is client-side. Exclude it and standalone Embeddium from dedicated servers; verify Oculus and each other client-only component's distribution side.
 - Verify the actual Forge 1.20.1 artifacts and required dependencies. FTB Quests is no longer part of this inventory.
 - Test startup, joining, world generation, dimension travel, quest progress, rewards, reconnecting and voice chat.
@@ -82,7 +82,7 @@ A new V3.0.0 world is recommended. Test only a disposable copy of an existing wo
 1. Open the hosting control panel.
 2. Find the **CurseForge**, **Modpacks**, or **Modpack Installer** area.
 3. Search for **Still Watching**.
-4. Select **V3.0.0** once available or the exact release used by every client.
+4. Select the exact Still Watching release used by every client.
 5. Install the pack.
 6. Start the server once.
 7. Check the console for missing dependencies, wrong Java, memory errors, or worldgen failures.
@@ -218,7 +218,7 @@ More RAM cannot fix an incompatible mod, incorrect config or CPU bottleneck.
 
 ## Updating a Server
 
-For V3.0.0 to V3.0.1, preserve the entire world backup, including native quest progression. Test the expanded Archive and reward persistence on a disposable copy before using a live world.
+For V3.0.1 to V3.0.2, preserve the entire world backup and all custom configs. The release description mentions mod and configuration refinements but does not document the exact changes; test the updated server/client set and Archive persistence on a disposable copy before using a live world. A server-compatible V3.0.2 package is not established here.
 
 1. Announce downtime.
 2. Stop the server cleanly.

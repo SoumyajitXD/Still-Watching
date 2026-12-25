@@ -17,7 +17,7 @@ For help with **Still Watching**, reproduce the problem on a clean CurseForge pr
 | Java | Java `17` where required |
 | Official playable release | CurseForge |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.1 |
+| Current documented release | Still Watching V3.0.2 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Latest CurseForge release | Primary support target |
 | Older releases | Best-effort support |
@@ -31,15 +31,15 @@ Install playable releases from CurseForge:
 
 ---
 
-## V3.0.1 Support Boundaries
+## V3.0.2 Support Boundaries
 
-The documented V3.0.0 inventory contains 63 project entries, not audited file versions. Check the actual CurseForge release. V3.0.1 updates Still Watching Core to V1.1.0, Compilium to V1.0.2 and Zepholume Shaders to V1.1.1.
+The documented V3.0.0 inventory contains 63 project entries, not audited file versions. The checked-in V3.0.2 CurseForge description reports updated mods and configuration refinements over V3.0.1 while retaining the V3.0.1 progression and visual baseline. It does not identify the exact changed files or config values. The V3.0.1 component baseline documents Still Watching Core V1.1.0, Compilium V1.0.2 and Zepholume Shaders V1.1.1; do not assume these are the only or exact V3.0.2 files.
 
 Report the actual installed CurseForge file, Forge build and whether the issue reproduces in a clean profile. For quest problems, include the quest ID, objective, progress, reward and whether the issue persists after reconnecting. For performance issues, include Compilium profile, FPS target, shader and render/simulation distance; include logs and reproducible measurements. No dedicated-server qualification or quantified performance gain is established by this documentation update.
 
 ### Migration Support
 
-Back up the original profile and world. V3.0.0 players should verify existing Archive progress in a disposable V3.0.1 copy; V2.x players should empty old backpacks and start a fresh V3.x world. Do not copy the entire old config folder, install standalone Embeddium alongside Compilium or assume FTB quest progress transfers. Test migrated saves only from disposable copies; retain legacy JourneyMap data separately. Terrain seams and missing content may require restoring a backup or starting a new world.
+Back up the original profile and world. V3.0.1 players should install V3.0.2 separately and verify existing Archive progress in a disposable copy; V3.0.0 players should verify existing Archive progress in a disposable V3.0.2 copy; V2.x players should empty old backpacks and start a fresh V3.x world. Do not copy the entire old config folder, install standalone Embeddium alongside Compilium or assume FTB quest progress transfers. Test migrated saves only from disposable copies; retain legacy JourneyMap data separately. Terrain seams and missing content may require restoring a backup or starting a new world.
 
 ---
 

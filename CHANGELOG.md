@@ -13,7 +13,7 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Field | Value |
 | --- | --- |
 | Project | Still Watching |
-| Current documented release | Still Watching V3.0.1 |
+| Current documented release | Still Watching V3.0.2 |
 | Inventory baseline | Still Watching V3.0.0 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
@@ -23,6 +23,32 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Documented content entries | 63 mods, libraries, shaders, and resource packs (V3.0.0 inventory) |
 | Official playable release source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching/files) |
 | Repository license | Apache-2.0 for original repository files only |
+
+---
+
+## Still Watching V3.0.2 — Maintenance Update
+
+The checked-in CurseForge description characterizes V3.0.2 as a minor maintenance update over V3.0.1. It says the release includes updated mods and configuration refinements while retaining the V3.0.1 progression and visual baseline.
+
+The repository contains `Releases/Still Watching-3.0.2.zip`. Its presence is not evidence of the exact CurseForge distribution manifest or successful Minecraft runtime testing. The exact changed mod files, file IDs, configuration keys and values have not been supplied in the repository documentation.
+
+### What is established
+
+- V3.0.2 is the current documented release in this repository.
+- The checked-in CurseForge description reports updated mods and configuration refinements.
+- The description identifies the V3.0.1 progression and visual baseline as retained.
+- The V3.0.1 component baseline remains documented below; it is not a list of V3.0.2 component upgrades.
+
+### What is not established here
+
+- Exact mod additions, removals, replacements or bundled file versions.
+- Exact configuration changes or their migration effects.
+- Exact CurseForge file IDs or a fully audited V3.0.2 manifest.
+- Pack-wide startup, gameplay, performance, multiplayer or dedicated-server qualification.
+
+### Upgrade Notes
+
+Back up the full profile, custom configurations and worlds before updating. Install V3.0.2 separately first, avoid copying old configuration folders wholesale, and test a disposable world/save copy. Use the official [CurseForge Files page](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for playable files. Do not treat the repository ZIP as a launcher installer or server pack.
 
 ---
 

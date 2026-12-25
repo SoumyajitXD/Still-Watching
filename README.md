@@ -16,7 +16,7 @@
   <a href="https://www.curseforge.com/minecraft/modpacks/still-watching"><img alt="Downloads" src="https://img.shields.io/curseforge/dt/1420406?logo=curseforge&label=Downloads"></a>
   <img alt="Minecraft 1.20.1" src="https://img.shields.io/badge/Minecraft-1.20.1-brightgreen">
   <img alt="Forge" src="https://img.shields.io/badge/Loader-Forge-orange">
-  <img alt="Documented V3.0.1" src="https://img.shields.io/badge/Documented-V3.0.1-fa1d04">
+  <img alt="Documented V3.0.2" src="https://img.shields.io/badge/Documented-V3.0.2-fa1d04">
   <img alt="License" src="https://img.shields.io/badge/License-Apache--2.0-2f81f7">
 </p>
 
@@ -36,7 +36,7 @@
   <img src="./Screenshots/0.jpg" alt="Still Watching atmospheric landscape" width="100%">
 </p>
 
-## V3.0.1 — The Refinement Update
+## V3.0.2 — Maintenance Update
 
 **More progression. Smarter performance. Refined atmosphere.**
 
@@ -47,11 +47,11 @@ Still Watching is a Minecraft Java Edition horror-survival modpack by **Soumyaji
 | Survivor's Archive | Persistent progression | Optional shaders |
 
 > [!IMPORTANT]
-> V3.0.1 is the documented target release. Check the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for availability. The repository ZIP is not the playable installer or a server pack. Back up existing profiles and worlds before upgrading; players coming from V2.x should start a new world.
+> V3.0.2 is the current documented release. Its CurseForge description characterizes it as a minor maintenance update over V3.0.1 with updated mods and configuration refinements, while retaining the V3.0.1 progression and visual baseline. The repository ZIP is not the playable installer or a server pack. Exact changed mod files and configuration values are not documented here; check the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for the playable release. Back up profiles and worlds before upgrading.
 
-## What's New in V3.0.1
+## V3.0.1 Component Baseline
 
-Three independently developed components have been updated since V3.0.0.
+These component updates define the V3.0.1 baseline carried forward by the V3.0.2 description. They are not claims that these components were updated again in V3.0.2.
 
 | Component | V3.0.0 | V3.0.1 |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Three independently developed components have been updated since V3.0.0.
 - Compilium improves low-FPS observation, adaptive recovery and workload classification, reduces selected processing overhead and refreshes its visual identity.
 - Zepholume refines skies, weather, water and dimensional atmosphere, correcting the End sky-flash rectangle while preserving the native flash.
 
-These are component-level changes documented by the maintainer and upstream projects. The V3.0.1 distribution manifest has not been independently audited; see [release notes](./CHANGELOG.md) and the [inventory baseline](./latest-modlist.md).
+These are V3.0.1 component-level changes documented by the maintainer and upstream projects. The V3.0.2 distribution manifest has not been independently audited; see [release notes](./CHANGELOG.md) and the [inventory baseline](./latest-modlist.md).
 
 ## The Survivor's Archive
 
@@ -126,13 +126,13 @@ Shaders are optional. Gallery images may depict earlier versions; Core, Compiliu
 | --- | --- |
 | Project | Still Watching |
 | Creator | Soumyajit |
-| Current documented release | Still Watching V3.0.1 |
+| Current documented release | Still Watching V3.0.2 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
 | Java | Java `17` |
 | CurseForge Project ID | `1420406` |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred where memory permits |
-| Inventory baseline | 63 documented V3.0.0 entries (not an audited V3.0.1 manifest) |
+| Inventory baseline | 63 documented V3.0.0 entries (not an audited V3.0.2 manifest) |
 | Install source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching) |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -146,11 +146,19 @@ Memory recommendations are starting points, not validated minimum requirements. 
 - Keep matching pack and Core versions for multiplayer. Dedicated-server compatibility is not independently verified.
 - Restore the pre-update backup if rolling back; do not downgrade an upgraded save in place.
 
+## Upgrading from V3.0.1 to V3.0.2
+
+- Back up the complete instance, custom configs and every world before updating.
+- Install V3.0.2 in a separate CurseForge profile first; keep the V3.0.1 profile as a rollback option.
+- The release description mentions updated mods and configuration refinements but does not identify the exact files or config values. Do not overwrite custom configuration blindly.
+- Test a new world and a disposable copy of an existing world. Check logs, Archive progress, rewards, dimensions and the settings you rely on.
+- Use matching exact release files for multiplayer. Dedicated-server compatibility is not established by this documentation.
+
 ## Upgrading from V2.x
 
 - Back up the original profile, configurations and every important world.
 - Empty Traveler's Backpack into safe vanilla storage before attempting migration.
-- Install V3.0.1 into a separate profile and create a new world. Removed content and changed generation may affect saves.
+- Install V3.0.2 into a separate profile and create a new world. Removed content and changed generation may affect saves.
 - Do not expect FTB progression to transfer to the Archive.
 - Do not copy the entire old configuration directory or add the former renderer back.
 - Preserve legacy JourneyMap data separately if migrating from V1.1.2.
@@ -163,7 +171,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 1. Install the [CurseForge App](https://www.curseforge.com/download/app).
 2. Open the [Still Watching CurseForge page](https://www.curseforge.com/minecraft/modpacks/still-watching).
 3. Confirm the project is by **Soumyajit**.
-4. Install **Still Watching V3.0.1** once available, or select the intended compatible release.
+4. Install **Still Watching V3.0.2** from the CurseForge Files tab, after verifying the release entry.
 5. Allocate **`5 GB` as a starting allocation**; use **`6–8 GB`** only if enough memory remains for your operating system.
 6. Use **Java `17`** if the launcher asks.
 7. Launch once clean before adding extra mods, shaders, resource packs, or config edits.
@@ -200,7 +208,7 @@ Before opening an issue, reproduce the problem on a clean CurseForge installatio
 
 Include:
 
-- Pack version, for example `Still Watching V3.0.1`.
+- Pack version, for example `Still Watching V3.0.2`.
 - Launcher, Minecraft, Forge, Java, and operating-system details.
 - Singleplayer or multiplayer status.
 - Server host and RAM when relevant.
@@ -218,11 +226,11 @@ Attach the full log when available; a screenshot of the final error line often m
 | Path | Purpose |
 | --- | --- |
 | [`README.md`](./README.md) | GitHub landing page. |
-| [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.1 component changes and earlier release history. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.2 maintenance note, V3.0.1 component baseline and earlier release history. |
 | [`installation-guide.md`](./installation-guide.md) | Install, migrate, back up, update, and troubleshoot. |
-| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory baseline and V3.0.1 component updates; exact file IDs pending verification. |
+| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory baseline and V3.0.1 component baseline; V3.0.2 exact files remain unaudited. |
 | [`docs/server-pack-guide.md`](./docs/server-pack-guide.md) | Conservative dedicated-server guidance. |
-| [`curseforge-description.html`](./curseforge-description.html) | CurseForge description source (V3.0.0). |
+| [`curseforge-description.html`](./curseforge-description.html) | Checked-in CurseForge description source for V3.0.2. |
 | [`SUPPORT.md`](./SUPPORT.md) | Support boundaries and evidence checklist. |
 | [`SECURITY.md`](./SECURITY.md) | Official-source and security-reporting policy. |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Contribution and validation rules. |
