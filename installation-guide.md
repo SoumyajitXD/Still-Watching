@@ -4,7 +4,7 @@
 
 This guide covers installing, updating, migrating, backing up, troubleshooting, and hosting **Still Watching**, a Minecraft Java Edition horror-survival modpack by **Soumyajit** for **Minecraft `1.20.1`** on **Forge**.
 
-Current documented release: **Still Watching V3.0.2**.
+Current documented release: **Still Watching V3.0.3**.
 
 ---
 
@@ -17,7 +17,7 @@ Current documented release: **Still Watching V3.0.2**.
 | Loader | Forge |
 | Java | Java `17` if the launcher or server asks |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.2 |
+| Current documented release | Still Watching V3.0.3 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -76,7 +76,7 @@ Leave enough memory for Windows or your operating system and any background appl
    - Creator: **Soumyajit**.
    - Minecraft: **`1.20.1`**.
    - Loader: **Forge**.
-5. Install **Still Watching V3.0.2** from the CurseForge Files tab after verifying the release entry.
+5. Install **Still Watching V3.0.3** from the CurseForge Files tab after verifying the release entry.
 6. Allocate RAM if needed.
 7. Launch once with **no extra mods, shaders, resource packs, or config edits**.
 8. Create a new test world.
@@ -97,11 +97,11 @@ Confirm that the unmodified pack works before testing additional mods or setting
 
 If the update fails, restore the untouched backup. Do not downgrade upgraded quest data in place. Exact pack-wide migration and dedicated-server compatibility remain unverified.
 
-## Updating from V3.0.1 to V3.0.2
+## Updating from V3.0.2 to V3.0.3
 
 1. Exit Minecraft and back up the complete profile, custom configuration files and every world.
-2. Install V3.0.2 as a separate CurseForge profile; keep the previous profile untouched for rollback.
-3. The release description mentions updated mods and configuration refinements but does not identify exact mod files or config values. Avoid copying the old configuration folder wholesale or overwriting custom settings blindly.
+2. Install V3.0.3 as a separate CurseForge profile; keep the V3.0.2 profile untouched for rollback.
+3. This minor maintenance release includes updated mods and fixed configuration files, but this guide does not itemize exact mod versions or configuration keys. Avoid copying the old configuration folder wholesale or overwriting custom settings blindly.
 4. Launch the clean profile first and create a disposable test world.
 5. Test a copy of an existing world if you need to preserve it. Check logs, quest progress, reward claims, dimensions and the features you use.
 6. Keep server and client on the same exact CurseForge release. Dedicated-server compatibility is not established by this guide.
@@ -150,14 +150,14 @@ For older V1.1.2 profiles, keep the legacy `journeymap/` folder separately. Jour
 | `6 GB` | `6144 MB` |
 | `8 GB` | `8192 MB` |
 
-These are starting recommendations, not validated V3.0.2 requirements. Allocating more RAM than needed does not guarantee better performance. Leave memory for the operating system, background apps and integrated graphics. On an 8 GB PC, start at 5 GB rather than assigning 6–8 GB and forcing the system to page to disk. If the pack still runs out of memory, close background apps and test without optional shaders.
+These are starting recommendations, not validated V3.0.3 requirements. Allocating more RAM than needed does not guarantee better performance. Leave memory for the operating system, background apps and integrated graphics. On an 8 GB PC, start at 5 GB rather than assigning 6–8 GB and forcing the system to page to disk. If the pack still runs out of memory, close background apps and test without optional shaders.
 
 ---
 
 ## First Launch Checklist
 
 - [ ] Installed through CurseForge.
-- [ ] V3.0.2 or the intended release selected.
+- [ ] V3.0.3 or the intended release selected.
 - [ ] No extra mods.
 - [ ] No extra shaders or resource packs.
 - [ ] No copied old configuration folder.
@@ -243,7 +243,7 @@ Before opening an issue, reproduce the problem on a clean CurseForge install whe
 
 Include:
 
-- Pack version, for example `Still Watching V3.0.2`.
+- Pack version, for example `Still Watching V3.0.3`.
 - Launcher used.
 - Minecraft and Forge versions.
 - Java version, if relevant.
