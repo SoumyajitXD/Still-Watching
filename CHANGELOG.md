@@ -13,7 +13,7 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Field | Value |
 | --- | --- |
 | Project | Still Watching |
-| Current documented release | Still Watching V3.0.2 |
+| Current documented release | Still Watching V3.0.3 |
 | Inventory baseline | Still Watching V3.0.0 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
@@ -26,6 +26,30 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 
 ---
 
+## Still Watching V3.0.3 — Maintenance Update
+
+V3.0.3 is a minor maintenance release with updated mods and fixed configuration files.
+
+### What is established
+
+- Updated mods are included in the release.
+- Configuration files were fixed.
+- This is a minor maintenance update to the V3.0.x pack, not a documented major progression or content overhaul.
+
+### What is not itemized in this repository
+
+- Exact updated mod names, bundled versions, CurseForge file IDs, or a complete add/remove list.
+- Specific configuration filenames, keys, old/new values, or migration effects.
+- Pack-wide startup, gameplay, performance, multiplayer, or dedicated-server qualification.
+
+The 63-entry inventory in [latest-modlist.md](./latest-modlist.md) remains the V3.0.0 project-name baseline, not an audited V3.0.3 distribution manifest. Use the [CurseForge Files page](https://www.curseforge.com/minecraft/modpacks/still-watching/files) to verify the actual downloadable files.
+
+### Upgrade Notes
+
+Back up the complete profile, custom configuration files and worlds before updating. Install V3.0.3 separately first, review configuration changes before restoring custom files, and test a disposable world/save copy. Do not treat a repository ZIP or documentation snapshot as a playable installer or dedicated-server pack.
+
+---
+
 ## Still Watching V3.0.2 — Maintenance Update
 
 The checked-in CurseForge description characterizes V3.0.2 as a minor maintenance update over V3.0.1. It says the release includes updated mods and configuration refinements while retaining the V3.0.1 progression and visual baseline.
@@ -34,7 +58,7 @@ The repository contains `Releases/Still Watching-3.0.2.zip`. Its presence is not
 
 ### What is established
 
-- V3.0.2 is the current documented release in this repository.
+- V3.0.2 was the previous documented release before V3.0.3.
 - The checked-in CurseForge description reports updated mods and configuration refinements.
 - The description identifies the V3.0.1 progression and visual baseline as retained.
 - The V3.0.1 component baseline remains documented below; it is not a list of V3.0.2 component upgrades.
