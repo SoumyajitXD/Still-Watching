@@ -2,7 +2,7 @@
 
 **Inventory version:** Still Watching V3.0.0 (project names, not exact file versions)
 
-**Current documented release:** Still Watching V3.0.2
+**Current documented release:** Still Watching V3.0.3
 
 - **Minecraft:** `1.20.1`
 - **Loader:** Forge
@@ -12,7 +12,7 @@
 - **Documented entries:** 63 mods, libraries, shaders, and resource packs
 
 > [!NOTE]
-> This inventory is based on the maintainer-supplied V3.0.0 list, not audited file versions. The V3.0.1 component baseline is summarized below. The V3.0.2 CurseForge description reports updated mods and configuration refinements, but does not identify exact files or values; the V3.0.2 distribution manifest has not been audited. Check [CurseForge Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for actual bundled files.
+> This inventory is based on the maintainer-supplied V3.0.0 list, not audited file versions. The V3.0.1 component baseline is summarized below as historical context. V3.0.3 is a minor maintenance update with updated mods and fixed configuration files, but exact mod names, versions and configuration values are not itemized here; the V3.0.3 distribution manifest has not been audited. Check [CurseForge Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for actual bundled files.
 
 | Name | CurseForge |
 | --- | --- |
@@ -88,7 +88,7 @@
 | Still Watching Core | V1.0.1 | V1.1.0 |
 | Zepholume Shaders | V1.1.0 | V1.1.1 |
 
-No additional project additions or removals have been supplied for V3.0.2. The 63-entry table above remains the V3.0.0 inventory baseline; it is not a V3.0.2 manifest.
+The exact additions, removals and updated file versions for V3.0.3 have not been itemized here. The 63-entry table above remains the V3.0.0 inventory baseline; it is not a V3.0.3 manifest.
 
 ## V3.0.0 Changes from Documented V2.x Inventory
 
