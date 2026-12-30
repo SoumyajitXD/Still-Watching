@@ -1,0 +1,32 @@
+#Enable the native Still Watching Core quest progression and detector system.
+questSystemEnabled = true
+#Opt in to the Still Watching greeting, once per player per world. Enable only on intended instances or servers.
+showSurvivorWelcome = false
+#Allow players to claim quest rewards from the Still Watching quest book.
+rewardClaimingEnabled = true
+#Enable additional diagnostic logging for quest loading, progression, and detectors.
+diagnosticLogging = false
+#Reject invalid quest definition reloads and retain the previous valid snapshot.
+strictValidationMode = true
+#Interval (in server ticks) for bounded active-objective reconciliation (e.g. survive/inventory fallback).
+#Range: 10 ~ 1200
+reconciliationIntervalTicks = 40
+#Additional entity type IDs (e.g. 'modid:custom_stalker') treated as qualifying hostile mobs.
+additionalHostileEntities = []
+#Entity type IDs excluded from qualifying hostile mobs even if they implement Enemy.
+excludedHostileEntities = []
+#Enable Overwatch Diagnostics sampling on startup (can also be toggled via /stillwatchingcore diagnostics).
+overwatchDiagnosticsEnabled = false
+#Enable Compilium/Embeddium/Oculus rendering ownership boundary coordination.
+compatCompiliumBoundaryEnabled = true
+#Enable optional Still Watching horror mod ecosystem discovery.
+compatHorrorEcosystemEnabled = true
+#Enable read-only worldgen and structure compatibility advisories.
+compatWorldgenAdvisoryEnabled = true
+#Enable client HUD overlay coordination (e.g. avoiding Xaero's Minimap).
+compatHudCoordinationEnabled = true
+#Enable version-gated built-in compatibility datapacks (C1 when opted in, C2).
+compatBuiltInPacksEnabled = true
+#Opt-in: enable the C1 built-in datapack overriding minecraft:enchantable/durability for the_knocker 1.5.x.
+compatKnockerTagOverrideEnabled = false
+
