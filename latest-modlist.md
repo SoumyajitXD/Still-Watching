@@ -98,7 +98,7 @@ V3.0.4 also includes updated configuration files. Individual configuration paths
 | Still Watching Core | V1.0.1 | V1.1.0 |
 | Zepholume Shaders | V1.1.0 | V1.1.1 |
 
-The exact additions, removals and updated file versions for V3.0.3 have not been itemized here. The 63-entry table above remains the V3.0.0 inventory baseline; it is not a V3.0.3 manifest.
+The three V3.0.4 component versions are listed above. Exact file versions for every other modlist entry, and the individual configuration changes, are not itemized here. The 63-entry table above remains the V3.0.0 inventory baseline; it is not a complete V3.0.4 version inventory.
 
 ## V3.0.0 Changes from Documented V2.x Inventory
 
