@@ -4,7 +4,7 @@
 
 This guide covers **Still Watching V3.0.4** dedicated-server planning on Minecraft `1.20.1` with Forge and Java `17` where required.
 
-Use CurseForge as the source of playable files. The GitHub ZIP is not the recommended playable installer and is not a server pack.
+Use the attached GitHub V3.0.4 release asset as the client modpack archive; the CurseForge page currently lists V3.0.3. The GitHub repository source ZIP is not the pack, and the release asset is not a dedicated-server pack.
 
 ---
 
