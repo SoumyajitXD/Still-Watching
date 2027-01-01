@@ -4,7 +4,7 @@
 
 This changelog tracks public-facing releases and repository documentation for **Still Watching**.
 
-Playable files live on CurseForge. If this file and CurseForge disagree about a downloadable release, trust CurseForge first and open an issue with evidence.
+V3.0.4 is published as a GitHub Release with an attached modpack archive. As of January 1, 2027, the CurseForge project still lists V3.0.3 as its latest file. Check the publication channel and exact version before downloading; the GitHub source-code ZIP is not the modpack archive.
 
 ---
 
@@ -21,7 +21,8 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | CurseForge Project ID | `1420406` |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Documented content entries | 63 mods, libraries, shaders, and resource packs (V3.0.0 inventory) |
-| Official playable release source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching/files) |
+| V3.0.4 package archive | [GitHub Release V3.0.4](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) |
+| Latest CurseForge file | V3.0.3 (as listed January 1, 2027) |
 | Repository license | Apache-2.0 for original repository files only |
 
 ---
@@ -47,7 +48,7 @@ V3.0.4 updates the three maintained Still Watching components and refreshes pack
 
 - The repository includes `Releases/Still Watching-3.0.4.zip` and the CurseForge export manifest at `Still-Watching/manifest.json`, which declares version `3.0.4`.
 - The 63-entry inventory in [latest-modlist.md](./latest-modlist.md) remains a V3.0.0 project-name baseline; it is not an audited list of exact V3.0.4 file versions.
-- Use the official [CurseForge Files page](https://www.curseforge.com/minecraft/modpacks/still-watching/files) as the source for the playable release.
+- Use the [GitHub V3.0.4 release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) for the V3.0.4 package archive. CurseForge currently lists V3.0.3; check the Files page for its separately published releases.
 
 ### Upgrade Notes
 
