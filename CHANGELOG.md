@@ -13,7 +13,7 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Field | Value |
 | --- | --- |
 | Project | Still Watching |
-| Current documented release | Still Watching V3.0.3 |
+| Current documented release | Still Watching V3.0.4 |
 | Inventory baseline | Still Watching V3.0.0 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
@@ -23,6 +23,35 @@ Playable files live on CurseForge. If this file and CurseForge disagree about a 
 | Documented content entries | 63 mods, libraries, shaders, and resource packs (V3.0.0 inventory) |
 | Official playable release source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching/files) |
 | Repository license | Apache-2.0 for original repository files only |
+
+---
+
+## Still Watching V3.0.4 — Performance & Maintenance Update
+
+V3.0.4 updates the three maintained Still Watching components and refreshes pack configuration files while retaining the established V3.0.x experience.
+
+### Component updates
+
+| Component | Included version |
+| --- | --- |
+| [Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) | **V1.1.1** |
+| [Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) | **V1.1.0** |
+| [Zepholume Shaders](https://github.com/SoumyajitXD/Zepholume-Shaders) | **V1.1.2** |
+
+### Configuration
+
+- Updated configuration files are included in V3.0.4.
+- The exact configuration paths, keys, previous values, new values and migration effects are not itemized in this changelog. Review the release files before carrying custom configurations forward.
+
+### Repository and inventory notes
+
+- The repository includes `Releases/Still Watching-3.0.4.zip` and the CurseForge export manifest at `Still-Watching/manifest.json`, which declares version `3.0.4`.
+- The 63-entry inventory in [latest-modlist.md](./latest-modlist.md) remains a V3.0.0 project-name baseline; it is not an audited list of exact V3.0.4 file versions.
+- Use the official [CurseForge Files page](https://www.curseforge.com/minecraft/modpacks/still-watching/files) as the source for the playable release.
+
+### Upgrade Notes
+
+Back up the complete profile, custom configurations and worlds before updating. Install V3.0.4 in a separate profile first, review configuration changes before restoring custom files, and test a disposable world/save copy. Avoid copying the entire old configuration directory over the updated files.
 
 ---
 
