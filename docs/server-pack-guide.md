@@ -33,7 +33,7 @@ Start with the simplest supported installation method. Only assemble a server ma
 The V3.0.4 package manifest records the bundled CurseForge project/file IDs, and CI checks the ZIP structure and manifest metadata. Those checks do not establish a dedicated-server bundle. No matching dedicated-server pack or pack-wide V3.0.4 server runtime has been independently qualified.
 
 - Use the exact selected release and matching Forge build on server and clients.
-- V3.0.4 includes Still Watching Core V1.1.1. Verify the exact downloaded CurseForge file and required Core version on server and clients; test quest synchronization and persistence.
+- V3.0.4 includes Still Watching Core V1.1.1. Verify the exact downloaded package archive and required Core version on server and clients; test quest synchronization and persistence.
 - Compilium is client-side. Exclude it and standalone Embeddium from dedicated servers; verify Oculus and each other client-only component's distribution side.
 - Verify the actual Forge 1.20.1 artifacts and required dependencies. FTB Quests is no longer part of this inventory.
 - Test startup, joining, world generation, dimension travel, quest progress, rewards, reconnecting and voice chat.

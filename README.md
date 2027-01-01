@@ -171,7 +171,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 ## Installation
 
 1. Install the [CurseForge App](https://www.curseforge.com/download/app).
-2. Open the [Still Watching CurseForge page](https://www.curseforge.com/minecraft/modpacks/still-watching).
+2. Open the [Still Watching V3.0.4 GitHub release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4). CurseForge currently lists V3.0.3.
 3. Confirm the project is by **Soumyajit**.
 4. Download the `Still.Watching-3.0.4.zip` asset from the [GitHub V3.0.4 release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) and import it as a new modpack profile. The CurseForge Files tab currently lists V3.0.3, not V3.0.4.
 5. Allocate **`5 GB` as a starting allocation**; use **`6–8 GB`** only if enough memory remains for your operating system.
