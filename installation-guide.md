@@ -22,7 +22,7 @@ Current documented release: **Still Watching V3.0.4**.
 | Repository license | Apache-2.0 for original repository files only |
 
 > [!IMPORTANT]
-> CurseForge is the supported playable source. The GitHub ZIP is **not** the recommended playable modpack installer and is **not** a server pack.
+> V3.0.4 is available as the [GitHub Release asset](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4). CurseForge currently lists V3.0.3 (as of January 1, 2027). Use the attached `Still.Watching-3.0.4.zip` modpack archive for V3.0.4; the repository source ZIP is not the pack, and the release asset is not a dedicated-server pack.
 
 <!-- Separate independent alerts for Markdown rendering and MD028 lint. -->
 
@@ -36,7 +36,8 @@ Current documented release: **Still Watching V3.0.4**.
 | Resource | Link |
 | --- | --- |
 | CurseForge project | [Still Watching on CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching) |
-| CurseForge files | [Still Watching Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) |
+| GitHub release | [Still Watching V3.0.4](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) |
+| CurseForge files | [Still Watching Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) — latest listed V3.0.3 |
 | GitHub issues | [Report an issue](https://github.com/SoumyajitXD/Still-Watching/issues) |
 | Changelog | [CHANGELOG.md](./CHANGELOG.md) |
 | Latest mod list | [latest-modlist.md](./latest-modlist.md) |
@@ -69,14 +70,14 @@ Leave enough memory for Windows or your operating system and any background appl
 ## Clean Installation
 
 1. Install the [CurseForge App](https://www.curseforge.com/download/app).
-2. Open **Minecraft** in CurseForge.
+2. Open the [Still Watching V3.0.4 GitHub release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4). CurseForge currently lists V3.0.3, not V3.0.4.
 3. Search for **Still Watching**.
 4. Verify the project details:
    - Name: **Still Watching**.
    - Creator: **Soumyajit**.
    - Minecraft: **`1.20.1`**.
    - Loader: **Forge**.
-5. Install **Still Watching V3.0.4** from the CurseForge Files tab after verifying the release entry.
+5. Download `Still.Watching-3.0.4.zip` from the GitHub release and import the attached modpack archive into a separate launcher profile. Do not use the GitHub repository source ZIP. The CurseForge Files tab currently lists V3.0.3.
 6. Allocate RAM if needed.
 7. Launch once with **no extra mods, shaders, resource packs, or config edits**.
 8. Create a new test world.
