@@ -2,7 +2,7 @@
 
 # Server Pack Guide
 
-This guide covers **Still Watching V3.0.3** dedicated-server planning on Minecraft `1.20.1` with Forge and Java `17` where required.
+This guide covers **Still Watching V3.0.4** dedicated-server planning on Minecraft `1.20.1` with Forge and Java `17` where required.
 
 Use CurseForge as the source of playable files. The GitHub ZIP is not the recommended playable installer and is not a server pack.
 
@@ -17,7 +17,7 @@ Use CurseForge as the source of playable files. The GitHub ZIP is not the recomm
 | Loader | Forge |
 | Java | Java `17` where required |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.3 |
+| Current documented release | Still Watching V3.0.4 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred for small groups |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -28,12 +28,12 @@ Start with the simplest supported installation method. Only assemble a server ma
 
 ---
 
-## V3.0.3 Compatibility Note
+## V3.0.4 Compatibility Note
 
-The exact V3.0.3 distribution manifest and a matching dedicated-server pack have not been audited here. Pack-wide V3.0.3 dedicated-server compatibility and runtime behavior remain unverified.
+The V3.0.4 package manifest records the bundled CurseForge project/file IDs, and CI checks the ZIP structure and manifest metadata. Those checks do not establish a dedicated-server bundle. No matching dedicated-server pack or pack-wide V3.0.4 server runtime has been independently qualified.
 
 - Use the exact selected release and matching Forge build on server and clients.
-- The V3.0.1 component baseline documents Still Watching Core V1.1.0. Verify the actual V3.0.3 CurseForge file and required Core version before matching server and clients; test quest synchronization and persistence.
+- V3.0.4 includes Still Watching Core V1.1.1. Verify the exact downloaded CurseForge file and required Core version on server and clients; test quest synchronization and persistence.
 - Compilium is client-side. Exclude it and standalone Embeddium from dedicated servers; verify Oculus and each other client-only component's distribution side.
 - Verify the actual Forge 1.20.1 artifacts and required dependencies. FTB Quests is no longer part of this inventory.
 - Test startup, joining, world generation, dimension travel, quest progress, rewards, reconnecting and voice chat.
@@ -218,7 +218,7 @@ More RAM cannot fix an incompatible mod, incorrect config or CPU bottleneck.
 
 ## Updating a Server
 
-For V3.0.2 to V3.0.3, preserve the entire world backup and all custom configs. This minor maintenance update includes updated mods and fixed configuration files, but the exact file and config changes are not itemized here. Test the selected server/client set and Archive persistence on a disposable copy before using a live world. A server-compatible V3.0.3 package is not established here.
+For V3.0.3 to V3.0.4, preserve the entire world backup and all custom configs. This update includes Still Watching Core V1.1.1, Compilium V1.1.0, Zepholume Shaders V1.1.2 and updated configuration files. The exact configuration paths and value changes are not itemized here. Test the selected server/client set and Archive persistence on a disposable copy before using a live world. A server-compatible V3.0.4 package is not established here.
 
 1. Announce downtime.
 2. Stop the server cleanly.
