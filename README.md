@@ -51,7 +51,7 @@ Still Watching is a Minecraft Java Edition horror-survival modpack by **Soumyaji
 
 ## V3.0.1 Component Baseline (Historical)
 
-This is the historical V3.0.1 component baseline, not an audited V3.0.4 mod manifest. V3.0.4 includes updated mods, but its exact bundled versions are not itemized in this repository.
+This is the historical V3.0.1 component baseline, not the current component set. V3.0.4 explicitly updates Still Watching Core to V1.1.1, Compilium to V1.1.0 and Zepholume Shaders to V1.1.2. The package manifest records the bundled CurseForge project/file IDs; the 63-entry inventory below does not enumerate every exact bundled version.
 
 | Component | V3.0.0 | V3.0.1 |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ This is the historical V3.0.1 component baseline, not an audited V3.0.4 mod mani
 - Compilium improves low-FPS observation, adaptive recovery and workload classification, reduces selected processing overhead and refreshes its visual identity.
 - Zepholume refines skies, weather, water and dimensional atmosphere, correcting the End sky-flash rectangle while preserving the native flash.
 
-These are V3.0.1 component-level changes documented by the maintainer and upstream projects. The V3.0.4 distribution manifest has not been independently audited; see [release notes](./CHANGELOG.md) and the [inventory baseline](./latest-modlist.md).
+These are V3.0.1 component-level changes documented by the maintainer and upstream projects. CI validates the V3.0.4 ZIP structure and manifest metadata, but this is not an independent compatibility audit of every third-party file; see [release notes](./CHANGELOG.md) and the [inventory baseline](./latest-modlist.md).
 
 ## The Survivor's Archive
 
@@ -149,7 +149,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 ## Upgrading from V3.0.3 to V3.0.4
 
 - Back up the complete instance, custom configs and every world before updating.
-- Install V3.0.4 in a separate CurseForge profile first; keep the V3.0.2 profile as a rollback option.
+- Install V3.0.4 in a separate CurseForge profile first; keep the V3.0.3 profile as a rollback option.
 - V3.0.4 updates Still Watching Core V1.1.1, Compilium V1.1.0 and Zepholume Shaders V1.1.2, and includes updated configuration files. Exact config paths and value changes are not itemized here; do not overwrite custom configuration blindly.
 - Test a new world and a disposable copy of an existing world. Check logs, Archive progress, rewards, dimensions and the settings you rely on.
 - Use matching exact release files for multiplayer. Dedicated-server compatibility is not established by this documentation.
@@ -228,7 +228,7 @@ Attach the full log when available; a screenshot of the final error line often m
 | [`README.md`](./README.md) | GitHub landing page. |
 | [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.4 release notes, historical V3.0.1 component baseline and earlier release history. |
 | [`installation-guide.md`](./installation-guide.md) | Install, migrate, back up, update, and troubleshoot. |
-| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory baseline and V3.0.1 component baseline; V3.0.4 exact files remain unaudited. |
+| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory baseline, historical V3.0.1 component baseline and documented V3.0.4 component updates. |
 | [`docs/server-pack-guide.md`](./docs/server-pack-guide.md) | Conservative dedicated-server guidance. |
 | [`curseforge-description.html`](./curseforge-description.html) | Checked-in CurseForge description source for V3.0.4. |
 | [`SUPPORT.md`](./SUPPORT.md) | Support boundaries and evidence checklist. |
