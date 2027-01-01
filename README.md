@@ -21,7 +21,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://www.curseforge.com/minecraft/modpacks/still-watching/files">Install on CurseForge</a></strong>
+  <strong><a href="https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4">Download V3.0.4 (GitHub Release)</a></strong>
+  · <a href="https://www.curseforge.com/minecraft/modpacks/still-watching/files">CurseForge Files (latest V3.0.3)</a>
   · <a href="./CHANGELOG.md">Release Notes</a>
   · <a href="./installation-guide.md">Installation Guide</a>
   · <a href="./docs/server-pack-guide.md">Server Pack Guide</a>
@@ -47,7 +48,7 @@ Still Watching is a Minecraft Java Edition horror-survival modpack by **Soumyaji
 | Survivor's Archive | Persistent progression | Optional shaders |
 
 > [!IMPORTANT]
-> V3.0.4 updates [Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) to V1.1.1, [Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) to V1.1.0 and [Zepholume Shaders](https://github.com/SoumyajitXD/Zepholume-Shaders) to V1.1.2, alongside updated configuration files. The exact configuration paths, keys and old/new values are not itemized here. The 63-entry inventory below remains a V3.0.0 project-name baseline, not an audited V3.0.4 mod list. Use the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for the downloadable release. The repository ZIP is not a launcher installer or dedicated-server pack. Back up profiles and worlds before upgrading.
+> V3.0.4 is published as a [GitHub Release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) with the attached `Still.Watching-3.0.4.zip` modpack archive. As of January 1, 2027, CurseForge still lists V3.0.3 as its latest file; V3.0.4 is not yet published there. Use the GitHub release asset for V3.0.4, not the repository source ZIP. The 63-entry inventory below remains a V3.0.0 project-name baseline, not a complete V3.0.4 version inventory. Exact configuration paths, keys and old/new values are not itemized here. Back up profiles and worlds before upgrading.
 
 ## V3.0.1 Component Baseline (Historical)
 
@@ -133,7 +134,8 @@ Shaders are optional. Gallery images may depict earlier versions; Core, Compiliu
 | CurseForge Project ID | `1420406` |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred where memory permits |
 | Inventory baseline | 63 documented V3.0.0 entries (not an audited V3.0.4 manifest) |
-| Install source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching) |
+| V3.0.4 download | [GitHub Release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) |
+| Latest CurseForge file | V3.0.3 (as listed January 1, 2027) |
 | Repository license | Apache-2.0 for original repository files only |
 
 Memory recommendations are starting points, not validated minimum requirements. See the [complete modlist](./latest-modlist.md) and [changelog](./CHANGELOG.md). The inventory is not an audited distribution manifest.
@@ -149,7 +151,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 ## Upgrading from V3.0.3 to V3.0.4
 
 - Back up the complete instance, custom configs and every world before updating.
-- Install V3.0.4 in a separate CurseForge profile first; keep the V3.0.3 profile as a rollback option.
+- Download the GitHub V3.0.4 release asset and import it into a separate launcher profile; keep V3.0.3 as a rollback option. The CurseForge listing still shows V3.0.3.
 - V3.0.4 updates Still Watching Core V1.1.1, Compilium V1.1.0 and Zepholume Shaders V1.1.2, and includes updated configuration files. Exact config paths and value changes are not itemized here; do not overwrite custom configuration blindly.
 - Test a new world and a disposable copy of an existing world. Check logs, Archive progress, rewards, dimensions and the settings you rely on.
 - Use matching exact release files for multiplayer. Dedicated-server compatibility is not established by this documentation.
@@ -171,7 +173,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 1. Install the [CurseForge App](https://www.curseforge.com/download/app).
 2. Open the [Still Watching CurseForge page](https://www.curseforge.com/minecraft/modpacks/still-watching).
 3. Confirm the project is by **Soumyajit**.
-4. Install **Still Watching V3.0.4** from the CurseForge Files tab, after verifying the release entry.
+4. Download the `Still.Watching-3.0.4.zip` asset from the [GitHub V3.0.4 release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) and import it as a new modpack profile. The CurseForge Files tab currently lists V3.0.3, not V3.0.4.
 5. Allocate **`5 GB` as a starting allocation**; use **`6–8 GB`** only if enough memory remains for your operating system.
 6. Use **Java `17`** if the launcher asks.
 7. Launch once clean before adding extra mods, shaders, resource packs, or config edits.
@@ -251,4 +253,4 @@ Original files in this repository are licensed under **Apache-2.0**. See [`LICEN
 
 **Install through CurseForge. Back up your world. Put on headphones. Do not trust the quiet.**
 
-[Install Still Watching](https://www.curseforge.com/minecraft/modpacks/still-watching/files)
+[Download Still Watching V3.0.4](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4) · [CurseForge project](https://www.curseforge.com/minecraft/modpacks/still-watching)
