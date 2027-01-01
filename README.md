@@ -16,7 +16,7 @@
   <a href="https://www.curseforge.com/minecraft/modpacks/still-watching"><img alt="Downloads" src="https://img.shields.io/curseforge/dt/1420406?logo=curseforge&label=Downloads"></a>
   <img alt="Minecraft 1.20.1" src="https://img.shields.io/badge/Minecraft-1.20.1-brightgreen">
   <img alt="Forge" src="https://img.shields.io/badge/Loader-Forge-orange">
-  <img alt="Documented V3.0.3" src="https://img.shields.io/badge/Documented-V3.0.3-fa1d04">
+  <img alt="Documented V3.0.4" src="https://img.shields.io/badge/Documented-V3.0.4-fa1d04">
   <img alt="License" src="https://img.shields.io/badge/License-Apache--2.0-2f81f7">
 </p>
 
@@ -36,9 +36,9 @@
   <img src="./Screenshots/0.jpg" alt="Still Watching atmospheric landscape" width="100%">
 </p>
 
-## V3.0.3 — Maintenance Update
+## V3.0.4 — Performance & Maintenance Update
 
-**More progression. Smarter performance. Refined atmosphere.**
+**Updated components. Refined configuration. The same uneasy atmosphere.**
 
 Still Watching is a Minecraft Java Edition horror-survival modpack by **Soumyajit** for Minecraft `1.20.1` on **Forge**. Explore fog-covered forests, survive unsettling encounters, establish a sanctuary and progress through a native quest campaign.
 
@@ -47,11 +47,11 @@ Still Watching is a Minecraft Java Edition horror-survival modpack by **Soumyaji
 | Survivor's Archive | Persistent progression | Optional shaders |
 
 > [!IMPORTANT]
-> V3.0.3 is a minor maintenance update with updated mods and fixed configuration files. Exact mod file versions and individual configuration changes are not itemized in this repository; use the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for the downloadable release and [changelog](./CHANGELOG.md) for the release summary. The repository ZIP is not a playable installer or server pack. Back up profiles and worlds before upgrading.
+> V3.0.4 updates [Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) to V1.1.1, [Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) to V1.1.0 and [Zepholume Shaders](https://github.com/SoumyajitXD/Zepholume-Shaders) to V1.1.2, alongside updated configuration files. The exact configuration paths, keys and old/new values are not itemized here. The 63-entry inventory below remains a V3.0.0 project-name baseline, not an audited V3.0.4 mod list. Use the [CurseForge Files tab](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for the downloadable release. The repository ZIP is not a launcher installer or dedicated-server pack. Back up profiles and worlds before upgrading.
 
 ## V3.0.1 Component Baseline (Historical)
 
-This is the historical V3.0.1 component baseline, not an audited V3.0.3 mod manifest. V3.0.3 includes updated mods, but its exact bundled versions are not itemized in this repository.
+This is the historical V3.0.1 component baseline, not an audited V3.0.4 mod manifest. V3.0.4 includes updated mods, but its exact bundled versions are not itemized in this repository.
 
 | Component | V3.0.0 | V3.0.1 |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ This is the historical V3.0.1 component baseline, not an audited V3.0.3 mod mani
 - Compilium improves low-FPS observation, adaptive recovery and workload classification, reduces selected processing overhead and refreshes its visual identity.
 - Zepholume refines skies, weather, water and dimensional atmosphere, correcting the End sky-flash rectangle while preserving the native flash.
 
-These are V3.0.1 component-level changes documented by the maintainer and upstream projects. The V3.0.3 distribution manifest has not been independently audited; see [release notes](./CHANGELOG.md) and the [inventory baseline](./latest-modlist.md).
+These are V3.0.1 component-level changes documented by the maintainer and upstream projects. The V3.0.4 distribution manifest has not been independently audited; see [release notes](./CHANGELOG.md) and the [inventory baseline](./latest-modlist.md).
 
 ## The Survivor's Archive
 
@@ -106,13 +106,13 @@ AmbientSounds 6, Presence Footsteps, Sound Physics Remastered and Cave Dweller S
 
 Open **Options → Video Settings → Open Dashboard** to configure it; press **F8** by default for the Performance HUD. Oculus remains included for shaders. Do not add standalone Embeddium, Rubidium or incompatible renderer extensions.
 
-V1.0.2 incorporates the V1.0.1 engineering improvements and a refreshed identity. Performance depends on hardware, settings and workload; no fixed FPS or memory gain is promised.
+V3.0.4 includes Compilium V1.1.0. Performance depends on hardware, settings and workload; no fixed FPS or memory gain is promised.
 
 ## Choose Your Atmosphere
 
 <img src="https://raw.githubusercontent.com/SoumyajitXD/Zepholume-Shaders/main/Assets/04-hero-banner.jpg" alt="Zepholume Shaders promotional artwork" width="100%">
 
-- [Zepholume Shaders](https://www.curseforge.com/minecraft/shaders/zepholume-shaders) V1.1.1 — developed by Soumyajit; refined clouds, sky, water, weather and the End flash effect.
+- [Zepholume Shaders](https://www.curseforge.com/minecraft/shaders/zepholume-shaders) V1.1.2 — developed by Soumyajit; refined clouds, sky, water, weather and the End flash effect.
 - [Spooklementary](https://www.curseforge.com/minecraft/shaders/spooklementary)
 - [Insanity Shader](https://www.curseforge.com/minecraft/shaders/insanity-shader)
 - [Hysteria Shaders](https://www.curseforge.com/minecraft/shaders/hysteria-shaders)
@@ -126,13 +126,13 @@ Shaders are optional. Gallery images may depict earlier versions; Core, Compiliu
 | --- | --- |
 | Project | Still Watching |
 | Creator | Soumyajit |
-| Current documented release | Still Watching V3.0.3 |
+| Current documented release | Still Watching V3.0.4 |
 | Minecraft | `1.20.1` |
 | Loader | Forge |
 | Java | Java `17` |
 | CurseForge Project ID | `1420406` |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred where memory permits |
-| Inventory baseline | 63 documented V3.0.0 entries (not an audited V3.0.3 manifest) |
+| Inventory baseline | 63 documented V3.0.0 entries (not an audited V3.0.4 manifest) |
 | Install source | [CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching) |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -146,11 +146,11 @@ Memory recommendations are starting points, not validated minimum requirements. 
 - Keep matching pack and Core versions for multiplayer. Dedicated-server compatibility is not independently verified.
 - Restore the pre-update backup if rolling back; do not downgrade an upgraded save in place.
 
-## Upgrading from V3.0.2 to V3.0.3
+## Upgrading from V3.0.3 to V3.0.4
 
 - Back up the complete instance, custom configs and every world before updating.
-- Install V3.0.3 in a separate CurseForge profile first; keep the V3.0.2 profile as a rollback option.
-- The release description mentions updated mods and fixed configuration files but does not identify the exact files or config values. Do not overwrite custom configuration blindly.
+- Install V3.0.4 in a separate CurseForge profile first; keep the V3.0.2 profile as a rollback option.
+- V3.0.4 updates Still Watching Core V1.1.1, Compilium V1.1.0 and Zepholume Shaders V1.1.2, and includes updated configuration files. Exact config paths and value changes are not itemized here; do not overwrite custom configuration blindly.
 - Test a new world and a disposable copy of an existing world. Check logs, Archive progress, rewards, dimensions and the settings you rely on.
 - Use matching exact release files for multiplayer. Dedicated-server compatibility is not established by this documentation.
 
@@ -158,7 +158,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 
 - Back up the original profile, configurations and every important world.
 - Empty Traveler's Backpack into safe vanilla storage before attempting migration.
-- Install V3.0.3 into a separate profile and create a new world. Removed content and changed generation may affect saves.
+- Install V3.0.4 into a separate profile and create a new world. Removed content and changed generation may affect saves.
 - Do not expect FTB progression to transfer to the Archive.
 - Do not copy the entire old configuration directory or add the former renderer back.
 - Preserve legacy JourneyMap data separately if migrating from V1.1.2.
@@ -171,7 +171,7 @@ Memory recommendations are starting points, not validated minimum requirements. 
 1. Install the [CurseForge App](https://www.curseforge.com/download/app).
 2. Open the [Still Watching CurseForge page](https://www.curseforge.com/minecraft/modpacks/still-watching).
 3. Confirm the project is by **Soumyajit**.
-4. Install **Still Watching V3.0.3** from the CurseForge Files tab, after verifying the release entry.
+4. Install **Still Watching V3.0.4** from the CurseForge Files tab, after verifying the release entry.
 5. Allocate **`5 GB` as a starting allocation**; use **`6–8 GB`** only if enough memory remains for your operating system.
 6. Use **Java `17`** if the launcher asks.
 7. Launch once clean before adding extra mods, shaders, resource packs, or config edits.
@@ -208,7 +208,7 @@ Before opening an issue, reproduce the problem on a clean CurseForge installatio
 
 Include:
 
-- Pack version, for example `Still Watching V3.0.3`.
+- Pack version, for example `Still Watching V3.0.4`.
 - Launcher, Minecraft, Forge, Java, and operating-system details.
 - Singleplayer or multiplayer status.
 - Server host and RAM when relevant.
@@ -226,11 +226,11 @@ Attach the full log when available; a screenshot of the final error line often m
 | Path | Purpose |
 | --- | --- |
 | [`README.md`](./README.md) | GitHub landing page. |
-| [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.3 maintenance note, historical V3.0.1 component baseline and earlier release history. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | V3.0.4 release notes, historical V3.0.1 component baseline and earlier release history. |
 | [`installation-guide.md`](./installation-guide.md) | Install, migrate, back up, update, and troubleshoot. |
-| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory baseline and V3.0.1 component baseline; V3.0.3 exact files remain unaudited. |
+| [`latest-modlist.md`](./latest-modlist.md) | V3.0.0 project inventory baseline and V3.0.1 component baseline; V3.0.4 exact files remain unaudited. |
 | [`docs/server-pack-guide.md`](./docs/server-pack-guide.md) | Conservative dedicated-server guidance. |
-| [`curseforge-description.html`](./curseforge-description.html) | Checked-in CurseForge description source for V3.0.3. |
+| [`curseforge-description.html`](./curseforge-description.html) | Checked-in CurseForge description source for V3.0.4. |
 | [`SUPPORT.md`](./SUPPORT.md) | Support boundaries and evidence checklist. |
 | [`SECURITY.md`](./SECURITY.md) | Official-source and security-reporting policy. |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Contribution and validation rules. |
