@@ -22,7 +22,7 @@
 V3.0.4 also includes updated configuration files. Individual configuration paths and value changes are not itemized in this inventory.
 
 > [!NOTE]
-> This 63-entry inventory is based on the maintainer-supplied V3.0.0 project-name list, not audited exact file versions for V3.0.4. The V3.0.1 component baseline is summarized below as historical context. The V3.0.4 package manifest is available at [Still-Watching/manifest.json](./Still-Watching/manifest.json); use [CurseForge Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) to verify the actual published files.
+> This 63-entry inventory is based on the maintainer-supplied V3.0.0 project-name list, not audited exact file versions for V3.0.4. The V3.0.1 component baseline is summarized below as historical context. The V3.0.4 package manifest is available at [Still-Watching/manifest.json](./Still-Watching/manifest.json), and the package archive is attached to the [GitHub V3.0.4 release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4). As of January 1, 2027, CurseForge still lists V3.0.3 as its latest file.
 
 | Name | CurseForge |
 | --- | --- |
