@@ -1,0 +1,25 @@
+
+[server]
+	#Enable lightweight server tick diagnostics (read-only; never alters gameplay rules, mob spawning, or entity AI).
+	diagnosticsEnabled = true
+	#Enable server-side CAML advisory prediction when attached.
+	adaptiveLearningEnabled = true
+	#Target server tick duration in milliseconds before sustained-pressure diagnostics activate.
+	#Range: 10.0 ~ 50.0
+	targetMspt = 40.0
+	#Consecutive ticks at or above serverTargetMspt required to classify sustained overload.
+	#Range: 10 ~ 1200
+	sustainedOverloadTicks = 60
+	#Minimum seconds between rate-limited server diagnostic log messages.
+	#Range: 5 ~ 3600
+	logCooldownSeconds = 60
+	#Heap usage ratio threshold (0.50-0.98) for MEMORY_PRESSURE classification.
+	#Range: 0.5 ~ 0.98
+	memoryPressureRatio = 0.85
+	#Consecutive healthy ticks required to clear an overloaded diagnostic state (hysteresis).
+	#Range: 10 ~ 600
+	recoveryTicks = 40
+	#Initial ticks collected as baseline before overload warnings activate (restart required).
+	#Range: 1 ~ 400
+	warmupTicks = 20
+

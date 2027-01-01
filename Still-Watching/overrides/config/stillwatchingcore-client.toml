@@ -4,7 +4,7 @@ notificationsEnabled = true
 notificationSoundsEnabled = true
 #Notification sound volume, also subject to Minecraft sound settings.
 #Range: 0.0 ~ 1.0
-notificationVolume = 0.4
+notificationVolume = 0.6
 #Enable optional archive interface sounds.
 interfaceSoundsEnabled = true
 #Notification display duration in milliseconds.

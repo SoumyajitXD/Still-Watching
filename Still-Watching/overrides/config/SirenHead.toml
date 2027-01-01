@@ -13,7 +13,7 @@
 	#Maximum time in ticks siren head will stalk the player
 	"Max stalking time" = 6000.0
 	#Minimum delay in ticks between siren head spawn events
-	"Min spawn delay" = 18000.0
+	"Min spawn delay" = 14000.0
 	#Maximum delay in ticks between siren head spawn events
-	"Max spawn delay" = 26000.0
+	"Max spawn delay" = 18000.0
 

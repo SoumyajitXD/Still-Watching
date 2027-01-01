@@ -29,4 +29,6 @@ compatHudCoordinationEnabled = true
 compatBuiltInPacksEnabled = true
 #Opt-in: enable the C1 built-in datapack overriding minecraft:enchantable/durability for the_knocker 1.5.x.
 compatKnockerTagOverrideEnabled = false
+#Log a one-time read-only advisory on server start when constrained hosts (<= 8 GB RAM) use high simulation distance or -Xmx ratio.
+packHostGuardrailAdvisoryEnabled = true
 

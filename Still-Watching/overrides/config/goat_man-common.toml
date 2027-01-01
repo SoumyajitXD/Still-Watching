@@ -1,42 +1,44 @@
 
-["SPAWN CONDITIONS"]
-	#The spawn chance per tick (once the spawn timer is finished)
-	#Range: 0.0 ~ 1.0
-	spawn_chance_per_tick = 0.05
-	#Depth at which the GoatMan can start to spawn
-	spawn_height = 500
+["SPAWN SETTINGS"]
 	#Allow GoatMan to spawn underground
 	spawn_in_caves = true
-	#Whether the GoatMan can spawn on the surface or not
+	#Allow GoatMan to spawn in surface
 	allow_surface_spawn = true
-	#The maximum sky light level the GoatMan can spawn at
-	#Range: 0 ~ 15
-	sky_light_level = 14
-	#The maximum block light level the GoatMan can spawn at
-	#Range: 0 ~ 15
-	block_light_level = 7
-	#The maximum amount of GoatMan which can exist at the same time
-	#Range: 0 ~ 100
-	maximum_amount = 1
-	#How close to players the GoatMan is allowed to spawn (in blocks)
-	#Range: 0 ~ 64
-	spawn_distance = 24
-	#If set to true the GoatMan will try to find a spawn position with a possible path to the player
+	#GoatMan will try to find a spawn position with a possible path to the player
 	check_path_to_spawn = true
 
-	["SPAWN CONDITIONS".DIMENSIONS]
-		#The dimensions where the GoatMan can spawn in (Whitelist)
+	["SPAWN SETTINGS"."SPAWN CONDITIONS"]
+		#Spawn chance per tick
+		#Range: 0.0 ~ 1.0
+		spawn_chance_per_tick = 0.05
+		#Height level GoatMan can spawn
+		spawn_height = 500
+		#Maximum sky light level the GoatMan can spawn
+		#Range: 0 ~ 15
+		sky_light_level = 14
+		#Maximum block light level the GoatMan can spawn
+		#Range: 0 ~ 15
+		block_light_level = 7
+		#Amount GoatMan can exist
+		#Range: 1 ~ 100
+		GoatMan_amount = 1
+		#Distance GoatMan spawns
+		#Range: 1 ~ 64
+		spawn_distance = 24
+
+	["SPAWN SETTINGS".DIMENSIONS]
+		#The dimensions the GoatMan can spawn in (Whitelist)
 		dimension_whitelist = ["minecraft:overworld"]
 
-	["SPAWN CONDITIONS".BIOMES]
+	["SPAWN SETTINGS".BIOMES]
 		#If you don't want to create a datapack to configure the biomes
 		override_biome_datapack_config = true
-		#Use the surface biome list either as white- or blacklist
+		#Use the surface biome list as either whitelist or blacklist
 		surface_biomes_is_whitelist = false
-		#Either white- or blacklist of the surface biomes the GoatMan can spawn in (Syntax: modid:biome, e.g. `minecraft:plains`)
+		#List of biomes for GoatMan spawns (blacklist or whitelist, see above)
 		surface_biomes = ["minecraft:desert", "minecraft:badlands", "minecraft:eroded_badlands", "minecraft:wooded_badlands", "minecraft:savanna", "minecraft:savanna_plateau", "minecraft:windswept_savanna", "minecraft:swamp", "minecraft:mangrove_swamp", "minecraft:mushroom_fields", "minecraft:ocean", "minecraft:deep_ocean", "minecraft:cold_ocean", "minecraft:deep_cold_ocean", "minecraft:frozen_ocean", "minecraft:deep_frozen_ocean", "minecraft:ice_spikes", "minecraft:lukewarm_ocean", "minecraft:deep_lukewarm_ocean", "minecraft:warm_ocean", "minecraft:beach", "minecraft:snowy_beach", "minecraft:stony_shore", "minecraft:river", "minecraft:frozen_river", "minecraft:deep_dark"]
 
-	["SPAWN CONDITIONS"."SPAWN/NOISE/LEAVE TIMERS"]
+	["SPAWN SETTINGS"."SPAWN/NOISE/LEAVE TIMERS"]
 		#Increases how often the GoatMan can spawn at night
 		#Range: 1.0 ~ 100.0
 		night_spawn_timer_multiplier = 1.5
@@ -47,84 +49,420 @@
 		#Range: 0.0 ~ 5.0
 		surface_timer_multiplier = 1.0
 
-		["SPAWN CONDITIONS"."SPAWN/NOISE/LEAVE TIMERS"."SPAWN TIMER"]
-			#Minimum SECONDS between spawns
+		["SPAWN SETTINGS"."SPAWN/NOISE/LEAVE TIMERS"."SPAWN TIMER"]
+			#Minimum SECONDS between a GoatMan can spawn
 			#Range: 0 ~ 86400
 			can_spawn_min = 800
-			#Maximum SECONDS between spawns
+			#Maximum SECONDS between a GoatMan can spawn
 			#Range: 0 ~ 86400
 			can_spawn_max = 2400
-			#Chance for a spawn cooldown to occur
+			#Chance for a GoatMan spawn cooldown to occur
 			#Range: 0.0 ~ 1.0
 			can_spawn_cooldown_chance = 0.05
-			#Spawn cooldown length in seconds
+			#The length spawn cooldown to end
 			#Range: 0 ~ 86400
 			can_spawn_cooldown = 1200
 
-		["SPAWN CONDITIONS"."SPAWN/NOISE/LEAVE TIMERS"."NOISE TIMER"]
-			#Minimum SECONDS between noise occurrences
+		["SPAWN SETTINGS"."SPAWN/NOISE/LEAVE TIMERS"."NOISE TIMER"]
+			#Minimum SECONDS between a random GoatMan noise can occur
 			#Range: 0 ~ 86400
 			reset_noise_min = 600
-			#Maximum SECONDS between noise occurrences
+			#Maximum SECONDS between a random GoatMan noise can occur
 			#Range: 0 ~ 86400
 			reset_noise_max = 3600
 
-		["SPAWN CONDITIONS"."SPAWN/NOISE/LEAVE TIMERS"."LEAVE TIMER"]
+		["SPAWN SETTINGS"."SPAWN/NOISE/LEAVE TIMERS"."LEAVE TIMER"]
 			#Time it takes for the GoatMan to leave
 			#Range: 1 ~ 6000
 			time_until_leave = 200
 			#Time it takes for the GoatMan to leave once a chase begins
 			#Range: 1 ~ 600
-			time_until_leave_chase = 25
+			time_until_leave_chase = 30
+
+	["SPAWN SETTINGS".RESPAWN]
+		#How many days it takes for GoatMan to respawn
+		#Range: 1 ~ 365
+		respawn_days = 12
+		#Whether GoatMan will respawn or never respawn after killed
+		perma-death = false
+
+[ATTRIBUTES]
+	#Maximum Armor
+	#Range: 0.0 ~ 100.0
+	maximum_armor = 20.0
+	#Days to heal GoatMan with broken horn
+	#Range: 1 ~ 100
+	broken_horn_heal = 5
+	#Maximum Health
+	#Range: 0.01 ~ 500.0
+	maximum_health = 100.0
+	#Attack Damage
+	#Range: 0.01 ~ 1000.0
+	attack_damage = 4.0
+	#Movement Speed
+	#Range: 0.01 ~ 100.0
+	movement_speed = 0.6
+	#Movement Speed in Water
+	#Range: 1.0 ~ 3.0
+	depth_strider_bonus = 1.5
+
+["EVENT SETTINGS"]
+	#Whether goats can spawn in other biomes
+	omen_goat = true
+	#Whether the GoatMan randomly summons a herd of goats
+	summon_herd = true
+	#Nearby goats silently stare at the nearest player
+	event_watch = true
+	#A random goat silently follows the player at a distance
+	event_follow = true
+	#A goat scream draws a herd of goats near player
+	scream_herd = true
+	#Allow GoatMan night events to occur before spawning naturally
+	spawn_phase = true
+	#Whether goats from the herd can only spawn on the surface and not in caves
+	summon_herd_surface_only = false
+
+	["EVENT SETTINGS"."SPAWN PHASE"]
+		#Chance phases occurs at night
+		#Range: 0.1 ~ 1.0
+		spawn_phase_chance = 0.8
+
+	["EVENT SETTINGS".MISC]
+		#Seconds before another random event can trigger after a GoatMan spawns
+		#Range: 0 ~ 600
+		event_buffer = 20
+		#Increases the event frequency at night
+		#Range: 1.0 ~ 10.0
+		event_night_frequency_multiplier = 3.5
+
+	["EVENT SETTINGS".WATCHED]
+		#How often Watched event occurs
+		#Range: 0.0 ~ 1.0
+		event_watch_frequency = 0.012
+		#Radius around each player within which goats stare
+		#Range: 4.0 ~ 128.0
+		event_watch_radius = 100.0
+		#Minimum seconds of goats staring at player
+		#Range: 1 ~ 600
+		event_watch_duration_min = 60
+		#Maximum seconds of goats staring at player
+		#Range: 1 ~ 600
+		event_watch_duration_max = 120
+		#Chance for GoatMan to spawn if staring goats are harmed
+		#Range: 0.0 ~ 1.0
+		event_watch_goatman_chance = 0.5
+
+	["EVENT SETTINGS".FOLLOWED]
+		#How often Followed event occurs
+		#Range: 0.0 ~ 1.0
+		event_followed_frequency = 0.006
+		#Radius within a goat may follow a player
+		#Range: 4.0 ~ 128.0
+		event_followed_radius = 48.0
+		#Movement speed while following player
+		#Range: 0.1 ~ 5.0
+		event_followed_walk_speed = 1.0
+		#Distance it keeps from the player while following
+		#Range: 1.0 ~ 20.0
+		event_follow_distance = 8.0
+		#Minimum seconds before it rushes at the player
+		#Range: 1 ~ 600
+		event_followed_duration_min = 30
+		#Maximum seconds before it rushes at the player
+		#Range: 1 ~ 600
+		event_followed_duration_max = 60
+		#Movement speed during rush
+		#Range: 0.1 ~ 5.0
+		event_followed_rush_speed = 2.8
+		#Chance GoatMan spawns after hitting player
+		#Range: 0.0 ~ 1.0
+		event_followed_goatman_chance = 0.08
+
+	["EVENT SETTINGS"."GOAT HERD"]
+		#Minimum number of goats in the summoned herd
+		#Range: 1 ~ 20
+		summon_herd_size_min = 6
+		#Maximum number of goats in the summoned herd
+		#Range: 1 ~ 20
+		summon_herd_size_max = 12
+		#Chance that GoatMan spawns with a herd of goats
+		#Range: 0.1 ~ 1.0
+		summon_herd_chance = 0.5
+
+	["EVENT SETTINGS"."GOAT OMEN"]
+		#Spawn frequency for omen goats
+		#Range: 0.01 ~ 1.0
+		omen_goat_frequency = 0.05
+		#Minimum number of omen goats per spawn
+		#Range: 1 ~ 20
+		omen_goat_size_min = 3
+		#Maximum number of omen goats per spawn
+		#Range: 1 ~ 20
+		omen_goat_size_max = 6
+
+	["EVENT SETTINGS"."SCREAM HERD"]
+		#Minimum number of goats spawned nearby when a goat scream plays
+		#Range: 1 ~ 24
+		scream_herd_size_min = 10
+		#Maximum number of goats spawned nearby when a goat scream plays
+		#Range: 1 ~ 24
+		scream_herd_size_max = 15
+
+	["EVENT SETTINGS".SNOWSTORM]
+		#Allow snowstorm to occur
+		snowstorm = true
+		#Chance of a snowstorm to occur
+		#Range: 0.1 ~ 1.0
+		snowstorm_chance = 0.5
+		#How many blocks players can see in the snowstorm
+		#Range: 8 ~ 256
+		snowstorm_view_distance = 48
+		#Amount of layers snow piles up
+		#Range: 0 ~ 7
+		snowstorm_layers = 3
+		#Allow snowstorm to freeze water
+		snowstorm_freeze_water = true
+		#Minutes for snow to melt after snowstorm
+		#Range: 0 ~ 60
+		snowstorm_melt_minutes = 5
+		#How far (chunks) shader packs show during snowstorms, only with Oculus / Iris and packs whose fog follows the render distance
+		#Range: 0 ~ 32
+		snowstorm_shader_render_distance = 2
+		#Biomes without the snowstorm
+		snowstorm_biomes_blacklist = ["minecraft:desert", "minecraft:badlands", "minecraft:eroded_badlands", "minecraft:wooded_badlands", "minecraft:mushroom_fields"]
+
+	["EVENT SETTINGS"."CURSED HORN"]
+		#Chance Cursed Horn is generated inside a chest
+		#Range: 0.0 ~ 100.0
+		cursed_horn_chest_chance = 6.0
+		#Chance the GoatMan drops a Cursed Horn when stunned
+		#Range: 0.0 ~ 100.0
+		cursed_horn_stun_drop_chance = 8.0
+
+		["EVENT SETTINGS"."CURSED HORN"."PHASE 1"]
+			#Minimum seconds before GoatMan switches between chasing and throwing
+			#Range: 1 ~ 600
+			cursed_phase_switch_min_seconds = 15
+			#Maximum seconds before GoatMan switches between chasing and throwing
+			#Range: 1 ~ 600
+			cursed_phase_switch_max_seconds = 30
+			#Radius around the player in which goats turn into goat minions (not the ones with a name tag)
+			#Range: 0.0 ~ 128.0
+			control_goat_radius = 24.0
+
+		["EVENT SETTINGS"."CURSED HORN"."PHASE 2"]
+			#Amount of health needed for the throw phase to trigger (0 = off)
+			#Range: 0.0 ~ 100.0
+			boss_phase_throw_percent = 75.0
+			#Minimum amount of throws in one turn
+			#Range: 1 ~ 20
+			cursed_throws_per_turn_min = 1
+			#Maximum amount of throws in one turn
+			#Range: 1 ~ 20
+			cursed_throws_per_turn_max = 6
+			#Minimum seconds between two turns
+			#Range: 0.0 ~ 60.0
+			cursed_throw_turn_cooldown_min_seconds = 3.0
+			#Maximum seconds between two turns
+			#Range: 0.0 ~ 60.0
+			cursed_throw_turn_cooldown_max_seconds = 6.0
+			#Seconds GoatMan is stunned when hurt during a turn of throws or his teleport attacks
+			#Range: 0.5 ~ 60.0
+			boss_hurt_stun_seconds = 4.0
+
+		["EVENT SETTINGS"."CURSED HORN"."PHASE 3"]
+			#Amount of health needed to unlock the goat herd ability (0 = off)
+			#Range: 0.0 ~ 100.0
+			boss_phase_minion_percent = 50.0
+			#A snowstorm starts when this unlocks and lasts until the event ends
+			cursed_snowstorm = true
+			#How many blocks players can see in the snowstorm
+			#Range: 8 ~ 256
+			cursed_snowstorm_view_distance = 24
+			#How many layers of snow pile up around players (0 = none)
+			#Range: 0 ~ 7
+			cursed_snowstorm_layers = 5
+			#Minimum seconds between the snowstorm freezing players who are outside
+			#Range: 1 ~ 600
+			cursed_snowstorm_freeze_min_seconds = 15
+			#Maximum seconds between the snowstorm freezing players who are outside
+			#Range: 1 ~ 600
+			cursed_snowstorm_freeze_max_seconds = 30
+			#Minimum amount of goats that burst out when GoatMan disappears
+			#Range: 1 ~ 50
+			cursed_herd_count_min = 10
+			#Maximum amount of goats that burst out when GoatMan disappears
+			#Range: 1 ~ 50
+			cursed_herd_count_max = 20
+			#Seconds before he can do it again after coming back
+			#Range: 1 ~ 3600
+			cursed_herd_cooldown_seconds = 60
+			#Amount of health GoatMan gains after every successful hit from goat minions
+			#Range: 0.0 ~ 100.0
+			cursed_minion_heal_percent = 0.5
+
+		["EVENT SETTINGS"."CURSED HORN"."PHASE 4"]
+			#Amount of health needed to unlock the teleport attacks (0 = off)
+			#Range: 0.0 ~ 100.0
+			boss_phase_strike_percent = 30.0
+			#Minimum amount of teleport attacks in a row
+			#Range: 1 ~ 50
+			cursed_strike_count_min = 6
+			#Maximum amount of teleport attacks in a row
+			#Range: 1 ~ 50
+			cursed_strike_count_max = 8
+			#Seconds before he can do it again
+			#Range: 1 ~ 3600
+			cursed_strike_cooldown_seconds = 15
+			#Hits the player mimic takes before it ends
+			#Range: 1 ~ 100
+			cursed_mimic_hits = 5
+
+		["EVENT SETTINGS"."CURSED HORN"."PHASE 5"]
+			#Amount of health needed for Grab phase to trigger (0 = off)
+			#Range: 0.0 ~ 100.0
+			boss_phase_grab_percent = 15.0
+			#Darkness applied to nearby players when the Grab phase starts
+			#Range: 0.0 ~ 120.0
+			boss_grab_phase_darkness_seconds = 8.0
+			#Max distance from the player it teleports to during the Grab phase (min is 2/3 of it)
+			#Range: 4.0 ~ 64.0
+			boss_grab_phase_teleport_distance = 15.0
+			#Ticks between attacks during the Grab phase (no knockback, never kills: at 1 HP it grabs)
+			#Range: 2 ~ 40
+			boss_grab_phase_attack_ticks = 4
+			#Distance to grab the player at 1 HP (at least its melee reach)
+			#Range: 1.0 ~ 8.0
+			boss_grab_reach = 1.0
+			#Seconds the player to break free before being eaten
+			#Range: 1.0 ~ 60.0
+			boss_grab_seconds = 1.4
+			#How full the escape bar is when grabbed
+			#Range: 0.0 ~ 0.9
+			boss_grab_start_meter = 0.0
+			#How much a bar fills up to break free (0 = mashing does nothing)
+			#Range: 0.0 ~ 1.0
+			boss_grab_escape_gain = 0.2
+			#How much of the escape bar drains every second
+			#Range: 0.0 ~ 5.0
+			boss_grab_decay_per_second = 0.3
+			#How long the GoatMan is stunned when player breaks free (enraged GoatMan - the Cursed Horn one runs away as a goat)
+			#Range: 0.5 ~ 60.0
+			boss_grab_escape_stun_seconds = 1.5
+			#Seconds before it can grab again after player breaks free
+			#Range: 0.0 ~ 120.0
+			boss_grab_cooldown_seconds = 4.0
 
 [BEHAVIOR]
-	#Whether GoatMan can grab a player instead of killing them
-	abduction_enabled = true
-	#The distance in blocks at which the GoatMan can detect whether a player is looking at it or not
-	#Range: 0 ~ 128
-	spotting_range = 100
-	#Whether the GoatMan can climb or not
+	#Allow GoatMan to kidnap player instead of killing them
+	abduction = true
+	#Allow GoatMan to climb
 	can_climb = true
-	#Allow the GoatMan to follow vanilla riding logic (e.g. boats)
+	#Allow GoatMan to ride minecarts or boats
 	allow_riding = false
-	#Whether invisible players can be targets or not
-	target_invisible = false
-	#Whether the GoatMan can charge
+	#Allow GoatMan to see invisible players
+	target_invisible = true
+	#Allow GoatMan to charge
 	charge = true
-	#Whether the GoatMan can charge on mobs
+	#Allow GoatMan to charge at mobs
 	charge_on_mobs = true
-	#Ignores range charge trigger and immediately charges a player using a shield
-	charge_shield_rush = true
-	#Whether the GoatMan can leap directly at the player
+	#Allow GoatMan to get angry when blocking shield for too long
+	shield_punish = true
+	#Allow GoatMan to leap
 	leap = true
-	#Whether the GoatMan can leap on mobs
+	#Allow GoatMan to grab player when they are about to get killed
+	kill_grab = true
+	#Allow GoatMan to grab player during creep-stalk
+	creep_grab = true
+	#Allow GoatMan to leap on mobs
 	leap_on_mobs = true
-	#Whether the GoatMan mimics mob sounds during calm and stalking phases (mimics the last mob it killed)
+	#Allow GoatMan to mimic mob sounds
 	mimic_sounds = true
-	#Whether the GoatMan attacks isolated villagers, wandering traders, and wolves that are separated from their group
+	#Allow GoatMan to mimic players
+	mimic_players = true
+	#Allow GoatMan to spawn as a goat
+	enable_goat_mimic = true
+	#Allow GoatMan to attack isolated villagers, wandering traders, and wolves
 	pick_off_stragglers = true
-	#Whether the GoatMan can destroy crops
+	#Allow GoatMan to mess with crops
 	destroy_crops = true
+	#Allow GoatMan to slowly creep towards player
+	creep_stalk = true
+	#Allow GoatMan to steal items from chests
+	mischief = true
+	#Allow GoatMan to disappear instead of dying
+	goatman_vanish_on_death = true
+
+	[BEHAVIOR.MISCHIEF]
+		#Chance GoatMan spawns to steal from a nearby chest
+		#Range: 0.1 ~ 1.0
+		mischief_chance = 0.3
+		#Time it takes for GoatMan to steal items in chest (seconds per stack)
+		#Range: 1 ~ 300
+		mischief_steal_time = 5
 
 	[BEHAVIOR.CREEP-STALK]
-		#Chance a GoatMan spawns in creep-stalk mode when underground
+		#Chance GoatMan spawns in creep-stalk on underground
+		#Range: 0.1 ~ 1.0
+		creep_stalk_chance_cave = 0.3
+		#Chance GoatMan spawns in creep-stalk on surface
+		#Range: 0.1 ~ 1.0
+		creep_stalk_chance_surface = 0.6
+
+		[BEHAVIOR.CREEP-STALK."GOAT THROW CREEP-STALK"]
+			#Chance GoatMan throws something when the player looks at him
+			#Range: 0.0 ~ 100.0
+			goat_throw_creepstalk_chance = 50.0
+			#Chance GoatMan throws a snowball
+			#Range: 0.0 ~ 100.0
+			goat_throw_creepstalk_snowball_chance = 30.0
+			#Chance GoatMan throws a splash potion of frostbite
+			#Range: 0.0 ~ 100.0
+			goat_throw_creepstalk_frostbite_chance = 30.0
+			#Chance GoatMan throws a splash potion of skittishness
+			#Range: 0.0 ~ 100.0
+			goat_throw_creepstalk_skittish_chance = 50.0
+			#Chance GoatMan throws a splash potion of clumsiness
+			#Range: 0.0 ~ 100.0
+			goat_throw_creepstalk_clumsy_chance = 50.0
+
+	[BEHAVIOR.MIMIC]
+		#Chance GoatMan mimics player on spawn
+		#Range: 0.1 ~ 1.0
+		mimic_chance = 0.2
+		#Chance GoatMan copies player's skin
 		#Range: 0.0 ~ 1.0
-		creep_stalk_chance_cave = 0.5
-		#Chance a GoatMan spawns in creep-stalk mode on the surface
+		mimic_copy_skin_chance = 0.7
+		#Chance a GoatMan is hostile on spawn
 		#Range: 0.0 ~ 1.0
-		creep_stalk_chance_surface = 0.3
-		#Distance at which the creep-stalk hands off to chase/flee
-		#Range: 1.0 ~ 10.0
-		creep_stalk_trigger_distance = 1.0
-		#How fast the GoatMan moves in creep-stalk
-		#Range: 0.03 ~ 1.0
-		creep_stalk_speed = 0.4
+		mimic_aggressive_chance = 0.4
+		#Chance GoatMan is stalking player while wearing skin
+		#Range: 0.0 ~ 1.0
+		mimic_stalker_chance = 0.3
+		#Minimum distance for GoatMan to maintain from player
+		#Range: 1.5 ~ 48.0
+		mimic_keep_distance_min = 3.0
+		#Maximum distance for GoatMan to maintain from player
+		#Range: 1.5 ~ 48.0
+		mimic_keep_distance_max = 8.0
+		#Distance GoatMan reveals itself when player too close
+		#Range: 0.5 ~ 16.0
+		mimic_reveal_distance = 1.0
+		#Chance a peaceful mimic turns hostile when hurt
+		#Range: 0.0 ~ 1.0
+		mimic_hurt_attack_chance = 0.5
+		#Chance GoatMan helps player
+		#Range: 0.0 ~ 1.0
+		mimic_help_chance = 0.8
+		#Chance GoatMan spawns as a goat
+		#Range: 0.1 ~ 1.0
+		goat_form_chance = 0.15
 
 	[BEHAVIOR.CHARGE]
-		#Minimum duration in seconds — shield charge stun / leap shield-disable when GoatMan hits a blocking player
+		#Minimum seconds GoatMan is stunned after charging into a shield
 		#Range: 1 ~ 60
 		shield_stun_disable_min = 5
-		#Maximum duration in seconds — shield charge stun / leap shield-disable when GoatMan hits a blocking player
+		#Maximum seconds GoatMan is stunned after charging into a shield
 		#Range: 1 ~ 60
 		shield_stun_disable_max = 10
 		#Blocks broken around entities hit by a charge
@@ -133,51 +471,56 @@
 		#How many blocks GoatMan can break when a charge hits a wall
 		#Range: 0 ~ 4
 		charge_break_blocks = 3
-		#Minimum distance to start a charge
+		#Minimum distance to start a charge again
 		#Range: 1.0 ~ 32.0
 		charge_min_range = 4.0
-		#Maximum distance to start a charge
+		#Maximum distance to start a charge again
 		#Range: 1.0 ~ 64.0
 		charge_max_range = 12.0
 		#How fast the GoatMan charges
 		#Range: 0.1 ~ 5.0
 		charge_speed = 4.0
-		#Time it takes for a charge to last
+		#Time it takes for a charge to end
 		#Range: 10 ~ 20
 		charge_duration = 10
 		#Time it takes for GoatMan to take a brief pause before it charges
 		#Range: 0 ~ 5
-		pause_before_charge = 3
-		#Base damage radius during charge
+		pause_before_charge = 4
+		#Damage radius during charge
 		#Range: 0.0 ~ 8.0
 		charge_damage_radius = 2.0
 		#Extra forward damage reach during charge
 		#Range: 0.0 ~ 8.0
 		charge_forward_reach = 2.0
-		#Minimum seconds between charges
+		#Minimum seconds between doing another charge
 		#Range: 1 ~ 120
 		charge_cooldown_min = 3
-		#Maximum seconds between charges
+		#Maximum seconds between doing another charge
 		#Range: 1 ~ 120
 		charge_cooldown_max = 6
+
+	[BEHAVIOR."SHIELD PUNISH"]
+		#Seconds the player has to keep their shield up before the GoatMan gets annoyed
+		#Range: 1.0 ~ 120.0
+		shield_punish_seconds = 10.0
 
 	[BEHAVIOR.LEAP]
 		#Maximum distance to trigger a leap
 		#Range: 1.0 ~ 32.0
 		leap_range = 30.0
-		#Minimum distance to trigger a leap (too close = just melee instead)
+		#Minimum distance to trigger a leap
 		#Range: 0.5 ~ 16.0
 		leap_min_range = 9.5
 		#Speed of the leap
 		#Range: 0.1 ~ 5.0
 		leap_speed = 4.0
-		#Minimum seconds between leap
+		#Minimum seconds between it can leap again
 		#Range: 1 ~ 120
 		leap_cooldown_min = 4
-		#Maximum seconds between leap
+		#Maximum seconds between it can leap again
 		#Range: 1 ~ 120
 		leap_cooldown_max = 8
-		#Radius in blocks around the GoatMan that deals damage while leaping (0 = uses normal melee only)
+		#Radius in blocks around the GoatMan that deals damage while leaping
 		#Range: 0.0 ~ 8.0
 		leap_damage_radius = 3.0
 		#Radius in blocks around the GoatMan that breaks blocks when leaping into them
@@ -185,209 +528,621 @@
 		leap_break_radius = 3
 
 	[BEHAVIOR.ABDUCTION]
-		#Once a player has already 2 strikes, chance the 3rd chase GoatMan will kill you instead of abducted (Strikes 1 and 2 are always guaranteed abductions)
-		#Range: 0.0 ~ 1.0
-		third_abduction_chance = 0.5
-		#Chance the 2nd abduction's chest rigged with TNT underneath (1st abduction is never rigged; 3rd is ALWAYS rigged)
-		#Range: 0.0 ~ 1.0
-		abduction_tnt_chance = 0.5
-		#Health the player wakes up with after abduction
-		#Range: 1.0 ~ 20.0
-		abduction_wake_health = 5.0
-		#Seconds the player's screen goes black on the 1st abduction
-		#Range: 1 ~ 60
-		abduction_blackout_seconds = 10
-		#Seconds the player's screen goes TRUE BLACK on the 2nd abduction
-		#Range: 1 ~ 60
-		second_abduction_blackout_seconds = 15
-		#Seconds the player's screen goes TRUE BLACK on the 3rd+ abduction
-		#Range: 1 ~ 60
-		third_abduction_blackout_seconds = 20
-		#Seconds of Blindness/Slowness/Nausea applied AFTER the black screen ends on the 1st abduction
-		#Range: 1 ~ 600
-		abduction_effect_seconds = 60
-		#Seconds of Blindness/Slowness/Nausea applied AFTER the black screen ends on the 2nd abduction (Play)
-		#Range: 1 ~ 600
-		second_abduction_effect_seconds = 120
-		#Seconds of Blindness/Slowness/Nausea applied AFTER the black screen ends on the 3rd+ abduction
-		#Range: 1 ~ 600
-		third_abduction_effect_seconds = 180
-		#Minimum teleport distance on the 1st abduction
-		#Range: 1 ~ 500
-		abduction_teleport_min = 20
-		#Maximum teleport distance on the 1st abduction
-		#Range: 1 ~ 500
-		abduction_teleport_max = 48
-		#Minimum teleport distance on the 2nd abduction
-		#Range: 1 ~ 1000
-		second_abduction_teleport_min = 48
-		#Maximum teleport distance on the 2nd abduction
-		#Range: 1 ~ 1000
-		second_abduction_teleport_max = 96
-		#Minimum teleport distance on the 3rd abduction
-		#Range: 1 ~ 1000
-		third_abduction_teleport_min = 96
-		#Maximum teleport distance on the 3rd abduction
-		#Range: 1 ~ 1000
-		third_abduction_teleport_max = 160
-		#Number of valuable item stacks stolen on the 1st abduction
-		#Range: 0 ~ 2304
-		abduction_item_count = 15
-		#Number of valuable item stacks stolen on the 2nd abduction
-		#Range: 0 ~ 2304
-		second_abduction_item_count = 30
-		#Number of valuable item stacks stolen on the 3rd abduction
-		#Range: 0 ~ 2304
-		third_abduction_item_count = 45
-		#Whether equipped armor can be stolen on the 2nd abduction
-		second_abduction_steals_armor = true
-		#Whether equipped armor can be stolen on the 3rd abduction
-		third_abduction_steals_armor = true
-		#Reduces the durability of a stolen item (never fully breaks it)
+		#Amount of durability reduced after the item is stolen
 		#Range: 0.0 ~ 0.95
 		abduction_durability_loss_percent = 0.35
-		#Amount of days a player must go without interacting with the GoatMan to decay the abduction strike
+		#Amount of days for the abduction strike to decay by not interacting GoatMan
 		#Range: 1 ~ 30
-		abduction_decay_days = 8
-		#Radius searched for valid ground to place the stash chest near the abduction site
+		abduction_strike_decay_days = 4
+		#Radius to find a valid ground to place the stash chest nearby during the last abduction
 		#Range: 4 ~ 64
-		abduction_chest_search_radius = 12
-		#DEBUG: after an abduction, send the abducted player a chat message with the stash chest's coordinates. The coordinates are clickable — clicking them teleports you there (like the /locate command). Meant for testing; leave off for normal play
-		abduction_debug_chest_location = false
+		abduction_chest_place_radius = 12
+		#Allow GoatMan to be able to steal equipped armor on 2nd abduction
+		second_abduction_steals_armor = true
+		#Allow GoatMan to steal equipped armor on 3rd abduction
+		third_abduction_steals_armor = true
 
-[ATTRIBUTES]
-	#Maximum Armor
-	#Range: 0.0 ~ 20.0
-	maximum_armor = 20.0
-	#Maximum Health
-	#Range: 1.0 ~ 500.0
-	maximum_health = 100.0
-	#Attack Damage
-	#Range: 0.0 ~ 50.0
-	attack_damage = 4.0
-	#Movement Speed
-	#Range: 0.0 ~ 5.0
-	movement_speed = 0.6
-	#Depth Strider (movement speed in water) Bonus
-	#Range: 1.0 ~ 3.0
-	depth_strider_bonus = 1.5
+		[BEHAVIOR.ABDUCTION."1ST STRIKE"]
+			#Amount of Health left the player wakes up after an abduction
+			#Range: 1.0 ~ 20.0
+			abduction_wake_health = 5.0
+			#Seconds of abduction debuff applied after waking up on 1st abduction
+			#Range: 1 ~ 600
+			abduction_effect_seconds = 60
+			#Minimum distance player is teleported on 1st abduction
+			#Range: 1 ~ 500
+			abduction_teleport_min = 20
+			#Maximum distance player is teleported on 1st abduction
+			#Range: 1 ~ 500
+			abduction_teleport_max = 48
+			#Number of items stolen on 1st abduction
+			#Range: 0 ~ 2304
+			abduction_item_count = 15
 
-[EVENTS]
-	#Whether goats spawn independently in the world as an omen
-	omen_goat_enabled = true
-	#Whether the GoatMan randomly summons a herd of goats
-	summon_herd = true
-	#Nearby goats silently stare at the nearest player
-	event_watch_enabled = true
-	#A goat silently follows the player at a distance, then rushes at you
-	event_follow_enabled = true
-	#Seconds of buffer before GoatMan spawns during which no goat event will start, and while one is present
-	#Range: 0 ~ 600
-	event_buffer = 20
-	#Multiplier applied to BOTH events' frequency at night
-	#Range: 1.0 ~ 10.0
-	event_night_frequency_multiplier = 3.5
+		[BEHAVIOR.ABDUCTION."2ND STRIKE"]
+			#Seconds of abduction debuff applied after waking up on 2nd abduction
+			#Range: 1 ~ 600
+			second_abduction_effect_seconds = 120
+			#Minimum distance player is teleported on 2nd abduction
+			#Range: 1 ~ 1000
+			second_abduction_teleport_min = 48
+			#Maximum distance player is teleported on 2nd abduction
+			#Range: 1 ~ 1000
+			second_abduction_teleport_max = 96
+			#Number of items stolen on 2nd abduction
+			#Range: 0 ~ 2304
+			second_abduction_item_count = 30
 
-	[EVENTS.WATCHED]
-		#How often Watched event occurs
-		#Range: 0.0 ~ 1.0
-		event_watch_frequency = 0.012
-		#Radius around each player within which goats join the stare
-		#Range: 4.0 ~ 128.0
-		event_watch_radius = 100.0
-		#Minimum seconds the stare holds before goats return to normal
-		#Range: 1 ~ 600
-		event_watch_duration_min = 30
-		#Maximum seconds the stare holds before goats return to normal
-		#Range: 1 ~ 600
-		event_watch_duration_max = 60
-		#Chance that hurting one of the staring goats replaces it with GoatMan
-		#Range: 0.0 ~ 1.0
-		event_watch_goatman_chance = 0.5
-		#Seconds a goat is immune from being picked for The Watch again after being released (hit, fed/milked, or the event ending). Prevents the same goat getting swept into a fresh event moments later
-		#Range: 0 ~ 3600
-		event_watch_release_cooldown = 120
+		[BEHAVIOR.ABDUCTION."3RD STRIKE"]
+			#Chance for GoatMan to just kill you instead of being kidnapped after 2nd strike of abduction
+			#Range: 0.0 ~ 1.0
+			third_abduction_chance = 0.5
+			#Seconds of abduction debuff applied after waking up on 3rd+ abduction
+			#Range: 1 ~ 600
+			third_abduction_effect_seconds = 180
+			#Minimum distance player is teleported on 3rd abduction
+			#Range: 1 ~ 1000
+			third_abduction_teleport_min = 96
+			#Maximum distance player is teleported on 3rd abduction
+			#Range: 1 ~ 1000
+			third_abduction_teleport_max = 160
+			#Number of items stolen on 3rd abduction
+			#Range: 0 ~ 2304
+			third_abduction_item_count = 45
 
-	[EVENTS.FOLLOWED]
-		#how often Followed event occurs
-		#Range: 0.0 ~ 1.0
-		event_followed_frequency = 0.006
-		#Radius within which a goat may be chosen to follow a player
-		#Range: 4.0 ~ 128.0
-		event_followed_radius = 48.0
-		#Movement speed multiplier while it follows the player at a distance
-		#Range: 0.1 ~ 5.0
-		event_followed_walk_speed = 1.0
-		#Distance it keeps from the player while following
-		#Range: 1.0 ~ 20.0
-		event_follow_distance = 8.0
-		#Minimum seconds it silently follows at a distance before it rushes the player
-		#Range: 1 ~ 600
-		event_followed_duration_min = 30
-		#Maximum seconds it silently follows at a distance before it rushes the player
-		#Range: 1 ~ 600
-		event_followed_duration_max = 60
-		#Movement speed multiplier once it rushes the player
-		#Range: 0.1 ~ 5.0
-		event_followed_rush_speed = 2.8
-		#Damage dealt to the player
-		#Range: 0.0 ~ 20.0
-		event_followed_damage = 2.0
-		#Duration of Darkness applied to the player
-		#Range: 1 ~ 60
-		event_followed_darkness_duration = 5
-		#Chance the GoatMan spawns in place of the goat
-		#Range: 0.0 ~ 1.0
-		event_followed_goatman_chance = 0.08
+		[BEHAVIOR.ABDUCTION."TRAPPED CHEST"]
+			#Chance the stashed chest is a tnt trap
+			#Range: 0 ~ 100
+			trap_tnt_chance = 1
+			#Chance the stashed chest is a splash potion of clumsiness trap (strike 2+)
+			#Range: 0 ~ 100
+			trap_clumsiness_chance = 1
+			#Chance the stashed chest is a splash potion of skittishness trap (strike 2+)
+			#Range: 0 ~ 100
+			trap_skittishness_chance = 1
+			#Chance the stashed chest is a drug trap
+			#Range: 0 ~ 100
+			trap_camp_chance = 1
 
-	[EVENTS."GOAT HERD"]
-		#Whether goats from the herd can only spawn on the surface and not in caves
-		summon_herd_surface_only = false
-		#Minimum number of goats in the summoned herd
-		#Range: 1 ~ 20
-		summon_herd_size_min = 6
-		#Maximum number of goats in the summoned herd
-		#Range: 1 ~ 20
-		summon_herd_size_max = 12
-		#Chance that GoatMan spawns with a herd of goats
-		#Range: 0.0 ~ 1.0
-		summon_herd_chance = 0.5
+	[BEHAVIOR.GRAB]
 
-	[EVENTS."GOAT OMEN"]
-		#Spawn frequency for omen goats (1.0 = normal animal rate, 0.5 = rare, 0.0 = disabled)
-		#Range: 0.0 ~ 1.0
-		omen_goat_frequency = 1.0
-		#Minimum number of omen goats per spawn
-		#Range: 1 ~ 20
-		omen_goat_size_min = 2
-		#Maximum number of omen goats per spawn
-		#Range: 1 ~ 20
-		omen_goat_size_max = 4
+		[BEHAVIOR.GRAB."CREEP-STALK GRAB"]
+			#How much a bar fills up to break free
+			#Range: 0.005 ~ 1.0
+			creep_grab_escape_gain = 0.07
+			#How much the escape bar drains every second
+			#Range: 0.0 ~ 5.0
+			creep_grab_decay_per_second = 0.3
+			#Amount of HP player loses while grabbed in creep-stalk
+			#Range: 0.0 ~ 10.0
+			creep_grab_lose_hp = 0.5
+			#Seconds player loses HP while grabbed
+			#Range: 0.25 ~ 60.0
+			creep_grab_lose_hp_seconds = 1.0
 
-[MUSIC]
-	#Plays music during stalk and chase
-	music_enabled = true
-	#Volume for stalk phase and chase phase (0.0 = silent, 1.0 = full)
-	#Range: 0.0 ~ 1.0
-	music_volume = 1.0
+		[BEHAVIOR.GRAB."KILL GRAB"]
+			#Amount of HP player has left before GoatMan can grab
+			#Range: 0.5 ~ 10.0
+			kill_grab_hp_left = 1.0
+			#How much a bar fills up to break free
+			#Range: 0.005 ~ 1.0
+			kill_grab_escape_gain = 0.07
+			#How much the escape bar drains every second
+			#Range: 0.0 ~ 5.0
+			kill_grab_decay_per_second = 0.3
+			#Seconds before it can grab again after the player broke free
+			#Range: 0.0 ~ 120.0
+			kill_grab_cooldown_seconds = 2.0
 
-	[MUSIC."Legacy Music"]
-		#Use legacy chase sounds
-		chase_sound_legacy = false
-		#Volume for legacy sounds
-		#Range: 0.0 ~ 1.0
-		legacy_chase_volume = 1.0
+		[BEHAVIOR.GRAB."GRAB ESCAPE"]
+			#Chance GoatMan disappear when player escapes
+			#Range: 0.0 ~ 100.0
+			grab_escape_disappear_chance = 33.0
+			#Chance GoatMan flees when player escapes
+			#Range: 0.0 ~ 100.0
+			grab_escape_flee_chance = 33.0
 
-[MISC]
+	[BEHAVIOR."GOAT THROW"]
+		#Chance GoatMan throws something at the player
+		#Range: 0.1 ~ 100.0
+		goat_throw_chance = 40.0
+		#Seconds GoatMan can throw again
+		#Range: 1.0 ~ 600.0
+		goat_throw_cooldown_seconds = 6.0
+
+		[BEHAVIOR."GOAT THROW"."GOAT THROW SNOWBALL"]
+			#Chance GoatMan throws snowballs
+			#Range: 0.1 ~ 1000.0
+			goat_throw_snowball_chance = 60.0
+			#Seconds a player hit by a snowball stays frozen
+			#Range: 0.0 ~ 600.0
+			goat_throw_snowball_freeze_seconds = 5.0
+
+		[BEHAVIOR."GOAT THROW"."GOAT THROW EXPLODING ICE"]
+			#Chance GoatMan throws an exploding ice block
+			#Range: 0.1 ~ 1000.0
+			goat_throw_ice_chance = 20.0
+
+		[BEHAVIOR."GOAT THROW"."GOAT THROW FROSTBITE"]
+			#Chance GoatMan throws lingering potions of frostbite while player has Regeneration or Healing
+			#Range: 0.0 ~ 100.0
+			goat_throw_frostbite_chance = 100.0
+
+		[BEHAVIOR."GOAT THROW"."GOAT THROW CURSE EVENT"]
+
+			[BEHAVIOR."GOAT THROW"."GOAT THROW CURSE EVENT"."ENDER PEARL"]
+				#Minimum distance GoatMan throws an ender pearl
+				#Range: 8.0 ~ 256.0
+				goat_throw_ender_pearl_min_distance = 24.0
+				#Maximum distance GoatMan throws an ender pearl
+				#Range: 8.0 ~ 256.0
+				goat_throw_ender_pearl_max_distance = 64.0
+				#Seconds before GoatMan uses an ender pearl again
+				#Range: 1.0 ~ 600.0
+				goat_throw_ender_pearl_cooldown_seconds = 20.0
+				#Chance GoatMan throws an ender pearl when player is too far away
+				#Range: 0.0 ~ 100.0
+				goat_throw_ender_pearl_chance = 100.0
+
+["EXTRA SETTINGS"]
+	#Distance GoatMan stops chasing
+	#Range: 0.1 ~ 256.0
+	chase_give_up_distance = 50.0
+	#The distance in blocks which the GoatMan can detect a player is looking at it
+	#Range: 1 ~ 128
+	spotting_range = 100
+	#Distance between both GoatMan to trigger rivalry
+	#Range: 2.0 ~ 64.0
+	rival_sight_range = 15.0
+	#Allow GoatMan to randomly leave hoof prints
+	leave_footprints = true
 	#Only play the ambient noises to the current target
 	only_play_noise_to_target = false
-	#Whether the charge and leap applies blindness, weakness and nausea on hit
-	charge_and_leap_apply_effects = true
-	#Duration in seconds of charge and leap status effects
-	#Range: 1 ~ 30
-	charge_and_leap_effect_duration = 3
-	#Whether the GoatMan can break blocks (fences, doors, glass, etc.)
-	break_block = true
-	#Whether the GoatMan drops blocks
-	drop_block = true
+	#Whether villages prevents most goatman encounters
+	village_safe_haven = true
+	#Displays hints and indicators
+	baby_mode = true
+
+	["EXTRA SETTINGS"."CHARGE AND LEAP DEBUFF"]
+		#Allow charge and leap to apply status debuff
+		charge_and_leap_apply_debuff = true
+		#Duration in seconds of charge and leap status debuff
+		#Range: 1 ~ 30
+		charge_and_leap_debuff_duration = 3
+
+	["EXTRA SETTINGS".DETECT]
+		#Go back to old detection mechanic
+		classic = false
+		#How far from the crosshair GoatMan still notices you looking, in degrees (50 = about the whole screen at normal FOV)
+		#Range: 5.0 ~ 90.0
+		detect_angle = 50.0
+		#Seconds until GoatMan notices when looking right at him
+		#Range: 0.05 ~ 30.0
+		detect_time_center = 0.5
+		#Seconds until GoatMan notices when he is at the edge of your view
+		#Range: 0.05 ~ 60.0
+		detect_time_edge = 4.0
+
+	["EXTRA SETTINGS"."MOB GRIEFING"]
+		#Allow GoatMan to destroy blocks
+		destroy_block = true
+		#Allow GoatMan to drop destroyed blocks
+		drop_block = true
+		#Allow thrown ice block to destroy blocks and turn them to ice / snow
+		goat_throw_tnt_destroys_blocks = true
+
+	["EXTRA SETTINGS"."OTHER GOATMAN"]
+
+		["EXTRA SETTINGS"."OTHER GOATMAN".ATTRIBUTES]
+			#Maximum Armor
+			#Range: 0.0 ~ 100.0
+			forest_maximum_armor = 20.0
+			#Maximum Health
+			#Range: 0.01 ~ 500.0
+			forest_maximum_health = 100.0
+			#Attack Damage
+			#Range: 0.01 ~ 1000.0
+			forest_attack_damage = 4.0
+			#Movement Speed
+			#Range: 0.01 ~ 100.0
+			forest_movement_speed = 0.6
+
+		["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR]
+			#Allow GoatMan to charge
+			forest_charge = true
+			#Allow GoatMan to grab the player during creep-stalk
+			forest_creep_grab = true
+			#Allow GoatMan to break torches during creep-stalk
+			forest_creep_break_torches = true
+			#Allow GoatMan to grab player when low hp
+			forest_grab = true
+			#Allow GoatMan to teleport
+			forest_teleport = true
+			#How teleport starts in each chase
+			#Allowed Values: RANDOM, LOCKED_UNTIL_HIT, COOLDOWN, UNLOCKED
+			forest_teleport_chase_mode = "RANDOM"
+			#Allow GoatMan to dodge projectiles
+			forest_dodge = true
+			#Allow GoatMan to emit foul smell
+			forest_stench = true
+			#Allow GoatMan to leave temporary foul smell on killed mobs
+			forest_stench_leftover = true
+			#Allow GoatMan to use hypnosis
+			forest_hypnosis = true
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR."GOAT THROW"]
+				#Chance GoatMan throws something at the player
+				#Range: 0.1 ~ 100.0
+				forest_throw_chance = 50.0
+				#Seconds before GoatMan can throw again
+				#Range: 1.0 ~ 600.0
+				forest_throw_cooldown_seconds = 6.0
+				#Distance for a random throw to trigger
+				#Range: 0.0 ~ 100.0
+				forest_throw_random_min_distance = 6.0
+
+				["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR."GOAT THROW"."GOAT THROW AXE"]
+					#Chance GoatMan throws axes
+					#Range: 0.1 ~ 1000.0
+					forest_throw_axe_chance = 30.0
+					#Axes thrown at once
+					#Range: 1 ~ 7
+					forest_throw_axe_count = 3
+
+				["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR."GOAT THROW"."GOAT THROW WITHER"]
+					#Chance GoatMan throws a wither skull
+					#Range: 0.1 ~ 1000.0
+					forest_throw_wither_skull_chance = 60.0
+					#Chance GoatMan throws a lingering potion of withering
+					#Range: 0.0 ~ 1000.0
+					forest_throw_wither_chance = 40.0
+					#Chance it throws a lingering potion of withering while the player has Regeneration or Healing
+					#Range: 0.0 ~ 100.0
+					forest_throw_wither_healing_chance = 100.0
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR."GOAT AXE"]
+				#Allow GoatMan to pick up an axe while chasing
+				forest_axe = true
+				#Chance GoatMan picks up an axe
+				#Range: 0.1 ~ 100.0
+				forest_axe_chance = 75.0
+				#Chance GoatMan already carries an axe
+				#Range: 0.1 ~ 100.0
+				forest_axe_spawn_chance = 40.0
+				#Seconds before it can use an axe again
+				#Range: 1.0 ~ 600.0
+				forest_axe_cooldown_seconds = 15.0
+				#Damage of axe
+				#Range: 0.0 ~ 100.0
+				forest_axe_damage = 9.0
+				#Amount of hits before axe breaks
+				#Range: 1 ~ 100
+				forest_axe_durability = 6
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR.CREEP-STALK]
+				#Chance GoatMan spawns in creep-stalk underground
+				#Range: 0.0 ~ 1.0
+				forest_creep_stalk_chance_cave = 0.6
+				#Chance GoatMan spawns in creep-stalk on surface
+				#Range: 0.0 ~ 1.0
+				forest_creep_stalk_chance_surface = 0.3
+				#How fast the GoatMan moves in creep-stalk
+				#Range: 0.03 ~ 1.0
+				forest_creep_stalk_speed = 0.4
+				#Chance it throws something
+				#Range: 0.0 ~ 100.0
+				forest_creep_throw_chance = 30.0
+				#Chance to throw axe
+				#Range: 0.0 ~ 1000.0
+				forest_creep_throw_axe_chance = 40.0
+				#Chance to shoot a wither skull
+				#Range: 0.0 ~ 1000.0
+				forest_creep_throw_wither_skull_chance = 30.0
+				#Chance to lingering potion of withering
+				#Range: 0.0 ~ 1000.0
+				forest_creep_throw_wither_chance = 30.0
+				#Distance it detects a torch to break it
+				#Range: 1 ~ 16
+				forest_creep_torch_radius = 5
+				#Chance to hypnotize
+				#Range: 0.1 ~ 100.0
+				forest_creep_hypnosis_chance = 25.0
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR."GRAB KILL"]
+				#How much a bar fills up to break free
+				#Range: 0.0 ~ 1.0
+				forest_grab_escape_gain = 0.2
+				#How much the escape bar drains every second
+				#Range: 0.0 ~ 5.0
+				forest_grab_decay_per_second = 0.3
+				#Seconds before it can grab again after player escapes
+				#Range: 0.0 ~ 120.0
+				forest_grab_cooldown_seconds = 4.0
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR.TELEPORT]
+				#Minimum distance to the target to teleport
+				#Range: 2.0 ~ 64.0
+				forest_teleport_min_distance = 8.0
+				#Maximum distance to the target to teleport
+				#Range: 2.0 ~ 128.0
+				forest_teleport_max_distance = 32.0
+				#Minimum seconds between teleports
+				#Range: 0 ~ 600
+				forest_teleport_cooldown_min = 25
+				#Maximum seconds between teleports
+				#Range: 0 ~ 600
+				forest_teleport_cooldown_max = 30
+				#Amount of times GoatMan can dodge projectiles
+				#Range: 1 ~ 20
+				forest_dodge = 1
+				#Seconds before it can dodge projectiles again
+				#Range: 0.0 ~ 600.0
+				forest_dodge_cooldown_seconds = 15.0
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR.CHARGE]
+				#Minimum distance to start a charge
+				#Range: 1.0 ~ 32.0
+				forest_charge_min_range = 4.0
+				#Maximum distance to start a charge
+				#Range: 1.0 ~ 64.0
+				forest_charge_max_range = 12.0
+				#How fast the GoatMan charges
+				#Range: 0.1 ~ 5.0
+				forest_charge_speed = 4.0
+				#Time it takes for a charge to end
+				#Range: 10 ~ 20
+				forest_charge_duration = 10
+				#Time it takes for GoatMan to take a brief pause before it charges
+				#Range: 0 ~ 5
+				forest_pause_before_charge = 4
+				#Damage radius during charge
+				#Range: 0.0 ~ 8.0
+				forest_charge_damage_radius = 2.0
+				#Extra forward damage reach during charge
+				#Range: 0.0 ~ 8.0
+				forest_charge_forward_reach = 2.0
+				#Minimum seconds between charges
+				#Range: 1 ~ 120
+				forest_charge_cooldown_min = 3
+				#Maximum seconds between charges
+				#Range: 1 ~ 120
+				forest_charge_cooldown_max = 6
+				#Minimum charges in a row
+				#Range: 1 ~ 10
+				forest_charge_chain_min = 2
+				#Maximum charges in a row
+				#Range: 1 ~ 10
+				forest_charge_chain_max = 3
+				#How fast it charges in a row
+				#Range: 0 ~ 60
+				forest_charge_chain_delay = 6
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR."FOUL SMELL"]
+				#Minimum seconds between stench pulses
+				#Range: 1 ~ 600
+				forest_stench_min = 10
+				#Maximum seconds between stench pulses
+				#Range: 1 ~ 600
+				forest_stench_max = 20
+				#Radius of a stench pulse
+				#Range: 1.0 ~ 64.0
+				forest_stench_radius = 24.0
+				#Seconds of Foul Smell
+				#Range: 1 ~ 600
+				forest_stench_seconds = 10
+				#Radius of the stench leftover
+				#Range: 1.0 ~ 32.0
+				forest_stench_leftover_radius = 10.0
+				#Seconds the Foul Smell leftover lasts
+				#Range: 1 ~ 600
+				forest_stench_leftover_seconds = 30
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR.HYPNOSIS]
+				#Max distance that can trigger hypnosis
+				#Range: 2.0 ~ 64.0
+				forest_hypnosis_range = 24.0
+				#Seconds the debuff lasts after passing out
+				#Range: 1 ~ 600
+				forest_hypnosis_debuff_seconds = 180
+				#Seconds each time XP is taken while hypnotized
+				#Range: 0.05 ~ 10.0
+				forest_hypnosis_xp_seconds = 0.25
+				#How much the bar fills up to snap out of it
+				#Range: 0.05 ~ 1.0
+				forest_hypnosis_escape_gain = 0.1
+
+			["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR.CHOKE]
+				#How much a bar fills up to break free
+				#Range: 0.005 ~ 1.0
+				forest_choke_escape_gain = 0.1
+				#How much the escape bar drains every second
+				#Range: 0.1 ~ 5.0
+				forest_choke_escape_decay_per_second = 0.3
+				#Seconds between each time HP is taken while choked
+				#Range: 0.05 ~ 60.0
+				forest_choke_hp_seconds = 0.5
+
+				["EXTRA SETTINGS"."OTHER GOATMAN".BEHAVIOR.CHOKE."CHOKE ANGRY"]
+					#How much a bar to break free
+					#Range: 0.1 ~ 1.0
+					forest_angry_choke_escape_gain = 0.12
+					#How much the escape bar drains every second
+					#Range: 0.1 ~ 5.0
+					forest_angry_choke_escape_decay_per_second = 0.2
+					#Seconds between each time HP is taken while choked
+					#Range: 0.05 ~ 60.0
+					forest_angry_choke_hp_seconds = 0.05
+					#Seconds between each time XP is taken while choked
+					#Range: 0.1 ~ 10.0
+					forest_angry_choke_xp_seconds = 0.2
+					#Seconds between each time hunger is taken while choked once no XP is left
+					#Range: 0.1 ~ 10.0
+					forest_angry_choke_hunger_seconds = 0.15
+
+		["EXTRA SETTINGS"."OTHER GOATMAN"."SPAWN SETTINGS"]
+			#Allow GoatMan to spawn
+			forest_spawn = true
+			#Allow GoatMan to spawn underground
+			forest_spawn_in_caves = true
+			#Allow GoatMan to spawn in surface
+			forest_allow_surface_spawn = true
+			#Allow GoatMan to only spawn between night to midnight
+			forest_only_spawn_at_night = true
+			#GoatMan will try to find a spawn position with a possible path to the player
+			forest_check_path_to_spawn = true
+
+			["EXTRA SETTINGS"."OTHER GOATMAN"."SPAWN SETTINGS"."SPAWN CONDITIONS"]
+				#Amount GoatMan can exist
+				#Range: 0 ~ 100
+				forest_goatman_amount = 1
+				#Spawn chance per tick
+				#Range: 0.0 ~ 1.0
+				forest_spawn_chance_per_tick = 0.05
+				#Height level GoatMan can spawn
+				#Range: -64 ~ 1000
+				forest_spawn_height = 500
+				#Maximum sky light level GoatMan can spawn
+				#Range: 0 ~ 15
+				forest_sky_light_level = 14
+				#Maximum block light level GoatMan can spawn
+				#Range: 0 ~ 15
+				forest_block_light_level = 7
+				#Distance GoatMan spawns
+				#Range: 0 ~ 64
+				forest_spawn_distance = 24
+
+			["EXTRA SETTINGS"."OTHER GOATMAN"."SPAWN SETTINGS"."LEAVE TIMER"]
+				#Time it takes for the GoatMan to leave
+				#Range: 1 ~ 6000
+				forest_time_until_leave = 200
+				#Time it takes for the GoatMan to leave once a chase begins
+				#Range: 1 ~ 600
+				forest_time_until_leave_chase = 30
+
+			["EXTRA SETTINGS"."OTHER GOATMAN"."SPAWN SETTINGS".DIMENSIONS]
+				#The dimensions where GoatMan can spawn in
+				forest_dimension_whitelist = ["minecraft:overworld"]
+
+			["EXTRA SETTINGS"."OTHER GOATMAN"."SPAWN SETTINGS".BIOMES]
+				#Use the biome list as either whitelist or blacklist
+				forest_biomes_is_whitelist = true
+				#List of biomes GoatMan can spawn
+				forest_biomes = ["minecraft:forest", "minecraft:flower_forest", "minecraft:dark_forest", "minecraft:jungle", "minecraft:sparse_jungle", "minecraft:bamboo_jungle", "minecraft:taiga", "minecraft:old_growth_pine_taiga", "minecraft:old_growth_spruce_taiga", "minecraft:windswept_forest", "minecraft:swamp", "minecraft:mangrove_swamp", "minecraft:cherry_grove", "minecraft:savanna", "minecraft:savanna_plateau", "minecraft:windswept_savanna"]
+
+			["EXTRA SETTINGS"."OTHER GOATMAN"."SPAWN SETTINGS"."SPAWN TIMER"]
+				#Minimum seconds between GoatMan can spawn
+				#Range: 0 ~ 86400
+				forest_can_spawn_min = 40
+				#Maximum seconds between GoatMan can spawn
+				#Range: 0 ~ 86400
+				forest_can_spawn_max = 150
+				#Chance GoatMan goes on spawn cooldown after he spawned, otherwise he can spawn again the next night (always after a hunt)
+				#Range: 0.0 ~ 1.0
+				forest_spawn_cooldown_chance = 0.5
+				#Minimum days GoatMan go on spawn cooldown
+				#Range: 0 ~ 100
+				forest_spawn_cooldown_days_min = 1
+				#Maximum days GoatMan go on spawn cooldown
+				#Range: 0 ~ 100
+				forest_spawn_cooldown_days_max = 3
+
+		["EXTRA SETTINGS"."OTHER GOATMAN"."EVENT SETTINGS"]
+			#Allow GoatMan night events to occur before spawning naturally
+			forest_spawn_phase = true
+			#Allow GoatMan to steal items from player
+			steal_items = true
+			#Allow GoatMan to break doors in one of the events
+			event_mob_griefing = true
+
+			["EXTRA SETTINGS"."OTHER GOATMAN"."EVENT SETTINGS"."NIGHT EVENT"]
+				#event always triggers each night except when out of its territory
+				continuous_nights = true
+				#chance one of the random events occurs at night except Hunted
+				#Range: 0.1 ~ 1.0
+				random_night_event_chance = 0.35
+
+				["EXTRA SETTINGS"."OTHER GOATMAN"."EVENT SETTINGS"."NIGHT EVENT".HUNTED]
+					#Biomes that end the hunt event once player is on that biome
+					hunted_biomes_blacklist = ["minecraft:ocean", "minecraft:deep_ocean", "minecraft:cold_ocean", "minecraft:deep_cold_ocean", "minecraft:lukewarm_ocean", "minecraft:deep_lukewarm_ocean", "minecraft:warm_ocean", "minecraft:frozen_ocean", "minecraft:deep_frozen_ocean", "minecraft:desert", "minecraft:badlands", "minecraft:eroded_badlands", "minecraft:wooded_badlands", "minecraft:mushroom_fields", "minecraft:beach", "minecraft:stony_shore", "minecraft:snowy_plains", "minecraft:ice_spikes", "minecraft:snowy_taiga", "minecraft:snowy_beach", "minecraft:grove", "minecraft:snowy_slopes", "minecraft:frozen_peaks", "minecraft:jagged_peaks", "minecraft:stony_peaks", "minecraft:frozen_river", "minecraft:plains", "minecraft:sunflower_plains", "minecraft:meadow", "minecraft:birch_forest", "minecraft:old_growth_birch_forest", "minecraft:windswept_hills", "minecraft:windswept_gravelly_hills"]
+					#Minimum seconds before GoatMan reappears
+					#Range: 1 ~ 600
+					forest_reappear_timer_min = 30
+					#Maximum seconds before GoatMan reappears
+					#Range: 1 ~ 600
+					forest_reappear_timer_max = 60
+
+					["EXTRA SETTINGS"."OTHER GOATMAN"."EVENT SETTINGS"."NIGHT EVENT".HUNTED.PREYED]
+						#Chance for glimpse to occur while GoatMan is gone
+						#Range: 0 ~ 100
+						hunted_glimpse_chance = 15
+						#Chance for mimic to occur while GoatMan is gone
+						#Range: 0 ~ 100
+						hunted_footsteps_mimic_chance = 30
+						#Chance for GoatMan to help while Other GoatMan is gone
+						#Range: 0 ~ 100
+						hunted_help_chance = 15
+						#Chance for a scream to occur while GoatMan is gone
+						#Range: 0 ~ 100
+						hunted_scream_chance = 10
+						#Chance for hypnosis to occur while GoatMan is gone
+						#Range: 0 ~ 100
+						hunted_hypnosis_chance = 30
+						#Chance for runner to occur while GoatMan is gone
+						#Range: 0 ~ 100
+						hunted_runner_chance = 20
+
+[DEBUGGING]
+	#displays info everytime a player is abducted
+	debug_abduction_strike_info = false
+	#gives coordinates for stashed chest after abducted
+	debug_abduction_chest_location = false
+	#Displays actual timer it takes for GoatMan to spawn and other spawn conditions, also its leave timers and cooldowns while it is there
+	debug_spawn_info = false
+	#Displays the current surface phase, tonight's event and what is locked
+	debug_spawn_phase_info = false
+	#Displays status and triggers of goat events (Watched, Followed, Omen, Scream Herd, Summon Herd, Snowstorm)
+	debug_random_event_info = false
+	#GoatMan glows red through walls
+	debug_glow = false
+
+	[DEBUGGING."OTHER GOATMAN"]
+		#Displays actual timer it takes for Forest GoatMan to spawn and other spawn conditions, also its leave timers and cooldowns while it is there
+		debug_spawn_info = false
+		#Displays the Other GoatMan's nights: progress, tonight's event, the hunt and when the nights reset
+		debug_night_event_info = false
+		#Other GoatMan glows purple through walls
+		debug_glow = false
+
+["MUSIC SETTINGS"]
+	#Plays music during specific events
+	music = true
+
+	["MUSIC SETTINGS".SFX]
+		#Plays a heartbeat when GoatMan is near or a spawn phase is triggered
+		heartbeat = true
+		#Plays music when GoatMan stares at the player
+		spotted = true
+		#Plays music when a chase starts
+		chase = true
+		#Plays music while being chased
+		chasing = true
+		#Plays music when GoatMan leaves
+		leaving = true
+		#Plays music during the Cursed Horn Event
+		cursed_theme = true
+		#Plays music during the Hunt Phase
+		hunted_theme = true
+		#Plays music when grabbed for a kill
+		grabbed = true
+		#Plays music while held by a normal grab (not a curse grab), also during the Cursed Horn Event grab
+		grabbed_slow = true
+		#Plays music when hypnotized
+		hypnosis = true
+		#Plays music when GoatMan flees after being spotted
+		flee = true
+
+	["MUSIC SETTINGS"."VOLUME AND DISTANCE"]
+		#Volume of the music and its stingers (game over, last effort, gotcha, hypnosis, heartbeat...), 0 = silent
+		#Range: 0.0 ~ 1.0
+		music_volume = 0.4
 

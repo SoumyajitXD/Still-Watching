@@ -29,9 +29,9 @@
 	#Determines if Anomaly Happy can spawn naturally.
 	anomaly_happy = true
 	#Minimum value for the random cooldown between every anomaly spawn. Measured in ticks.
-	min_spawn_cooldown = 900.0
+	min_spawn_cooldown = 300.0
 	#Maximum value for the random cooldown between every anomaly spawn (This value determines until when the anomaly CANNOT spawn after an encounter). Measured in ticks.
-	max_spawn_cooldown = 2400.0
+	max_spawn_cooldown = 1200.0
 	#Allows the anomaly to spawn in the overworld.
 	overworld_spawning = true
 	#Allows the anomaly to spawn in the nether.
@@ -51,7 +51,7 @@
 	#The maximum phase the mod can reach.
 	max_phase = 100.0
 	#Determines if the totem crashes the game when deathmode is activated.
-	totem_crash = false
+	totem_crash = true
 
 [Other]
 	#A multiplier that increments the probability of going into the next phase each time you encounter an anomaly.
