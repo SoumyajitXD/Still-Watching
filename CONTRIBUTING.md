@@ -17,7 +17,7 @@ Bug reports, documentation fixes, metadata corrections and improvements to the r
 | Java | Java `17` where required |
 | Official playable release | CurseForge |
 | CurseForge Project ID | `1420406` |
-| Current documented release | Still Watching V3.0.3 |
+| Current documented release | Still Watching V3.0.4 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
@@ -27,7 +27,7 @@ Install from CurseForge when testing playable behavior. The GitHub ZIP is reposi
 
 ## Release Documentation
 
-V3.0.3 is the current documented release and a minor maintenance update with updated mods and fixed configuration files. Exact changed mod files, bundled versions, config values and the V3.0.3 distribution manifest are not itemized in this repository; the 63-entry V3.0.0 inventory remains the only supplied full project-name list. Do not claim exact file versions, publication details or runtime qualification without evidence.
+V3.0.4 is the current documented release. It includes Still Watching Core V1.1.1, Compilium V1.1.0, Zepholume Shaders V1.1.2 and updated configuration files. The 63-entry V3.0.0 inventory remains the only full project-name list; it is not an exact V3.0.4 file inventory. The checked-in V3.0.4 manifest records CurseForge project/file IDs, but exact configuration paths and value changes are not itemized. Do not claim additional third-party file versions, publication details or runtime qualification without evidence.
 
 Keep the documented release, inventory, checked-in description snapshot and pinned archive version distinct in [project metadata](./.github/ci/project-metadata.json). Update each only when its corresponding source changes. Do not equate publication with runtime qualification.
 
@@ -36,7 +36,7 @@ Keep the documented release, inventory, checked-in description snapshot and pinn
 ## V3.x Context
 
 - Still Watching Core V1.1.0 expands the Survivor's Archive to 256 quests across eight chapters; FTB Quests is no longer included.
-- Compilium V1.0.2 and Zepholume Shaders V1.1.1 are documented components of the historical V3.0.1 baseline; they are not presented as confirmed V3.0.3 mod versions.
+- Compilium V1.0.2 and Zepholume Shaders V1.1.1 are documented components of the historical V3.0.1 baseline; they are not presented as confirmed V3.0.4 mod versions.
 - Compilium integrates the renderer and adaptive performance controls; do not reintroduce standalone Embeddium or incompatible renderer extensions.
 - Terralith, Incendium, Nullscape, Valhelsia Structures, Explorify and Towns and Towers form the revised generation selection.
 - Backpacked replaces Traveler's Backpack.
