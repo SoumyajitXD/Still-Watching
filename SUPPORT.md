@@ -15,18 +15,17 @@ For help with **Still Watching**, reproduce the problem on a clean CurseForge pr
 | Minecraft | `1.20.1` |
 | Loader | Forge |
 | Java | Java `17` where required |
-| Official playable release | CurseForge |
+| V3.0.4 package archive | GitHub Releases |
+| Latest CurseForge file | V3.0.3 (as of January 1, 2027) |
 | CurseForge Project ID | `1420406` |
 | Current documented release | Still Watching V3.0.4 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
-| Latest CurseForge release | Primary support target |
+| CurseForge releases | Separate published channel; latest file is V3.0.3 |
 | Older releases | Best-effort support |
-| GitHub ZIP | Not the recommended playable install source |
+| GitHub source ZIP | Not playable; do not confuse with the V3.0.4 release asset |
 
-Install playable releases from CurseForge:
+Install V3.0.4 from the attached [GitHub release asset](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4). The [CurseForge project](https://www.curseforge.com/minecraft/modpacks/still-watching) and [Files page](https://www.curseforge.com/minecraft/modpacks/still-watching/files) currently list V3.0.3.
 
-- [Still Watching on CurseForge](https://www.curseforge.com/minecraft/modpacks/still-watching)
-- [Still Watching files](https://www.curseforge.com/minecraft/modpacks/still-watching/files)
 - [Installation guide](./installation-guide.md)
 
 ---
