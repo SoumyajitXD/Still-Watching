@@ -2,7 +2,7 @@
 
 **Inventory version:** Still Watching V3.0.0 (project names, not exact file versions)
 
-**Current documented release:** Still Watching V3.0.3
+**Current documented release:** Still Watching V3.0.4
 
 - **Minecraft:** `1.20.1`
 - **Loader:** Forge
@@ -11,8 +11,18 @@
 - **RAM:** `5 GB` starting allocation; `6–8 GB` preferred where system memory permits
 - **Documented entries:** 63 mods, libraries, shaders, and resource packs
 
+## V3.0.4 Component Updates
+
+| Component | Included version |
+| --- | --- |
+| [Still Watching Core](https://github.com/SoumyajitXD/Still-Watching-Core) | **V1.1.1** |
+| [Compilium](https://github.com/SoumyajitXD/Compilium/tree/Forge1.20.1) | **V1.1.0** |
+| [Zepholume Shaders](https://github.com/SoumyajitXD/Zepholume-Shaders) | **V1.1.2** |
+
+V3.0.4 also includes updated configuration files. Individual configuration paths and value changes are not itemized in this inventory.
+
 > [!NOTE]
-> This inventory is based on the maintainer-supplied V3.0.0 list, not audited file versions. The V3.0.1 component baseline is summarized below as historical context. V3.0.3 is a minor maintenance update with updated mods and fixed configuration files, but exact mod names, versions and configuration values are not itemized here; the V3.0.3 distribution manifest has not been audited. Check [CurseForge Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) for actual bundled files.
+> This 63-entry inventory is based on the maintainer-supplied V3.0.0 project-name list, not audited exact file versions for V3.0.4. The V3.0.1 component baseline is summarized below as historical context. The V3.0.4 package manifest is available at [Still-Watching/manifest.json](./Still-Watching/manifest.json); use [CurseForge Files](https://www.curseforge.com/minecraft/modpacks/still-watching/files) to verify the actual published files.
 
 | Name | CurseForge |
 | --- | --- |
