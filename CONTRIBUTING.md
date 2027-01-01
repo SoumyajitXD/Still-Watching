@@ -15,13 +15,14 @@ Bug reports, documentation fixes, metadata corrections and improvements to the r
 | Minecraft | `1.20.1` |
 | Loader | Forge |
 | Java | Java `17` where required |
-| Official playable release | CurseForge |
+| V3.0.4 package archive | GitHub Releases |
+| CurseForge latest listed file | V3.0.3 (as of January 1, 2027) |
 | CurseForge Project ID | `1420406` |
 | Current documented release | Still Watching V3.0.4 |
 | RAM | `5 GB` starting allocation; `6–8 GB` preferred |
 | Repository license | Apache-2.0 for original repository files only |
 
-Install from CurseForge when testing playable behavior. The GitHub ZIP is repository source content, not the recommended playable installer.
+For V3.0.4 testing, use the attached package archive from the [GitHub release](https://github.com/SoumyajitXD/Still-Watching/releases/tag/v3.0.4). CurseForge currently lists V3.0.3. Do not confuse the GitHub release asset with the repository source-code ZIP, which is not a playable pack.
 
 ---
 
