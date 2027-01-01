@@ -100,7 +100,7 @@ If the update fails, restore the untouched backup. Do not downgrade upgraded que
 ## Updating from V3.0.3 to V3.0.4
 
 1. Exit Minecraft and back up the complete profile, custom configuration files and every world.
-2. Install V3.0.4 as a separate CurseForge profile; keep the V3.0.2 profile untouched for rollback.
+2. Install V3.0.4 as a separate CurseForge profile; keep the V3.0.3 profile untouched for rollback.
 3. V3.0.4 updates Still Watching Core V1.1.1, Compilium V1.1.0 and Zepholume Shaders V1.1.2, and includes updated configuration files. Exact configuration paths and value changes are not itemized here. Avoid copying the old configuration folder wholesale or overwriting custom settings blindly.
 4. Launch the clean profile first and create a disposable test world.
 5. Test a copy of an existing world if you need to preserve it. Check logs, quest progress, reward claims, dimensions and the features you use.
